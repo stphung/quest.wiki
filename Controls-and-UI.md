@@ -1,0 +1,355 @@
+# Controls and UI
+
+Quest is played entirely with the keyboard. This page is a complete reference for every control in the game, organized by screen.
+
+---
+
+## General Controls
+
+| Key | Action |
+|-----|--------|
+| **Esc** | Back / Exit current screen / Quit to character select |
+| **Arrow Keys** | Navigate menus, move cursor |
+| **Enter** | Confirm selection |
+
+---
+
+## Character Select Screen
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Navigate character list |
+| **Enter** | Play selected character |
+| **N** | Create new character |
+| **D** | Delete selected character (requires typing name to confirm) |
+| **R** | Rename selected character |
+| **H** | Open Haven overlay (if discovered) |
+| **Esc** | Quit game |
+
+---
+
+## Main Game Screen
+
+The main game screen shows your hero auto-battling. These controls are available when no overlay or minigame is active:
+
+| Key | Action |
+|-----|--------|
+| **Esc** | Quit to character select (saves automatically) |
+| **P** | Prestige (when eligible) |
+| **H** | Open Haven overlay (when discovered, P10+) |
+| **S** | Open Soulforge overlay (when discovered, P15+) |
+| **A** | Open Achievement browser |
+| **Tab** | Open Challenge menu (when challenges are available) |
+| **U** | Toggle update details (when update is available) |
+
+> **Pro Tip:** Combat is fully automatic. You don't need to press any keys to fight, loot, or equip items. The game handles everything for you.
+
+---
+
+## Haven Overlay
+
+Opened with **H** from the main game screen or character select.
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Navigate room list |
+| **Enter** | Build or upgrade selected room (if affordable) |
+| **Enter** (on Storm Forge, when built) | Open Stormbreaker forging dialog |
+| **Esc** | Close Haven overlay |
+
+**In build/forge confirmation:**
+
+| Key | Action |
+|-----|--------|
+| **Enter** | Confirm build / forge |
+| **Esc** | Cancel |
+
+---
+
+## Soulforge Overlay
+
+Opened with **S** from the main game screen.
+
+**Menu Phase:**
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Select equipment slot |
+| **Enter** | Begin enhancement (if affordable and not maxed) |
+| **Esc** | Close Soulforge |
+
+**Confirmation Phase:**
+
+| Key | Action |
+|-----|--------|
+| **Enter** | Confirm enhancement attempt |
+| **Esc** | Cancel |
+
+**Hammering Phase:** No input accepted (animation playing).
+
+**Result Phase:** Any key returns to the menu.
+
+---
+
+## Prestige Confirmation
+
+Opened with **P** when your level meets the next prestige threshold.
+
+| Key | Action |
+|-----|--------|
+| **Y** | Confirm prestige |
+| **N** or **Esc** | Cancel |
+
+If you have a **Vault** built in Haven, confirming opens the Vault item selection screen instead.
+
+### Vault Item Selection
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Navigate equipment slots |
+| **Enter** | Toggle item for preservation |
+| **Space** | Confirm prestige with selected items preserved |
+| **Esc** | Cancel prestige |
+
+The number of items you can preserve depends on your Vault tier (T1: 1 item, T2: 3 items, T3: 5 items).
+
+---
+
+## Achievement Browser
+
+Opened with **A** from the main game screen.
+
+| Key | Action |
+|-----|--------|
+| **Left / Right** | Switch achievement category |
+| **Up / Down** | Scroll achievement list |
+| **Esc** or **A** | Close browser |
+
+---
+
+## Challenge Menu
+
+Opened with **Tab** when challenges are pending.
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Navigate challenge list |
+| **Enter** | Accept and start challenge |
+| **D** | Decline selected challenge |
+| **Esc** or **Tab** | Close menu |
+
+---
+
+## Challenge Minigame Controls
+
+All minigames share a common forfeit pattern: press **Esc** once to see the forfeit prompt, press **Esc** again to confirm, or press any other key to cancel.
+
+When a game ends (win, loss, or draw), pressing any key exits back to the main game.
+
+### Chess
+
+| Key | Action |
+|-----|--------|
+| **Arrow Keys** | Move cursor on the board |
+| **Enter** | Select piece / confirm move |
+| **Esc** | Forfeit |
+
+### Go (Territory Control)
+
+| Key | Action |
+|-----|--------|
+| **Arrow Keys** | Move cursor on the 9x9 board |
+| **Enter** | Place stone |
+| **P** | Pass turn |
+| **Esc** | Forfeit |
+
+### Nine Men's Morris
+
+| Key | Action |
+|-----|--------|
+| **Arrow Keys** | Move cursor |
+| **Enter** | Select / place / move piece |
+| **Esc** | Forfeit |
+
+### Gomoku (Five in a Row)
+
+| Key | Action |
+|-----|--------|
+| **Arrow Keys** | Move cursor on the 15x15 board |
+| **Enter** | Place stone |
+| **Esc** | Forfeit |
+
+### Trap Detection (Minesweeper)
+
+| Key | Action |
+|-----|--------|
+| **Arrow Keys** | Move cursor |
+| **Enter** | Reveal cell |
+| **F** | Toggle flag on cell |
+| **Esc** | Forfeit |
+
+### Rune Deciphering (Mastermind)
+
+| Key | Action |
+|-----|--------|
+| **Arrow Keys** | Navigate rune selection |
+| **Enter** | Submit guess |
+| **F** | Clear current guess |
+| **Esc** | Forfeit |
+
+### Serpent's Path (Snake)
+
+| Key | Action |
+|-----|--------|
+| **Arrow Keys** | Change direction |
+| **Space** | Start game (on difficulty select) |
+| **Esc** | Forfeit |
+
+This is a real-time game running at ~60 FPS. Speed varies by difficulty (200ms at Novice, 90ms at Master).
+
+### Skyward Gauntlet (Flappy Bird)
+
+| Key | Action |
+|-----|--------|
+| **Space** or **Up** | Flap (gain altitude) |
+| **Esc** | Forfeit |
+
+Real-time game at ~60 FPS. Gravity pulls you down, flapping pushes you up. Navigate through pipe gaps. You have 3 lives.
+
+### Containment Breach (JezzBall)
+
+| Key | Action |
+|-----|--------|
+| **Arrow Keys** | Move cursor |
+| **Enter** or **Space** | Place wall |
+| **X** | Toggle wall orientation (horizontal/vertical) |
+| **Esc** | Forfeit |
+
+Real-time game at ~60 FPS. Build walls to contain bouncing balls. Capture enough area to win. You have 3 lives.
+
+### Sigil Surge (Runic Shift)
+
+| Key | Action |
+|-----|--------|
+| **Arrow Keys** | Move cursor |
+| **Space** | Swap runes |
+| **R** | Manual rise (force grid to advance) |
+| **Esc** | Forfeit |
+
+---
+
+## Notification Modals
+
+Various events show modal dialogs that block other input:
+
+| Modal | How to Dismiss |
+|-------|---------------|
+| Offline welcome report | Any key |
+| Haven discovery | **Enter** or **Esc** |
+| Soulforge discovery | **Enter** or **Esc** |
+| Achievement unlocked | **Enter**, **Esc**, or **Space** |
+| Storm Leviathan encounter | **Enter** |
+
+---
+
+## UI Layout
+
+Quest uses a responsive terminal layout that adapts to your terminal size:
+
+### Large / Extra Large Terminals (80x30+)
+
+```
++----------------------------------------------+
+| [Challenge Banner - when pending]            |
++----------------------+-----------------------+
+|                      |                       |
+|   Stats Panel (50%)  |  Combat Scene (50%)   |
+|   - Character info   |  - Enemy sprites      |
+|   - Attributes       |  - HP bars            |
+|   - Equipment        |  - Combat effects     |
+|   - Zone info        |  - Dungeon map        |
+|                      |                       |
++----------------------+-----------------------+
+|  Loot Panel + Combat Log (full width)        |
++----------------------------------------------+
+|  Footer                                      |
++----------------------------------------------+
+```
+
+When a minigame is active, the right panel is replaced by the minigame interface:
+
+```
++-- Title ----------------+-- Info -----+
+|                         |             |
+|   [Game Board]          |  [Status]   |
+|                         |  [Score]    |
+|                         |  [Help]     |
+| [Status Bar - controls] |             |
++-------------------------+-------------+
+```
+
+### Medium Terminals (60x24+)
+
+Compact single-column layout with a stats bar, XP bar, activity area, and condensed info panel.
+
+### Small Terminals (40x16+)
+
+Minimal text-only mode: status line, XP bar, HP bars, combat status, and a merged log feed. Minigames get nearly full screen.
+
+### Too Small (< 40x16)
+
+Displays "Terminal too small" error. Resize your terminal to play.
+
+---
+
+## Item Rarity Colors
+
+Items and fish are color-coded by rarity throughout the UI:
+
+| Rarity | Color |
+|--------|-------|
+| Common | White |
+| Magic | Blue |
+| Rare | Yellow |
+| Epic | Magenta |
+| Legendary | Light Red |
+
+---
+
+## Soulforge Enhancement Colors
+
+Equipment enhancement levels are color-coded:
+
+| Level | Color |
+|-------|-------|
+| +0 | Gray |
+| +1 to +4 | White |
+| +5 to +7 | Yellow |
+| +8 to +9 | Magenta |
+| +10 | Gold |
+
+---
+
+## Debug Mode
+
+If you launch Quest with the `--debug` flag, a debug menu is available:
+
+| Key | Action |
+|-----|--------|
+| **Backtick (`)** | Toggle debug menu |
+| **Up / Down** | Navigate debug options |
+| **Enter** | Trigger selected option |
+| **Esc** | Close debug menu |
+
+Debug options include triggering dungeons, fishing sessions, all challenge types, and Haven/Soulforge discovery. This is for testing only and not part of normal gameplay.
+
+---
+
+## See Also
+
+- [[Getting Started]] -- Installation and first steps
+- [[Strategy Guide]] -- Progression advice
+- [[Challenges]] -- Detailed minigame guides
+- [[Haven]] -- Haven room tree and bonuses
+- [[Soulforge]] -- Equipment enhancement system
+- [[Achievements]] -- Achievement tracking

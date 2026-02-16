@@ -1,0 +1,160 @@
+# Combat
+
+Combat in Quest is fully automatic. Your hero attacks enemies, takes damage, and collects loot without any input needed. This page explains how the combat system works under the hood.
+
+## How Combat Works
+
+Combat is turn-based on a timer:
+
+- **Your hero attacks** every **1.5 seconds**
+- **Enemies attack** at intervals that depend on their type (see table below)
+- After killing an enemy, your hero **regenerates HP** for 2.5 seconds before the next enemy appears
+
+### Enemy Attack Speeds
+
+| Enemy Type | Attack Interval |
+|------------|----------------|
+| Normal mob | 2.0 seconds |
+| Subzone boss | 1.8 seconds |
+| Zone boss | 1.5 seconds |
+| Dungeon elite | 1.6 seconds |
+| Dungeon boss | 1.4 seconds |
+
+Bosses and elites hit harder and faster than regular enemies.
+
+## The Damage Pipeline
+
+When your hero attacks an enemy, damage is calculated in this order:
+
+1. **Base damage** from your attributes (STR gives physical damage, INT gives magic damage)
+2. **Equipment affixes** that boost damage % are applied
+3. **Haven Armory bonus** (if you have one) adds a percentage multiplier
+4. **Prestige flat damage** is added (a flat bonus based on your prestige rank)
+5. **Enemy defense** is subtracted (minimum 1 damage)
+6. **Critical hit check** -- if the hit crits, damage is doubled (2x base multiplier, increased by equipment affixes)
+7. **Double Strike** (from Haven War Room) -- chance to immediately attack again
+
+Damage always deals at least 1, even against heavily armored enemies.
+
+When enemies hit you, **damage reflection** (from equipment affixes) bounces a percentage of the damage back to the attacker.
+
+### Your Damage Stats
+
+| Stat | Base | Attribute Scaling |
+|------|------|-------------------|
+| Physical Damage | 5 | +2 per STR modifier |
+| Magic Damage | 5 | +2 per INT modifier |
+| Total Damage | Sum of physical + magic | -- |
+
+Your total damage per hit is physical + magic damage, before multipliers and defense.
+
+### Defense and Crit
+
+| Stat | Base | Scaling |
+|------|------|---------|
+| Defense | 0 | +1 per DEX modifier |
+| Crit Chance | 5% | +1% per DEX modifier |
+| Crit Multiplier | 2.0x | Increased by equipment affixes |
+
+DEX is the dual-purpose defensive/offensive stat -- it increases both your ability to reduce incoming damage and your chance to land critical hits.
+
+## Enemy Scaling
+
+Enemies don't scale based on your level or HP. Instead, each zone has **fixed base stats** that increase with subzone depth:
+
+- **Zone 1 (Meadow)**: Base 55 HP, 7 damage, 0 defense
+- **Zone 5 (Volcanic Wastes)**: Base 305 HP, 42 damage, 16 defense
+- **Zone 10 (Storm Citadel)**: Base 810 HP, 109 damage, 52 defense
+- **Zone 11 (The Expanse)**: Base 5,000 HP, 500 damage, 250 defense
+
+Each subzone adds incremental stats on top of the base. For example, in Zone 1, each subzone depth adds +9 HP, +2 damage.
+
+Enemy stats also have a small random variance of +/- 10% to keep fights from feeling identical.
+
+### Boss Multipliers
+
+Bosses are significantly stronger than regular enemies in the same area:
+
+| Boss Type | HP Multiplier | Damage Multiplier | Defense Multiplier |
+|-----------|--------------|--------------------|--------------------|
+| Subzone boss | 3.0x | 1.5x | 1.8x |
+| Zone boss | 5.0x | 1.8x | 2.5x |
+| Dungeon elite | 2.2x | 1.5x | 1.6x |
+| Dungeon boss | 3.5x | 1.8x | 2.0x |
+
+Zone bosses are the toughest fights in each zone -- expect them to have 5x the HP and 2.5x the defense of a regular mob in that area.
+
+## Prestige Combat Bonuses
+
+Higher prestige ranks give flat combat bonuses that are applied every fight. These bonuses use power-law scaling with diminishing returns:
+
+| Bonus | Formula | P1 | P5 | P10 | P20 | P30 |
+|-------|---------|-----|-----|------|------|------|
+| Flat Damage | 5.0 x rank^0.7 | +5 | +15 | +25 | +40 | +52 |
+| Flat Defense | 3.0 x rank^0.6 | +3 | +7 | +11 | +18 | +23 |
+| Crit Chance | +0.5% per rank (cap 15%) | +0.5% | +2.5% | +5% | +10% | +15% |
+| Flat HP | 15.0 x rank^0.6 | +15 | +39 | +59 | +90 | +115 |
+
+These bonuses are huge at higher prestige ranks and are a major reason why prestige is so powerful. The flat damage bypasses enemy defense scaling and the flat HP lets you survive hits that would otherwise one-shot you.
+
+## XP and Leveling
+
+XP is earned from defeating enemies. Each kill grants between **200-400 ticks** worth of XP (the exact amount is random).
+
+The XP required for each level follows the curve: **100 x level^1.5**
+
+| Level | XP to Next Level |
+|-------|-----------------|
+| 1 | 100 |
+| 5 | 1,118 |
+| 10 | 3,162 |
+| 25 | 12,500 |
+| 50 | 35,355 |
+| 100 | 100,000 |
+
+### XP Multipliers
+
+Your effective XP gain is modified by several sources:
+
+- **Prestige multiplier**: 1.0 + 0.5 x rank^0.7 (P1 = 1.5x, P10 = 3.5x, P20 = 5.1x)
+- **Wisdom modifier**: +5% XP per WIS modifier point
+- **Charisma modifier**: +10% prestige multiplier per CHA modifier point
+- **Equipment affixes**: Items with +XP% affix stack multiplicatively
+- **Haven Training Yard**: Provides a bonus to kill XP
+
+These all stack, so at high prestige with good WIS/CHA and Haven bonuses, you can earn XP many times faster than a fresh character.
+
+## Death
+
+When your hero dies:
+
+- **To a regular enemy**: You respawn and continue (no penalty)
+- **To a boss**: Your kill counter resets partially. You need 5 more kills to retry the boss (instead of the usual 10). No prestige loss.
+- **In a dungeon**: You exit the dungeon. No prestige or zone progress lost.
+
+Death is never permanent and never costs you prestige rank. The boss retry mechanic is intentionally forgiving -- it only takes 5 kills to get another shot.
+
+## Item Drops
+
+Enemies drop equipment when defeated. The system works differently for mobs and bosses:
+
+### Mob Drops
+- **Base drop chance**: 15% + 1% per prestige rank (capped at 25%)
+- **Rarity distribution**: 60% Common, 28% Magic, 10% Rare, 2% Epic
+- **No Legendary drops** from regular enemies
+- Haven's Trophy Hall and Workshop rooms can improve drop rates and rarity
+
+### Boss Drops
+- **Always drop** an item (100% guaranteed)
+- **Normal boss**: 40% Magic, 35% Rare, 20% Epic, 5% Legendary
+- **Zone 10 final boss**: 20% Magic, 40% Rare, 30% Epic, 10% Legendary
+- **No Common drops** from bosses
+
+See [[Equipment]] for details on item generation, rarity tiers, and affixes.
+
+## Related Pages
+
+- [[Equipment]] -- Item rarity, affixes, and auto-equip scoring
+- [[Zones and Progression]] -- All zones and boss encounters
+- [[Prestige]] -- How prestige bonuses affect combat
+- [[Dungeons]] -- Dungeon combat with elites and treasure

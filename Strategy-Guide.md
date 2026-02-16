@@ -1,0 +1,326 @@
+# Strategy Guide
+
+This guide walks you through Quest from your very first character to the endgame Expanse. Whether you just started or you're stuck on a prestige wall, you'll find actionable advice for every stage of the game.
+
+> **New to Quest?** Start with [[Getting Started]] for installation and basic controls, then come back here when you're ready to optimize.
+
+---
+
+## How Progression Works
+
+Quest is an idle RPG built around a **prestige loop**. You create a character, fight through zones, level up, and eventually **prestige** to reset your character in exchange for permanent power. Each prestige cycle goes faster than the last because you keep your prestige rank, Haven, Soulforge enhancements, fishing rank, and achievements.
+
+Your goal each cycle: reach the level threshold, prestige, spend your ranks on Haven rooms and Soulforge upgrades, and push further into new zones.
+
+---
+
+## Phase 1: Early Game (P0 -- First Prestige)
+
+**Where you are:** Meadow and Dark Forest (Zones 1-2). Your hero auto-battles enemies, gains XP, and levels up.
+
+### What to Focus On
+
+- **Just let it run.** Combat is fully automatic. Your hero attacks every 1.5 seconds, enemies every 2 seconds. You don't need to do anything to progress through basic zones.
+- **Watch for gear upgrades.** Items drop from enemies (15% base chance from mobs, guaranteed from bosses). The auto-equip system handles scoring, so better gear is equipped automatically.
+- **Learn the boss rhythm.** After 10 kills in a subzone, the boss spawns. If you die to a boss, you only need 5 more kills to retry -- not 10.
+- **Level up attributes.** Every level-up grants +3 random attribute points distributed across your six stats. There's nothing to optimize here yet -- just enjoy the ride.
+
+### When to Prestige
+
+Your first prestige requires **level 10**. This goes quickly in the Meadow. Don't wait -- prestige as soon as you can. The 1.5x XP multiplier from P1 makes your second cycle noticeably faster.
+
+> **Pro Tip:** Dying to a boss is free. There's no penalty for losing -- you keep your level and XP. The game just resets you to 5 kills from the next boss attempt.
+
+---
+
+## Phase 2: Building Momentum (P1 -- P9)
+
+**Where you are:** Still in Zones 1-2 (P0 zones) initially, pushing into Mountain Pass and Ancient Ruins (P5 zones) as your rank climbs.
+
+### Prestige Efficiently
+
+Each prestige requires a higher level than the last:
+
+| Prestige | Required Level | Tier Name |
+|----------|---------------|-----------|
+| P1 (Bronze) | 10 | Metals |
+| P2 (Silver) | 25 | Metals |
+| P3 (Gold) | 50 | Metals |
+| P4 (Platinum) | 65 | Metals |
+| P5 (Diamond) | 80 | Gems |
+| P6 (Emerald) | 90 | Gems |
+| P7 (Sapphire) | 100 | Gems |
+| P8 (Ruby) | 110 | Gems |
+| P9 (Obsidian) | 120 | Gems |
+
+The XP multiplier uses diminishing returns (`1 + 0.5 * rank^0.7`), so early prestiges give the biggest percentage boost. Don't sit on a prestige just to push one more zone -- prestige as soon as you qualify and start climbing faster.
+
+### Attribute Growth
+
+Each prestige raises your **attribute cap** by 5 (base cap is 20). The six attributes are:
+
+| Attribute | What It Does |
+|-----------|-------------|
+| **STR** | +2 physical damage per modifier |
+| **DEX** | +1 defense and +1% crit per modifier |
+| **CON** | +10 max HP per modifier |
+| **INT** | +2 magic damage per modifier |
+| **WIS** | +5% XP gain per modifier |
+| **CHA** | +10% prestige multiplier bonus per modifier |
+
+Attribute modifiers are calculated as `(value - 10) / 2`. Points are distributed randomly on level-up, so you can't control which stats grow -- but higher caps mean more total power.
+
+### Challenges Appear (P1+)
+
+At P1+, you'll start discovering **challenge minigames** every ~2 hours on average. When the challenge banner appears at the top of your screen, press **Tab** to open the challenge menu.
+
+Challenges are optional but rewarding -- winning gives bonus XP. There are 10 different minigames ranging from chess and Go to snake and minesweeper. See [[Challenges]] for details on each one.
+
+> **Pro Tip:** You can decline challenges you don't enjoy by pressing **D** in the challenge menu. New ones will appear over time.
+
+### Zone Progression
+
+Zones unlock based on prestige rank:
+
+| Prestige | Zones Available |
+|----------|----------------|
+| P0 | Meadow, Dark Forest |
+| P5 | Mountain Pass, Ancient Ruins |
+| P10 | Volcanic Wastes, Frozen Tundra |
+| P15 | Crystal Caverns, Sunken Kingdom |
+| P20 | Floating Isles, Storm Citadel |
+
+Each zone has 3-4 subzones with progressively tougher enemies. Enemy stats are **zone-based** (not scaled to your level), so higher prestige multipliers and better gear are your main tools for pushing through.
+
+---
+
+## Phase 3: Mid-Game (P10 -- P19)
+
+**Where you are:** Volcanic Wastes through Sunken Kingdom. This is where the game's account-level systems start opening up.
+
+### Haven Discovery (P10+)
+
+Around P10, you'll discover the **Haven** -- an account-level base that persists across all prestiges and characters. Press **H** to open the Haven overlay once discovered.
+
+Haven is a skill tree of 14 rooms split into two branches:
+
+**Combat Branch** (left side):
+```
+Hearthstone -> Armory -> Training Yard -> Watchtower -> War Room
+                     \-> Trophy Hall -> Alchemy Lab --/
+```
+
+**Quality of Life Branch** (right side):
+```
+Hearthstone -> Bedroom -> Garden -> Fishing Dock -> Vault
+                     \-> Library -> Workshop ------/
+```
+
+Both branches converge on the **Storm Forge** (requires War Room + Vault).
+
+### Haven Build Order
+
+Rooms cost prestige ranks to build and upgrade (T1/T2/T3). Here's a recommended build order:
+
+**First priority -- get passive bonuses rolling:**
+1. **Hearthstone T1** (1 PR) -- +25% offline XP. Always build this first.
+2. **Armory T1** (1 PR) -- +5% damage. Speeds up everything.
+3. **Bedroom T1** (1 PR) -- -15% HP regen delay. Lets you fight faster.
+4. **Training Yard T1** (2 PR) -- +5% XP gain.
+
+**Second priority -- expand both branches:**
+5. **Trophy Hall T1** (2 PR) -- +5% drop rate.
+6. **Garden T1** (2 PR) -- -10% fishing timers (when fishing opens up).
+7. **Library T1** (2 PR) -- +20% challenge discovery rate.
+
+**Then start upgrading what helps most:**
+- Armory T2 (+10% damage) and Training Yard T2 (+10% XP) are high-value upgrades.
+- Watchtower (crit chance) and Alchemy Lab (HP regen) open deeper branches.
+
+**Capstone rooms (requires both parents):**
+- **War Room** -- Double strike chance. Very powerful for DPS.
+- **Vault** -- Preserves items across prestige. Game-changing for keeping legendary weapons.
+
+> **Pro Tip:** Haven bonuses are permanent and account-wide. Every prestige rank spent on Haven rooms pays dividends forever. Don't hoard ranks -- invest them.
+
+### Fishing
+
+Fishing sessions appear randomly while you're adventuring. When one starts, your hero automatically casts, waits, and reels in fish. Fishing is a **separate progression track** with 40 ranks across 8 tiers.
+
+Base max rank is 30 (Grandmaster). With **Fishing Dock T4** (+10 max rank), you can reach rank 40 (Transcendent) -- which is required for the [[Stormbreaker Path]].
+
+Fish give XP, and rarer fish give more:
+- Common (60%): 50-100 XP
+- Uncommon (25%): 150-250 XP
+- Rare (10%): 400-600 XP
+- Epic (4%): 1,000-1,500 XP
+- Legendary (1%): 3,000-5,000 XP
+
+Fish can also drop equipment items, with better chances from rarer fish.
+
+> **Pro Tip:** The Garden room reduces fishing timers, and the Fishing Dock grants double fish chances. Both make the fishing rank grind much faster.
+
+### Dungeons
+
+Dungeons are discovered randomly during zone combat (1% chance per kill). When one appears, your hero enters automatically and explores a procedurally generated grid dungeon.
+
+- **Small (5x5)** at low prestige, scaling up to **Legendary (13x13)** at high prestige
+- Rooms contain combat encounters, treasure, elite enemies, and bosses
+- Keys found in rooms unlock locked doors
+- **Death in a dungeon is safe** -- you exit without losing prestige
+
+Dungeons provide bonus XP and loot. They're a nice break from zone grinding but not something you need to optimize around.
+
+### Soulforge Discovery (P15+)
+
+At P15+, you'll discover the **Soulforge** -- an account-level enhancement system. Press **S** to open the Soulforge overlay once discovered.
+
+The Soulforge lets you enhance each of your 7 equipment slots from +0 to +10. Enhancements are permanent and apply to whatever gear is equipped in that slot.
+
+See [[Soulforge]] for the full mechanics, but here's the key insight: **levels +1 through +4 are guaranteed successes at 1 PR each.** Get all 7 slots to +4 early (28 PR total). That alone gives +20% stat multiplier to every equipment slot.
+
+Beyond +4, success rates drop and failure causes level loss. Don't push past +4 until you have prestige ranks to spare.
+
+---
+
+## Phase 4: Late Game (P20 -- P30+)
+
+**Where you are:** Floating Isles and Storm Citadel (Zones 9-10). This is where the game's ultimate challenge begins.
+
+### Zone 10: Storm Citadel
+
+Zone 10 is the final "normal" zone. Its last boss has a unique requirement: **you need the Stormbreaker weapon to defeat it.** Without it, the boss encounter simply won't complete.
+
+The full Stormbreaker path is a multi-system quest. See [[Stormbreaker Path]] for the complete walkthrough.
+
+### Prestige Tier Names (P10+)
+
+| Prestige | Name | Required Level |
+|----------|------|---------------|
+| P10 (Celestial) | Cosmic tier begins | 130 |
+| P15 (Transcendent) | Divine tier begins | 180 |
+| P20 (Eternal) | Eternal tier begins | 235+ |
+
+At P20+, each additional prestige requires 15 more levels than the last (235, 250, 265...). The grind gets real.
+
+### Haven Max Investment
+
+To fully maximize Haven (all rooms T3, Fishing Dock T4, Storm Forge T1), you need a significant prestige rank investment. Prioritize the rooms whose bonuses compound your power most:
+
+| Room | Max Bonus | Why It Matters |
+|------|-----------|---------------|
+| War Room T3 | +35% Double Strike | Effectively +35% DPS |
+| Armory T3 | +25% Damage | Straight damage boost |
+| Watchtower T3 | +20% Crit | More burst damage |
+| Training Yard T3 | +30% XP | Faster leveling each cycle |
+| Hearthstone T3 | +100% Offline XP | Huge for idle play |
+| Alchemy Lab T3 | +100% HP Regen | Survive tougher fights |
+| Vault T3 | 5 items preserved | Keep your best gear through prestige |
+
+### Soulforge Optimization
+
+The optimal Soulforge strategy at this stage:
+
+1. **All slots to +4** (28 PR, guaranteed) -- 1.20x multiplier per slot
+2. **Push weapon to +7** (9 more PR for +5/+6/+7 attempts) -- damage matters most
+3. **Push armor to +5 or +6** -- survivability
+4. **Other slots to +5 as budget allows**
+
+Past +7, success rates are brutal (30%/20%/10%) with increasing penalties. Only push to +10 if you have dozens of spare prestige ranks and patience.
+
+> **Pro Tip:** The +10 enhancement gives a 2.50x stat multiplier -- more than double +4's 1.20x. It's incredibly powerful but the road there is paved with failed attempts.
+
+---
+
+## Phase 5: Endgame -- The Expanse (Zone 11)
+
+**Where you are:** You've forged Stormbreaker, conquered the Storm Citadel, and unlocked Zone 11.
+
+### The Expanse
+
+Zone 11 is the true endgame. It has 4 subzones that **cycle infinitely** -- after defeating the final boss, you loop back to subzone 1 with the same difficulty.
+
+The Expanse is a massive difficulty wall:
+- **~6.2x HP** compared to Zone 10 enemies
+- **~4.6x Damage** compared to Zone 10 enemies
+- **~4.8x Defense** compared to Zone 10 enemies
+
+You'll need **P50+** to farm here comfortably. The Expanse is about pushing your prestige rank as high as possible and seeing how far you can scale.
+
+### Endgame Optimization Checklist
+
+- [ ] All Haven rooms built and upgraded to T3 (War Room and Vault are priorities)
+- [ ] Fishing Dock at T4 for max fishing rank
+- [ ] Storm Forge built, Stormbreaker forged
+- [ ] All Soulforge slots at +4 minimum, weapon at +7+
+- [ ] Vault preserving your best items through each prestige
+- [ ] Prestige as soon as you hit the level threshold every cycle
+
+### The Infinite Grind
+
+At this point, each prestige cycle is about:
+1. Starting over at level 1 (with preserved Vault items)
+2. Blitzing through zones with your massive prestige multiplier
+3. Reaching the level threshold as fast as possible
+4. Prestiging to push your rank higher
+5. Investing extra ranks in Soulforge pushes
+6. Repeating
+
+The prestige multiplier has diminishing returns (`1 + 0.5 * rank^0.7`), so each rank gives less percentage gain than the last. But the flat combat bonuses from prestige (damage, defense, crit, HP) keep scaling, making each cycle smoother.
+
+---
+
+## General Tips
+
+### Combat Efficiency
+- **Prestige multiplier is king.** The fastest way to get stronger is to prestige more, not to grind longer in one cycle.
+- **Zone-based enemy stats** mean you can't outlevel a zone. Push to higher zones for better rewards, but if you're dying a lot, prestige first for more power.
+- **Boss retry only costs 5 kills** (not 10) after dying. Don't be afraid to challenge bosses early.
+
+### Item Strategy
+- **Mob drops** cap at Epic rarity. Only bosses can drop Legendary items (5% chance for normal bosses, 10% for Zone 10's final boss).
+- **Item level = zone number x 10.** Zone 10 gear (ilvl 100) is the best in the game.
+- **Vault your best weapon and armor** when prestiging. Legendary weapons from Zone 10 are irreplaceable at the start of a new cycle.
+
+### Offline Progression
+- Quest accumulates **offline XP** at 25% of the normal rate, up to 7 days. The Hearthstone room in Haven boosts this up to +100%.
+- You'll see an offline progress report when you return to the game.
+
+### Achievement Hunting
+- Press **A** to open the achievement browser anytime.
+- Achievements span 5 categories: Combat, Level, Progression, Challenges, and Exploration.
+- Some achievements are progression gates (like TheStormbreaker for Zone 10).
+
+---
+
+## Quick Reference: Prestige Level Requirements
+
+| Rank | Name | Level | Multiplier |
+|------|------|-------|-----------|
+| P0 | None | -- | 1.00x |
+| P1 | Bronze | 10 | 1.50x |
+| P2 | Silver | 25 | 1.81x |
+| P3 | Gold | 50 | 2.08x |
+| P4 | Platinum | 65 | 2.31x |
+| P5 | Diamond | 80 | 2.54x |
+| P10 | Celestial | 130 | 3.51x |
+| P15 | Transcendent | 180 | 4.33x |
+| P20 | Eternal | 235 | 5.07x |
+| P30 | Eternal | 385 | 6.41x |
+
+---
+
+## See Also
+
+- [[Getting Started]] -- Installation and first steps
+- [[Combat]] -- Combat mechanics
+- [[Zones-and-Progression]] -- Zone data and progression
+- [[Stormbreaker Path]] -- Complete Stormbreaker walkthrough
+- [[Prestige]] -- Prestige system details
+- [[Haven]] -- Full Haven room reference
+- [[Soulforge]] -- Enhancement mechanics deep dive
+- [[Fishing]] -- Fishing system guide
+- [[Dungeons]] -- Dungeon exploration guide
+- [[Challenges]] -- All 10 challenge minigames
+- [[Achievements]] -- Achievement tracking
+- [[Controls-and-UI]] -- Keyboard controls reference
