@@ -4,15 +4,15 @@ Achievements are account-level milestones that track your progress across every 
 
 ## Categories
 
-Achievements are organized into 5 categories:
+Achievements are organized into 6 categories:
 
 ### Combat
 Track your kills and boss victories.
 
 | Achievement | Requirement |
 |------------|-------------|
-| Slayer I-IX | 100 to 1,000,000 total kills (9 milestones) |
-| Boss Hunter I-VIII | 1 to 10,000 boss kills (8 milestones) |
+| Slayer I-XV | 100 to 1,000,000,000 total kills (15 milestones, highest: Death Incarnate) |
+| Boss Hunter I-XV | 1 to 10,000,000 boss kills (15 milestones, highest: The Absolute) |
 
 ### Level
 Track your highest character level.
@@ -54,7 +54,7 @@ Track discoveries and progression in side systems.
 |------------|-------------|
 | Gone Fishing | Discover your first fishing spot |
 | Fisherman I-IV | Reach fishing rank milestones |
-| Fish Catcher I-IV | Catch fish count milestones |
+| Fish Catcher I-X | Catch fish count milestones (10 tiers, up to 100,000,000 fish; highest: Lord of the Deep) |
 | Storm Leviathan | Catch the Storm Leviathan |
 
 **Dungeons:**
@@ -62,7 +62,7 @@ Track discoveries and progression in side systems.
 | Achievement | Requirement |
 |------------|-------------|
 | Dungeon Diver | Complete your first dungeon |
-| Dungeon Master I-VI | Complete dungeon count milestones |
+| Dungeon Master I-X | Complete dungeon count milestones (10 tiers, up to 1,000,000 dungeons; highest: The Undying Delver) |
 
 **Haven:**
 
@@ -84,6 +84,22 @@ Track discoveries and progression in side systems.
 | Master Smith | Enhance any slot to +10 |
 | Soul Convergence | Enhance all slots to +7 |
 
+### Stats
+
+The Stats tab is a special category in the Achievement Browser that displays your aggregate game statistics rather than unlockable achievements. It shows lifetime totals across two columns:
+
+**Left column:**
+- **Combat** -- Total kills, boss kills, kill/boss ratio
+- **Progression** -- Highest level, highest prestige, prestige tier, Expanse cycles
+- **Fishing** -- Total fish caught, highest rank, rank tier
+- **Dungeons & Challenges** -- Dungeons completed, minigame wins
+- **Enhancement** -- Soulforge attempts, successes, failures, highest level reached
+
+**Right column:**
+- **Zones Cleared** -- Checklist of all 10 zones showing cleared status
+- **Challenge Wins** -- Grid of all challenge types with win counts per difficulty
+- **Achievement Summary** -- Overall unlock counts per category and total progress
+
 ## Unlock Notifications
 
 When you unlock an achievement, a notification appears in your combat log and a modal popup displays the achievement details. If multiple achievements unlock at nearly the same time (within 500ms), they're batched together into a single notification to avoid spam.
@@ -96,7 +112,7 @@ You can browse all achievements by category from the game screen. The browser sh
 
 - Achievement name and description
 - Whether it's unlocked or still locked
-- For multi-stage achievements (like Slayer I-IX), your current progress toward the next tier
+- For multi-stage achievements (like Slayer I-XV), your current progress toward the next tier
 - The character that unlocked each achievement (if applicable)
 - The unlock timestamp
 

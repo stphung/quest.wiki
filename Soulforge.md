@@ -10,7 +10,7 @@ Discovery is blocked while you're in a dungeon, fishing, or playing a challenge 
 
 ## How Enhancement Works
 
-The Soulforge enhances your equipment **slots**, not individual items. Each of the 7 equipment slots (Weapon, Helm, Chest, Legs, Boots, Gloves, Ring) can be enhanced from +0 to +10. The enhancement level applies a stat multiplier to whatever item is currently equipped in that slot.
+The Soulforge enhances your equipment **slots**, not individual items. Each of the 7 equipment slots (Weapon, Armor, Helmet, Gloves, Boots, Amulet, Ring) can be enhanced from +0 to +10. The enhancement level applies a stat multiplier to whatever item is currently equipped in that slot.
 
 ### Enhancement Levels
 
@@ -69,7 +69,7 @@ The Soulforge appears as an overlay in the game (similar to [[Haven]]). From the
 Enhance all 7 slots to +4. This costs 4 PR per slot (28 PR total) with zero risk, giving you a 1.20x multiplier on every equipment slot. This is the most efficient enhancement strategy by far.
 
 ### Moderate Enhancement
-Push to +5 or +6 on your most important slots (Weapon for damage, Chest for defense). At 60-50% success rates, you'll succeed more often than not, and the jump to 1.30-1.40x is significant.
+Push to +5 or +6 on your most important slots (Weapon for damage, Armor for defense). At 60-50% success rates, you'll succeed more often than not, and the jump to 1.30-1.40x is significant.
 
 ### High-Risk Enhancement
 Going for +8, +9, or +10 requires patience and a large prestige rank stockpile. Each failure costs prestige ranks AND drops your level, so you may need many attempts. The payoff at +10 (2.50x multiplier) is enormous, but the path there is long and expensive.
