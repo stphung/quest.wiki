@@ -18,7 +18,7 @@ All slots can roll any combination of attributes and affixes. The descriptions a
 
 ## Item Rarity
 
-Items come in 5 rarity tiers, each with more attribute bonuses and affixes than the last:
+Items come in 6 rarity tiers, each with more attribute bonuses and affixes than the last:
 
 | Rarity | Attribute Rolls | Affixes | Notes |
 |--------|----------------|---------|-------|
@@ -27,8 +27,21 @@ Items come in 5 rarity tiers, each with more attribute bonuses and affixes than 
 | Rare | 2-3 attributes | 2-3 | Solid all-around |
 | Epic | 3-4 attributes | 3-4 | Multiple strong bonuses |
 | Legendary | 4-6 attributes | 4-5 | Best possible gear |
+| God | Fixed | Fixed | Unique endgame items with passives |
 
 Higher rarity items have more bonus points distributed across their attributes and stronger affix values.
+
+## God Items
+
+Three legendary items from Norse mythology sit above Legendary as the ultimate endgame gear. Each has fixed attributes, a unique combat passive, and a +40% XP bonus.
+
+| Item | Slot | Attributes | Passive | Special |
+|------|------|-----------|---------|---------|
+| **Asprika** | Armor | +40 CON, +20 WIS | **Divine Bulwark**: 30% damage reduction | Massive tankiness |
+| **Sleipnir** | Boots | +40 DEX, +20 WIS | **Windborne**: 100% attack speed | Also reduces regen delay, dungeon travel, and fishing timers by 50% |
+| **Megingjord** | Ring | +40 STR, +20 CON | **Giant's Might**: 150% damage bonus | Raw damage powerhouse |
+
+God items are never auto-replaced by regular items of any rarity. The discovery and forging system for God items is coming in a future update.
 
 ## Attribute Bonuses
 

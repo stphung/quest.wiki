@@ -254,6 +254,7 @@ You'll need **P50+** to farm here comfortably. The Expanse is about pushing your
 - [ ] Storm Forge built, Stormbreaker forged
 - [ ] All Soulforge slots at +4 minimum, weapon at +7+
 - [ ] Vault preserving your best items through each prestige
+- [ ] God items obtained (Asprika, Sleipnir, Megingjord) for massive endgame bonuses
 - [ ] Prestige as soon as you hit the level threshold every cycle
 
 ### The Infinite Grind
@@ -281,6 +282,7 @@ The prestige multiplier has diminishing returns (`1 + 0.5 * rank^0.7`), so each 
 - **Mob drops** cap at Epic rarity. Only bosses can drop Legendary items (5% chance for normal bosses, 10% for Zone 10's final boss).
 - **Item level = zone number x 10.** Zone 10 gear (ilvl 100) is the best in the game.
 - **Vault your best weapon and armor** when prestiging. Legendary weapons from Zone 10 are irreplaceable at the start of a new cycle.
+- **God items** (Asprika, Sleipnir, Megingjord) are the strongest items in the game, with unique passives that dramatically boost combat. Sleipnir in particular speeds up everything -- combat, regen, dungeons, and fishing. See [[Equipment]] for full details.
 
 ### Offline Progression
 - Quest accumulates **offline XP** at 25% of the normal rate, up to 7 days. The Hearthstone room in Haven boosts this up to +100%.

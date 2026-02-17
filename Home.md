@@ -14,7 +14,7 @@ Quest is designed to run in the background. Leave it going while you work, check
 |--------|---------|------------|
 | [[Combat]] | Automatic turn-based fighting with damage, defense, and crits | Start |
 | [[Zones and Progression]] | 11 zones with subzones, bosses, and prestige gates | Start |
-| [[Equipment]] | 7 gear slots, 5 rarity tiers, procedural items with affixes | Start |
+| [[Equipment]] | 7 gear slots, 6 rarity tiers (including God items), procedural items with affixes | Start |
 | [[Prestige]] | Reset for permanent XP multipliers, combat bonuses, and higher attribute caps | Level 10 |
 | [[Dungeons]] | Procedural grid dungeons with treasure, elites, and boss fights | After kills (random) |
 | [[Fishing]] | Fishing sessions that earn XP, ranks, and rare item drops | After kills (random) |

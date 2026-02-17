@@ -28,15 +28,19 @@ When your hero attacks an enemy, damage is calculated in this order:
 
 1. **Base damage** from your attributes (STR gives physical damage, INT gives magic damage)
 2. **Equipment affixes** that boost damage % are applied
-3. **Haven Armory bonus** (if you have one) adds a percentage multiplier
-4. **Prestige flat damage** is added (a flat bonus based on your prestige rank)
-5. **Enemy defense** is subtracted (minimum 1 damage)
-6. **Critical hit check** -- if the hit crits, damage is doubled (2x base multiplier, increased by equipment affixes)
-7. **Double Strike** (from Haven War Room) -- chance to immediately attack again
+3. **Giant's Might** (Megingjord god item) multiplies damage by +150% if equipped
+4. **Haven Armory bonus** (if you have one) adds a percentage multiplier
+5. **Prestige flat damage** is added (a flat bonus based on your prestige rank)
+6. **Enemy defense** is subtracted (minimum 1 damage)
+7. **Divine Bulwark** (Asprika god item) reduces incoming enemy damage by 30% if equipped (applied after defense on enemy attacks)
+8. **Critical hit check** -- if the hit crits, damage is doubled (2x base multiplier, increased by equipment affixes)
+9. **Double Strike** (from Haven War Room) -- chance to immediately attack again
 
 Damage always deals at least 1, even against heavily armored enemies.
 
 When enemies hit you, **damage reflection** (from equipment affixes) bounces a percentage of the damage back to the attacker.
+
+**Windborne** (Sleipnir god item) doubles your attack speed, letting you attack twice as fast. It also reduces HP regen delay, dungeon travel time, and fishing timers by 50%.
 
 ### Your Damage Stats
 
