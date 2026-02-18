@@ -131,7 +131,7 @@ Items dropped in a zone have an item level (ilvl) based on the zone number:
 | Zone 7 (Crystal Caverns) | ilvl 70 | 3.0x |
 | Zone 10 (Storm Citadel) | ilvl 100 | 4.0x |
 
-Higher zone items are significantly stronger, making zone advancement important for gear upgrades.
+Higher zone items are significantly stronger, making zone advancement important for gear upgrades. Items also roll a quality tier (T0-T9) that further multiplies stats — see [[Equipment]] for details.
 
 ## Prestige and Zone Unlocks
 

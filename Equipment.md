@@ -31,6 +31,27 @@ Items come in 6 rarity tiers, each with more attribute bonuses and affixes than 
 
 Higher rarity items have more bonus points distributed across their attributes and stronger affix values.
 
+## Item Tier (Quality)
+
+Every item also rolls an independent **quality tier** from T0 to T9. Tier determines how strong the item's stats are within its rarity and ilvl:
+
+| Tier | Drop Rate | Stat Multiplier | Feel |
+|------|-----------|----------------|------|
+| T0 | 38.0% | 0.40x | Weak |
+| T1 | 24.0% | 0.47x | Below average |
+| T2 | 15.0% | 0.54x | Average |
+| T3 | 10.0% | 0.61x | Above average |
+| T4 | 6.0% | 0.68x | Good |
+| T5 | 3.5% | 0.74x | Great |
+| T6 | 2.0% | 0.80x | Excellent |
+| T7 | 1.0% | 0.86x | Outstanding |
+| T8 | 0.4% | 0.93x | Near-perfect |
+| T9 | 0.1% | 1.00x | Perfect |
+
+Most items (62%) will be T0 or T1 with weak stats. T9 items are extremely rare (1 in 1,000) and represent the maximum possible power for their rarity and zone. A T9 Epic can dramatically outperform a T0 Legendary!
+
+Tier is visible in the equipment panel and loot ticker, displayed with a cool-to-hot color gradient (gray for T0, gold for T9). God items always have T9.
+
 ## God Items
 
 Three legendary items from Norse mythology sit above Legendary as the ultimate endgame gear. Each has fixed attributes, a unique combat passive, and a +40% XP bonus.
@@ -76,24 +97,24 @@ Affixes are special properties that provide percentage-based or flat bonuses. Hi
 
 ### Affix Scaling
 
-Affix values scale with item level, just like attribute bonuses. An ilvl 100 item (Zone 10) has 4x the affix values of an ilvl 10 item (Zone 1).
+Affix values scale with both item level and tier, just like attribute bonuses. A T9 ilvl 100 item (Zone 10) has 4x the affix values of a T9 ilvl 10 item (Zone 1). A T0 item has only 40% of a T9 item's affix values at the same ilvl.
 
 ## Item Level (ilvl)
 
 Items have an item level determined by the zone they drop in: **ilvl = zone number x 10**
 
-The ilvl multiplier scales all attribute bonuses and affix values on the item:
+The ilvl multiplier scales all attribute bonuses and affix values on the item. This multiplier combines with the item's tier multiplier for the final stat values:
 
-| Zone | ilvl | Stat Multiplier |
-|------|------|----------------|
-| Zone 1 (Meadow) | 10 | 1.0x |
-| Zone 2 (Dark Forest) | 20 | 1.33x |
-| Zone 3 (Mountain Pass) | 30 | 1.67x |
-| Zone 5 (Volcanic Wastes) | 50 | 2.33x |
-| Zone 7 (Crystal Caverns) | 70 | 3.0x |
-| Zone 10 (Storm Citadel) | 100 | 4.0x |
+| Zone | ilvl | ilvl Mult | With T9 (1.00x) | With T0 (0.40x) |
+|------|------|-----------|------------------|------------------|
+| Zone 1 (Meadow) | 10 | 1.0x | 1.00x | 0.40x |
+| Zone 2 (Dark Forest) | 20 | 1.33x | 1.33x | 0.53x |
+| Zone 3 (Mountain Pass) | 30 | 1.67x | 1.67x | 0.67x |
+| Zone 5 (Volcanic Wastes) | 50 | 2.33x | 2.33x | 0.93x |
+| Zone 7 (Crystal Caverns) | 70 | 3.0x | 3.00x | 1.20x |
+| Zone 10 (Storm Citadel) | 100 | 4.0x | 4.00x | 1.60x |
 
-This means a Common item from Zone 10 can be better than a Rare item from Zone 1. Zone progression matters enormously for gear quality.
+Between ilvl and tier, item power varies enormously. A T9 Rare from Zone 5 can outperform a T0 Epic from Zone 7. Zone progression and lucky tier rolls both matter for gear quality.
 
 ## How Items Drop
 
@@ -104,8 +125,8 @@ This means a Common item from Zone 10 can be better than a Rare item from Zone 1
 - **Hard cap**: 25% maximum drop chance
 - **Haven Trophy Hall**: Further increases drop rate
 - **Rarity**: 60% Common, 28% Magic, 10% Rare, 2% Epic. **No Legendaries.**
-- **Haven Workshop**: Shifts rarity toward higher tiers
-- **Prestige rarity bonus**: +1% per rank toward higher rarities (max +10%)
+- **Haven Workshop**: Multiplicative bonus on non-Common rarity rates
+- **Prestige rarity bonus**: +0.5% per rank toward higher rarities (max +10%, reaches cap at P20)
 
 ### From Bosses
 
@@ -113,8 +134,8 @@ Bosses **always** drop an item. No Haven or prestige bonuses apply to boss rarit
 
 | Boss Type | Magic | Rare | Epic | Legendary |
 |-----------|-------|------|------|-----------|
-| Normal boss | 40% | 35% | 20% | 5% |
-| Zone 10 final boss | 20% | 40% | 30% | 10% |
+| Normal boss | 40% | 35% | 23% | 2% |
+| Zone 10 final boss | 20% | 40% | 35% | 5% |
 
 Bosses never drop Common items.
 

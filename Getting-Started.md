@@ -64,7 +64,7 @@ Enemies drop equipment across 7 slots:
 | Amulet | Prayer Beads |
 | Ring | Ring |
 
-Items come in 5 rarity tiers: **Common**, **Magic**, **Rare**, **Epic**, and **Legendary**. Higher rarity means more attribute bonuses and special affixes (like +% damage, +crit chance, or +HP).
+Items come in 6 rarity tiers: **Common**, **Magic**, **Rare**, **Epic**, **Legendary**, and **God** (unique endgame items). Higher rarity means more attribute bonuses and special affixes (like +% damage, +crit chance, or +HP). Each item also rolls a quality tier (T0-T9) that affects how strong its stats are.
 
 The game **automatically equips** better items for you using a smart scoring system that considers your character's current build.
 
