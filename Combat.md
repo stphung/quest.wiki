@@ -150,8 +150,8 @@ Enemies drop equipment when defeated. The system works differently for mobs and 
 
 ### Boss Drops
 - **Always drop** an item (100% guaranteed)
-- **Normal boss**: 40% Magic, 35% Rare, 20% Epic, 5% Legendary
-- **Zone 10 final boss**: 20% Magic, 40% Rare, 30% Epic, 10% Legendary
+- **Normal boss**: 40% Magic, 35% Rare, 23% Epic, 2% Legendary
+- **Zone 10 final boss**: 20% Magic, 40% Rare, 35% Epic, 5% Legendary
 - **No Common drops** from bosses
 
 See [[Equipment]] for details on item generation, rarity tiers, and affixes.

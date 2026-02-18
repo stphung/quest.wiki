@@ -279,7 +279,7 @@ The prestige multiplier has diminishing returns (`1 + 0.5 * rank^0.7`), so each 
 - **Boss retry only costs 5 kills** (not 10) after dying. Don't be afraid to challenge bosses early.
 
 ### Item Strategy
-- **Mob drops** cap at Epic rarity. Only bosses can drop Legendary items (5% chance for normal bosses, 10% for Zone 10's final boss).
+- **Mob drops** cap at Epic rarity. Only bosses can drop Legendary items (2% chance for normal bosses, 5% for Zone 10's final boss).
 - **Item level = zone number x 10.** Zone 10 gear (ilvl 100) is the best in the game.
 - **Vault your best weapon and armor** when prestiging. Legendary weapons from Zone 10 are irreplaceable at the start of a new cycle.
 - **God items** (Asprika, Sleipnir, Megingjord) are the strongest items in the game, with unique passives that dramatically boost combat. Sleipnir in particular speeds up everything -- combat, regen, dungeons, and fishing. See [[Equipment]] for full details.
