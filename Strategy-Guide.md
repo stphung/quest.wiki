@@ -74,7 +74,7 @@ Attribute modifiers are calculated as `(value - 10) / 2`. Points are distributed
 
 At P1+, you'll start discovering **challenge minigames** every ~2 hours on average. When the challenge banner appears at the top of your screen, press **Tab** to open the challenge menu.
 
-Challenges are optional but rewarding -- winning gives prestige bonuses and, at P15+, **Stormglass** currency that you can spend on [[Stormglass and Storm Sigils|Storm Sigils]] for permanent passive bonuses. There are 10 different minigames ranging from chess and Go to snake and minesweeper. See [[Challenges]] for details on each one.
+Challenges are optional but rewarding -- winning gives prestige bonuses and, at P15+, **[[Stormglass]]** currency that you can spend on Storm Sigils for permanent passive bonuses. There are 10 different minigames ranging from chess and Go to snake and minesweeper. See [[Challenges]] for details on each one.
 
 > **Pro Tip:** You can decline challenges you don't enjoy by pressing **D** in the challenge menu. New ones will appear over time.
 
@@ -179,7 +179,19 @@ The Soulforge lets you enhance each of your 7 equipment slots from +0 to +10. En
 
 See [[Soulforge]] for the full mechanics, but here's the key insight: **levels +1 through +4 are guaranteed successes at 1 PR each.** Get all 7 slots to +4 early (28 PR total). That alone gives +20% stat multiplier to every equipment slot.
 
-Beyond +4, success rates drop and failure causes level loss. For +5 through +7, you can use **Soul Tithe** to pay extra PR for guaranteed success (4/6/8 PR respectively). Don't push past +4 until you have prestige ranks to spare.
+Beyond +4, the **Soul Tithe** option lets you pay more prestige ranks for guaranteed success at +5/+6/+7 (4/6/8 PR respectively). This is much more reliable than gambling on the standard rates. Don't push past +4 until you have prestige ranks to spare.
+
+### Stormglass Discovery (P15+)
+
+Also at P15+, you'll discover **[[Stormglass]]** -- a currency earned from item salvage, dungeon treasure, challenge wins, and failed Soulforge attempts. Press **G** to open the Stormglass Exchange.
+
+The Exchange has three spending options:
+
+- **Invoke Trial** (3,000 SG): Instantly generate a challenge to play, bypassing the ~2 hour discovery wait
+- **Chrono Surge** (500-16,000 SG): Fast-forward game time for accelerated progression
+- **Storm Sigils**: Unlock up to 5 persistent sigil slots with percentage-based bonuses (damage, XP, crit, etc.)
+
+See [[Stormglass]] for the full system breakdown.
 
 ---
 
@@ -222,13 +234,17 @@ To fully maximize Haven (all rooms T3, Fishing Dock T4, Storm Forge T1), you nee
 The optimal Soulforge strategy at this stage:
 
 1. **All slots to +4** (28 PR, guaranteed) -- 1.20x multiplier per slot
-2. **Push weapon to +7** using Soul Tithe (18 PR for guaranteed +5/+6/+7) -- damage matters most
-3. **Push armor to +5 or +6** -- survivability
+2. **Push weapon to +7 via Soul Tithe** (4+6+8 = 18 PR guaranteed) -- damage matters most
+3. **Push armor to +5 or +6 via Soul Tithe** -- survivability
 4. **Other slots to +5 as budget allows**
 
-Past +7, success rates are brutal (30%/20%/10%) with increasing penalties and no Soul Tithe option. Only push to +10 if you have dozens of spare prestige ranks and patience.
+Past +7, success rates are brutal (30%/20%/10%) with no Soul Tithe option. Only push to +10 if you have dozens of spare prestige ranks and patience.
 
 > **Pro Tip:** The +10 enhancement gives a 2.50x stat multiplier -- more than double +4's 1.20x. It's incredibly powerful but the road there is paved with failed attempts.
+
+### Storm Sigils
+
+With a growing Stormglass stockpile, start unlocking Storm Sigil slots (25,000 SG for the first, doubling each time). Prioritize **Sigil of Fury** (damage) and **Sigil of Wisdom** (XP) for faster progression. Even average rolls provide meaningful bonuses -- you can reroll for better grades later.
 
 ---
 
@@ -258,8 +274,8 @@ The sigil pool rotates daily (5 of 11 effect types available each day), so check
 - [ ] All Haven rooms built and upgraded to T3 (War Room and Vault are priorities)
 - [ ] Fishing Dock at T4 for max fishing rank
 - [ ] Storm Forge built, Stormbreaker forged
-- [ ] All Soulforge slots at +4 minimum, weapon at +7+
-- [ ] Storm Sigils: all 5 slots unlocked and etched with high-grade sigils
+- [ ] All Soulforge slots at +4 minimum, weapon at +7+ (use Soul Tithe)
+- [ ] All 5 Storm Sigil slots unlocked and etched with combat-focused sigils
 - [ ] Vault preserving your best items through each prestige
 - [ ] God items obtained (Asprika, Sleipnir, Megingjord) for massive endgame bonuses
 - [ ] Prestige as soon as you hit the level threshold every cycle
@@ -328,9 +344,9 @@ The prestige multiplier has diminishing returns (`1 + 0.5 * rank^0.7`), so each 
 - [[Prestige]] -- Prestige system details
 - [[Haven]] -- Full Haven room reference
 - [[Soulforge]] -- Enhancement mechanics deep dive
+- [[Stormglass]] -- Stormglass currency and Storm Sigils
 - [[Fishing]] -- Fishing system guide
 - [[Dungeons]] -- Dungeon exploration guide
 - [[Challenges]] -- All 10 challenge minigames
 - [[Achievements]] -- Achievement tracking
-- [[Stormglass and Storm Sigils]] -- Stormglass currency and Storm Sigils
 - [[Controls-and-UI]] -- Keyboard controls reference

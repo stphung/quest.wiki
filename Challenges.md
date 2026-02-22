@@ -62,9 +62,20 @@ Action games (Snake, Skyward Gauntlet, Containment Breach, Sigil Surge) run at ~
 
 ## Rewards
 
-Winning a challenge earns you **Stormglass** currency (at Prestige 15+) in addition to prestige ranks and other bonuses based on difficulty. Stormglass is used to unlock [[Stormglass and Storm Sigils|Storm Sigil]] slots and etch sigils for permanent passive bonuses. Higher difficulty challenges award more Stormglass. Losing or forfeiting grants nothing.
+Winning a challenge earns **[[Stormglass]]** currency (at Prestige 15+), plus prestige ranks and/or fishing ranks depending on the challenge and difficulty. Losing or forfeiting grants nothing. Below P15, challenge rewards are limited to prestige ranks and other bonuses.
 
-Below P15, challenge rewards are limited to prestige ranks and other bonuses.
+### Stormglass Rewards by Challenge
+
+Rewards vary by challenge type and difficulty. Examples:
+
+| Difficulty | Typical Stormglass Range |
+|-----------|------------------------|
+| Novice | 800 -- 1,000 |
+| Apprentice | 2,000 -- 2,500 |
+| Journeyman | 4,000 -- 5,000 |
+| Master | 10,000 -- 12,500 |
+
+Some challenges also award prestige ranks or fishing ranks at higher difficulties. Check the challenge menu for exact rewards before accepting.
 
 ## Discovery Weights
 
@@ -125,6 +136,7 @@ A panel-matching action puzzle on a 6x12 grid. Swap adjacent rune panels to crea
 
 ## Related Pages
 
+- [[Stormglass]] -- Challenges are a primary source of Stormglass currency
 - [[Haven]] -- Library room boosts challenge discovery
 - [[Prestige]] -- Challenges require P1+ and reward prestige ranks
 - [[Achievements]] -- Track challenge wins across all game types and difficulties

@@ -113,5 +113,6 @@ The [[Haven]] provides several bonuses that make fishing faster and more rewardi
 
 - [[Haven]] -- Fishing-related Haven upgrades
 - [[Stormbreaker Path]] -- The full Storm Leviathan to Stormbreaker journey
+- [[Stormglass]] -- Storm Sigils can boost fishing speed (Sigil of the Tide)
 - [[Items]] -- Item rarity and equipment
 - [[Achievements]] -- Fishing rank milestones and catch achievements

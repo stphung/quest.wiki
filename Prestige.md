@@ -126,6 +126,7 @@ Certain game systems are only available after reaching specific prestige ranks:
 | [[Challenges]] | P1+ | Minigames start appearing randomly |
 | [[Haven]] | P10+ | Account-level base building with bonuses |
 | [[Soulforge]] | P15+ | Equipment enhancement system |
+| [[Stormglass]] | P15+ | Currency for invoking challenges, time surges, and Storm Sigils |
 
 ## Vault: Keeping Items Through Prestige
 
@@ -150,4 +151,5 @@ This is especially valuable for preserving high-rarity items from late-game zone
 - [[Zones and Progression]] -- Zone prestige requirements
 - [[Haven]] -- Account-level bonuses and the Vault
 - [[Soulforge]] -- Equipment enhancement
+- [[Stormglass]] -- Currency and Storm Sigils (unlocks at P15+)
 - [[Strategy Guide]] -- Prestige timing and efficiency tips

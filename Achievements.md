@@ -138,3 +138,4 @@ Note that kill counts, boss kills, dungeon completions, and fish catches are tra
 - [[Dungeons]] -- Dungeon completion achievements
 - [[Haven]] -- Haven building achievements
 - [[Soulforge]] -- Enhancement level achievements
+- [[Stormglass]] -- Stormglass currency and Storm Sigils system

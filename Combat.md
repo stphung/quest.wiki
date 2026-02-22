@@ -22,6 +22,10 @@ Combat is turn-based on a timer:
 
 Bosses and elites hit harder and faster than regular enemies.
 
+### Boss Enrage Timer
+
+All bosses have a **60-second enrage timer**. If you can't defeat a boss within 60 seconds, it enrages and instantly kills your hero. This prevents infinite stalemate fights where neither side can kill the other. The remaining time is displayed during boss fights.
+
 ## The Damage Pipeline
 
 When your hero attacks an enemy, damage is calculated in this order:
@@ -166,4 +170,5 @@ See [[Equipment]] for details on item generation, rarity tiers, and affixes.
 - [[Equipment]] -- Item rarity, affixes, and auto-equip scoring
 - [[Zones and Progression]] -- All zones and boss encounters
 - [[Prestige]] -- How prestige bonuses affect combat
+- [[Stormglass]] -- Storm Sigils provide additional combat bonuses
 - [[Dungeons]] -- Dungeon combat with elites and treasure

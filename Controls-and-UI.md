@@ -38,11 +38,12 @@ The main game screen shows your hero auto-battling. These controls are available
 | **P** | Prestige (when eligible) |
 | **H** | Open Haven overlay (when discovered, P10+) |
 | **S** | Open Soulforge overlay (when discovered, P15+) |
+| **G** | Open Stormglass Exchange (when discovered, P15+) |
 | **A** | Open Achievement browser |
 | **Tab** | Open Challenge menu (when challenges are available) |
-| **G** | Open Stormglass Exchange (when Stormglass is unlocked, P15+) |
 | **!** | File a bug report (opens a pre-filled GitHub issue in your browser) |
 | **U** | Toggle update details (when update is available) |
+| **?** | Open help overlay |
 
 > **Pro Tip:** Combat is fully automatic. You don't need to press any keys to fight, loot, or equip items. The game handles everything for you.
 
@@ -84,6 +85,7 @@ Opened with **S** from the main game screen.
 
 | Key | Action |
 |-----|--------|
+| **Left / Right** | Toggle Soul Tithe (for +5/+6/+7 only) |
 | **Enter** | Confirm enhancement attempt |
 | **Esc** | Cancel |
 
@@ -97,13 +99,38 @@ Opened with **S** from the main game screen.
 
 Opened with **G** from the main game screen (requires P15+).
 
+**Main Menu:**
+
 | Key | Action |
 |-----|--------|
 | **Up / Down** | Navigate exchange options |
-| **Enter** | Select option (Invoke Challenge, Chrono Surge, Etch Storm Sigils) |
-| **Esc** | Close Stormglass Exchange |
+| **Enter** | Select option |
+| **Esc** | Close exchange |
 
-**Invoke Challenge** costs 3,000 Stormglass to immediately trigger a new challenge. **Chrono Surge** accelerates game time at various durations and costs. **Etch Storm Sigils** opens the sigil etching screen where you pick 1 of 3 randomly rolled sigils.
+**Invoke Trial:**
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Select challenge type |
+| **Enter** | Start selected challenge |
+| **Esc** | Cancel |
+
+**Chrono Surge:**
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Select time duration |
+| **Enter** | Start surge |
+| **Esc** | Cancel |
+
+**Storm Sigils:**
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Navigate sigil slots |
+| **Enter** | Unlock slot / etch / reroll |
+| **Left / Right** | Select among 3 sigil choices |
+| **Esc** | Back to menu |
 
 ---
 
@@ -263,6 +290,7 @@ Various events show modal dialogs that block other input:
 | Offline welcome report | Any key |
 | Haven discovery | **Enter** or **Esc** |
 | Soulforge discovery | **Enter** or **Esc** |
+| Stormglass discovery | **Enter** or **Esc** |
 | Achievement unlocked | **Enter**, **Esc**, or **Space** |
 | Storm Leviathan encounter | **Enter** |
 
@@ -368,4 +396,5 @@ Debug options include triggering dungeons, fishing sessions, all challenge types
 - [[Challenges]] -- Detailed minigame guides
 - [[Haven]] -- Haven room tree and bonuses
 - [[Soulforge]] -- Equipment enhancement system
+- [[Stormglass]] -- Stormglass Exchange and Storm Sigils
 - [[Achievements]] -- Achievement tracking
