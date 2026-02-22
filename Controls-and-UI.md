@@ -381,11 +381,12 @@ If you launch Quest with the `--debug` flag, a debug menu is available:
 | Key | Action |
 |-----|--------|
 | **Backtick (`)** | Toggle debug menu |
-| **Up / Down** | Navigate debug options |
+| **Left / Right** | Switch category tab (Challenges, World, Resources, Items) |
+| **Up / Down** | Navigate options within tab |
 | **Enter** | Trigger selected option |
 | **Esc** | Close debug menu |
 
-Debug options include triggering dungeons, fishing sessions, all challenge types, and Haven/Soulforge discovery. This is for testing only and not part of normal gameplay.
+Debug options include triggering dungeons, fishing sessions, all challenge types, Haven/Soulforge discovery, granting Stormglass, and etching sigils. This is for testing only and not part of normal gameplay.
 
 ---
 
