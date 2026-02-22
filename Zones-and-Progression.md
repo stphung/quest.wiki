@@ -114,10 +114,13 @@ In each subzone, you fight regular enemies one at a time. After defeating **10 e
 
 ### Dying to a Boss
 
-If a boss kills you, don't worry:
+If a boss kills you, don't worry too much:
 - Your kill counter partially resets -- you only need **5 more kills** (not 10) to trigger the boss again
 - No prestige rank is lost
-- No zone progress is lost (you stay in the same subzone)
+- **Subzone boss death**: You stay in the same subzone
+- **Zone boss death** (the final boss of a zone): You are **reset to subzone 1** of the current zone, which means you'll need to fight through all subzones again to rechallenge the zone boss
+
+Zone boss deaths are more punishing to encourage you to be well-prepared before attempting the final boss of a zone.
 
 ### Item Level Scaling
 

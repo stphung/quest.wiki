@@ -40,6 +40,8 @@ The main game screen shows your hero auto-battling. These controls are available
 | **S** | Open Soulforge overlay (when discovered, P15+) |
 | **A** | Open Achievement browser |
 | **Tab** | Open Challenge menu (when challenges are available) |
+| **G** | Open Stormglass Exchange (when Stormglass is unlocked, P15+) |
+| **!** | File a bug report (opens a pre-filled GitHub issue in your browser) |
 | **U** | Toggle update details (when update is available) |
 
 > **Pro Tip:** Combat is fully automatic. You don't need to press any keys to fight, loot, or equip items. The game handles everything for you.
@@ -88,6 +90,20 @@ Opened with **S** from the main game screen.
 **Hammering Phase:** No input accepted (animation playing).
 
 **Result Phase:** Any key returns to the menu.
+
+---
+
+## Stormglass Exchange
+
+Opened with **G** from the main game screen (requires P15+).
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Navigate exchange options |
+| **Enter** | Select option (Invoke Challenge, Chrono Surge, Etch Storm Sigils) |
+| **Esc** | Close Stormglass Exchange |
+
+**Invoke Challenge** costs 3,000 Stormglass to immediately trigger a new challenge. **Chrono Surge** accelerates game time at various durations and costs. **Etch Storm Sigils** opens the sigil etching screen where you pick 1 of 3 randomly rolled sigils.
 
 ---
 

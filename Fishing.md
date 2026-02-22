@@ -72,7 +72,7 @@ The Storm Leviathan is the ultimate fishing challenge -- a legendary creature th
 The Storm Leviathan hunt is a progressive 10-encounter saga:
 
 1. At rank 40, each time you catch a **Legendary** fish, there's a chance of a Leviathan encounter
-2. Encounter chances decrease with each sighting: 8%, 6%, 5%, 4%, 3%, 2%, 1.5%, 1%, 0.5%, 0.25%
+2. Encounter chances follow a narrative arc -- rising as the beast grows bold, then falling as it becomes wary: 5%, 3%, 4%, 5%, 4%, 3%, 2%, 1.5%, 1%, 0.8%
 3. For the first 10 encounters, the Leviathan escapes -- each encounter is a story moment
 4. After 10 encounters, you gain a **25% catch chance** per Legendary fish
 5. Catching the Storm Leviathan awards **10,000-15,000 XP**

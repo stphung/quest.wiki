@@ -111,6 +111,7 @@ As you play, new systems unlock through **discoveries** -- random events that tr
 - **Challenges**: At Prestige 1+, you'll gradually discover playable minigames (Chess, Go, Minesweeper, Snake, and more).
 - **Haven**: At Prestige 10+, you'll discover Haven, an account-level base where you build rooms that provide permanent bonuses.
 - **Soulforge**: At Prestige 15+, you'll discover the Soulforge, where you can enhance equipment slots for permanent stat boosts.
+- **Stormglass**: At Prestige 15+, challenge wins award Stormglass currency. Spend it on Storm Sigils for permanent passive bonuses to damage, XP, crit, and more. See [[Stormglass and Storm Sigils]] for details.
 
 ## Offline Progress
 

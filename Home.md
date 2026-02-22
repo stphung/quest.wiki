@@ -21,6 +21,7 @@ Quest is designed to run in the background. Leave it going while you work, check
 | [[Challenges]] | 10 playable minigames (Chess, Go, Snake, Minesweeper, and more) | Prestige 1+ |
 | [[Haven]] | Account-level base building with combat and QoL bonuses | Prestige 10+ |
 | [[Soulforge]] | Equipment enhancement system (+0 to +10 per slot) | Prestige 15+ |
+| [[Stormglass and Storm Sigils]] | Currency from challenges; spend on sigil slots for passive bonuses | Prestige 15+ |
 | [[Achievements]] | Track milestones across combat, exploration, and progression | Start |
 
 ## Endgame Path
@@ -34,6 +35,7 @@ The ultimate goal is to forge the **Stormbreaker**, a legendary weapon needed to
 - [[Prestige]] -- The prestige system explained
 - [[Strategy Guide]] -- Tips for efficient progression
 - [[Stormbreaker Path]] -- How to forge the legendary weapon
+- [[Stormglass and Storm Sigils]] -- Stormglass currency and sigil bonuses
 - [[Controls and UI]] -- Keyboard shortcuts and UI guide
 
 ## Installation

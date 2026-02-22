@@ -29,7 +29,7 @@ Your goal each cycle: reach the level threshold, prestige, spend your ranks on H
 
 Your first prestige requires **level 10**. This goes quickly in the Meadow. Don't wait -- prestige as soon as you can. The 1.5x XP multiplier from P1 makes your second cycle noticeably faster.
 
-> **Pro Tip:** Dying to a boss is free. There's no penalty for losing -- you keep your level and XP. The game just resets you to 5 kills from the next boss attempt.
+> **Pro Tip:** Dying to a subzone boss is relatively painless -- you keep your level and XP, and only need 5 more kills to retry. Dying to a **zone boss** (the final boss of a zone) is a bit harsher: it resets you back to subzone 1 of that zone. Either way, no prestige is ever lost.
 
 ---
 
@@ -74,7 +74,7 @@ Attribute modifiers are calculated as `(value - 10) / 2`. Points are distributed
 
 At P1+, you'll start discovering **challenge minigames** every ~2 hours on average. When the challenge banner appears at the top of your screen, press **Tab** to open the challenge menu.
 
-Challenges are optional but rewarding -- winning gives bonus XP. There are 10 different minigames ranging from chess and Go to snake and minesweeper. See [[Challenges]] for details on each one.
+Challenges are optional but rewarding -- winning gives prestige bonuses and, at P15+, **Stormglass** currency that you can spend on [[Stormglass and Storm Sigils|Storm Sigils]] for permanent passive bonuses. There are 10 different minigames ranging from chess and Go to snake and minesweeper. See [[Challenges]] for details on each one.
 
 > **Pro Tip:** You can decline challenges you don't enjoy by pressing **D** in the challenge menu. New ones will appear over time.
 
@@ -179,7 +179,7 @@ The Soulforge lets you enhance each of your 7 equipment slots from +0 to +10. En
 
 See [[Soulforge]] for the full mechanics, but here's the key insight: **levels +1 through +4 are guaranteed successes at 1 PR each.** Get all 7 slots to +4 early (28 PR total). That alone gives +20% stat multiplier to every equipment slot.
 
-Beyond +4, success rates drop and failure causes level loss. Don't push past +4 until you have prestige ranks to spare.
+Beyond +4, success rates drop and failure causes level loss. For +5 through +7, you can use **Soul Tithe** to pay extra PR for guaranteed success (4/6/8 PR respectively). Don't push past +4 until you have prestige ranks to spare.
 
 ---
 
@@ -222,11 +222,11 @@ To fully maximize Haven (all rooms T3, Fishing Dock T4, Storm Forge T1), you nee
 The optimal Soulforge strategy at this stage:
 
 1. **All slots to +4** (28 PR, guaranteed) -- 1.20x multiplier per slot
-2. **Push weapon to +7** (9 more PR for +5/+6/+7 attempts) -- damage matters most
+2. **Push weapon to +7** using Soul Tithe (18 PR for guaranteed +5/+6/+7) -- damage matters most
 3. **Push armor to +5 or +6** -- survivability
 4. **Other slots to +5 as budget allows**
 
-Past +7, success rates are brutal (30%/20%/10%) with increasing penalties. Only push to +10 if you have dozens of spare prestige ranks and patience.
+Past +7, success rates are brutal (30%/20%/10%) with increasing penalties and no Soul Tithe option. Only push to +10 if you have dozens of spare prestige ranks and patience.
 
 > **Pro Tip:** The +10 enhancement gives a 2.50x stat multiplier -- more than double +4's 1.20x. It's incredibly powerful but the road there is paved with failed attempts.
 
@@ -247,12 +247,19 @@ The Expanse is a massive difficulty wall:
 
 You'll need **P50+** to farm here comfortably. The Expanse is about pushing your prestige rank as high as possible and seeing how far you can scale.
 
+### Storm Sigils (P15+)
+
+Once you're earning Stormglass from challenge wins, start investing in **Storm Sigils** through the Stormglass Exchange (press **G**). Sigils provide permanent passive bonuses across 11 categories (XP, Damage, DR, Crit, Drop Rate, HP, Fishing Speed, Offline XP, Attack Speed, Double Strike, Regen Delay).
+
+The sigil pool rotates daily (5 of 11 effect types available each day), so check back regularly. Each etch presents 3 random sigils -- pick the one that best fits your build. Prioritize **Damage %** and **XP %** sigils early, then fill in utility slots with **Crit %**, **Attack Speed %**, or **Drop Rate %** as you unlock more sigil slots.
+
 ### Endgame Optimization Checklist
 
 - [ ] All Haven rooms built and upgraded to T3 (War Room and Vault are priorities)
 - [ ] Fishing Dock at T4 for max fishing rank
 - [ ] Storm Forge built, Stormbreaker forged
 - [ ] All Soulforge slots at +4 minimum, weapon at +7+
+- [ ] Storm Sigils: all 5 slots unlocked and etched with high-grade sigils
 - [ ] Vault preserving your best items through each prestige
 - [ ] God items obtained (Asprika, Sleipnir, Megingjord) for massive endgame bonuses
 - [ ] Prestige as soon as you hit the level threshold every cycle
@@ -276,7 +283,7 @@ The prestige multiplier has diminishing returns (`1 + 0.5 * rank^0.7`), so each 
 ### Combat Efficiency
 - **Prestige multiplier is king.** The fastest way to get stronger is to prestige more, not to grind longer in one cycle.
 - **Zone-based enemy stats** mean you can't outlevel a zone. Push to higher zones for better rewards, but if you're dying a lot, prestige first for more power.
-- **Boss retry only costs 5 kills** (not 10) after dying. Don't be afraid to challenge bosses early.
+- **Boss retry only costs 5 kills** (not 10) after dying. Dying to a zone boss resets you to subzone 1 though, so gear up before attempting final bosses.
 
 ### Item Strategy
 - **Mob drops** cap at Epic rarity. Only bosses can drop Legendary items (2% chance for normal bosses, 5% for Zone 10's final boss).
@@ -325,4 +332,5 @@ The prestige multiplier has diminishing returns (`1 + 0.5 * rank^0.7`), so each 
 - [[Dungeons]] -- Dungeon exploration guide
 - [[Challenges]] -- All 10 challenge minigames
 - [[Achievements]] -- Achievement tracking
+- [[Stormglass and Storm Sigils]] -- Stormglass currency and Storm Sigils
 - [[Controls-and-UI]] -- Keyboard controls reference

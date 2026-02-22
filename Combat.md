@@ -128,15 +128,20 @@ Your effective XP gain is modified by several sources:
 
 These all stack, so at high prestige with good WIS/CHA and Haven bonuses, you can earn XP many times faster than a fresh character.
 
+## Boss Enrage Timer
+
+Bosses have a **60-second enrage timer**. If you haven't defeated a boss within 60 seconds, it enters an enraged state with increased damage output. This prevents infinite stalemate situations where your hero and the boss trade blows indefinitely. If you're hitting the enrage timer regularly, you likely need more prestige ranks or better gear before attempting that boss.
+
 ## Death
 
 When your hero dies:
 
 - **To a regular enemy**: You respawn and continue (no penalty)
-- **To a boss**: Your kill counter resets partially. You need 5 more kills to retry the boss (instead of the usual 10). No prestige loss.
+- **To a zone boss**: You are **reset to subzone 1** of the current zone, and your kill counter resets partially. You need 5 more kills to trigger the boss again (instead of the usual 10). No prestige loss.
+- **To a subzone boss**: Your kill counter resets partially. You need 5 more kills to retry the boss. No prestige loss. You stay in the same subzone.
 - **In a dungeon**: You exit the dungeon. No prestige or zone progress lost.
 
-Death is never permanent and never costs you prestige rank. The boss retry mechanic is intentionally forgiving -- it only takes 5 kills to get another shot.
+Death is never permanent and never costs you prestige rank. The boss retry mechanic is intentionally forgiving -- it only takes 5 kills to get another shot. Note that dying to a **zone boss** (the final boss of a zone) is more punishing than dying to a subzone boss, since it resets you back to the first subzone.
 
 ## Item Drops
 

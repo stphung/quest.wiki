@@ -62,7 +62,9 @@ Action games (Snake, Skyward Gauntlet, Containment Breach, Sigil Surge) run at ~
 
 ## Rewards
 
-Winning a challenge earns you prestige ranks and/or other bonuses based on difficulty. Losing or forfeiting grants nothing.
+Winning a challenge earns you **Stormglass** currency (at Prestige 15+) in addition to prestige ranks and other bonuses based on difficulty. Stormglass is used to unlock [[Stormglass and Storm Sigils|Storm Sigil]] slots and etch sigils for permanent passive bonuses. Higher difficulty challenges award more Stormglass. Losing or forfeiting grants nothing.
+
+Below P15, challenge rewards are limited to prestige ranks and other bonuses.
 
 ## Discovery Weights
 

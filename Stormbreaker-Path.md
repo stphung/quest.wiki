@@ -87,20 +87,20 @@ With Fishing Dock T3 (100% double fish), you catch two fish for every one -- cut
 
 Once you reach **rank 40** (The Unchained), something stirs in the deep. Each time you catch a Legendary fish, there's a chance to trigger a **Storm Leviathan encounter**.
 
-The Leviathan must be encountered 10 times before you can catch it. Each encounter has a decreasing trigger chance:
+The Leviathan must be encountered 10 times before you can catch it. Each encounter has a trigger chance that follows a narrative arc -- the beast grows bold in the middle, then becomes wary toward the end:
 
-| Encounter | Trigger Chance |
-|-----------|---------------|
-| 1st | 8% per legendary fish |
-| 2nd | 6% |
-| 3rd | 5% |
-| 4th | 4% |
-| 5th | 3% |
-| 6th | 2% |
-| 7th | 1.5% |
-| 8th | 1% |
-| 9th | 0.5% |
-| 10th | 0.25% |
+| Encounter | Trigger Chance | Lore Moment |
+|-----------|---------------|-------------|
+| 1st | 5% per legendary fish | Ripples |
+| 2nd | 3% | The Shadow |
+| 3rd | 4% | Emergence |
+| 4th | 5% | Known |
+| 5th | 4% | First Strike |
+| 6th | 3% | Fury |
+| 7th | 2% | Blood in Water |
+| 8th | 1.5% | The Long Night |
+| 9th | 1% | Exhaustion |
+| 10th | 0.8% | Legend |
 
 Each encounter shows a dramatic modal -- the Leviathan surfaces, thrashes, and escapes. These are lore moments showing you getting closer to your quarry.
 
