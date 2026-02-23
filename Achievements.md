@@ -29,11 +29,11 @@ Track prestige milestones and zone completions.
 | Achievement | Requirement |
 |------------|-------------|
 | First Prestige | Prestige for the first time |
-| Prestige milestones | P5, P10, P15, P20, P25, P30, P40, P50, P75, P100, Eternal |
+| Prestige milestones | P5, P10, P15, P20, P25, P30, P40, P50, P70, P90, P100 (Eternal) |
 | Zone 1-10 Complete | Fully clear each zone's subzones |
 | The Stormbreaker | Forge Stormbreaker |
 | Storm's End | Defeat Zone 10's final boss |
-| Expanse Cycle I-IV | Complete cycles of The Expanse (Zone 11) |
+| Beyond Infinity | Complete a cycle of The Expanse (Zone 11) |
 
 ### Challenges
 Track wins across all 10 challenge types and 4 difficulty levels.
@@ -81,7 +81,7 @@ Track discoveries and progression in side systems.
 | Fully Tempered | Enhance all slots to +4 |
 | Journeyman Smith | Enhance any slot to +5 |
 | Soulforge Adept / Savant / Master / Grandmaster | Enhance to +6, +7, +8, +9 |
-| Master Smith | Enhance any slot to +10 |
+| Soulforge Ascendant | Enhance any slot to +10 |
 | Soul Convergence | Enhance all slots to +7 |
 
 ### Stats
@@ -106,6 +106,35 @@ When you unlock an achievement, a notification appears in your combat log and a 
 
 Unviewed achievements show a badge indicator. Opening the Achievement Browser clears this indicator.
 
+## Titles
+
+Some achievements grant **titles** -- display names that appear after your character's name (e.g., "Hero, Godslayer"). There are 44 titles across combat, challenges, exploration, and enhancement categories.
+
+### How to Use Titles
+
+1. Open the **Achievement Browser** (press **A** from the main game screen)
+2. Press **T** to open the **Title Browser**
+3. Browse your unlocked titles with **Up/Down**
+4. Press **Enter** to select a title, or **Backspace** to clear your current title
+5. Press **Esc** to close
+
+Your selected title is account-wide and appears in:
+- The stats panel header (next to your character name)
+- The character select screen
+- Achievement browser entries show a ✦ indicator for achievements that grant titles
+
+### Title Examples
+
+| Category | Achievement | Title |
+|----------|------------|-------|
+| Combat | Slayer XV (1B kills) | Annihilator |
+| Combat | Boss Hunter XV (10M bosses) | Godslayer |
+| Level | Level 1500 | Transcendent |
+| Prestige | Eternal (P100) | Everlasting |
+| Challenge | Grand Champion | Grand Champion |
+| Exploration | Storm Leviathan | Leviathan Slayer |
+| Enhancement | Soulforge Ascendant (+10) | Soulforged |
+
 ## Achievement Browser
 
 You can browse all achievements by category from the game screen. The browser shows:
@@ -115,6 +144,9 @@ You can browse all achievements by category from the game screen. The browser sh
 - For multi-stage achievements (like Slayer I-XV), your current progress toward the next tier
 - The character that unlocked each achievement (if applicable)
 - The unlock timestamp
+- A ✦ indicator on achievements that grant titles
+
+Press **T** to open the Title Browser from within the Achievement Browser.
 
 ## Retroactive Unlocking
 
@@ -127,7 +159,8 @@ Note that kill counts, boss kills, dungeon completions, and fish catches are tra
 - **Achievements are permanent.** Once unlocked, they stay unlocked forever, even across new characters.
 - **Check the browser regularly.** It's a great way to see what milestones are coming up next and plan your goals.
 - **Challenge achievements reward breadth.** Winning each challenge at each difficulty gives you a large collection of achievements.
-- **Some achievements are endgame.** Storm Leviathan, Master Smith (+10), and Expanse Cycles are designed to be long-term goals that take many prestige cycles to reach.
+- **Some achievements are endgame.** Storm Leviathan, Soulforge Ascendant (+10), and Beyond Infinity are designed to be long-term goals that take many prestige cycles to reach.
+- **Titles are cosmetic rewards.** Some achievements grant display titles that appear after your character's name. Browse and select titles with [T] in the Achievement Browser.
 
 ## Related Pages
 

@@ -166,7 +166,19 @@ Opened with **A** from the main game screen.
 |-----|--------|
 | **Left / Right** | Switch achievement category |
 | **Up / Down** | Scroll achievement list |
+| **T** | Open Title Browser |
 | **Esc** or **A** | Close browser |
+
+### Title Browser
+
+Opened with **T** from the Achievement Browser.
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Navigate title list |
+| **Enter** | Select title |
+| **Backspace** | Clear current title |
+| **Esc** | Close Title Browser |
 
 ---
 
