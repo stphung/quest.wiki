@@ -21,7 +21,7 @@ Track your highest character level.
 |------------|-------------|
 | Level 10 | Reach level 10 |
 | Level 25 | Reach level 25 |
-| Level 50, 75, 100, 150, 200, 300, 500, 750, 1000, 1500 | Progressively higher levels |
+| Level 50, 100, 150, 200, 250, 500, 750, 1000, 1500 | Progressively higher levels |
 
 ### Progression
 Track prestige milestones and zone completions.
@@ -72,7 +72,7 @@ Track discoveries and progression in side systems.
 | Haven Builder I-II | Build Haven room milestones |
 | Haven Architect | Build all Haven rooms |
 
-**Soulforge:**
+### Progression (Soulforge)
 
 | Achievement | Requirement |
 |------------|-------------|
@@ -83,6 +83,7 @@ Track discoveries and progression in side systems.
 | Soulforge Adept / Savant / Master / Grandmaster | Enhance to +6, +7, +8, +9 |
 | Soulforge Ascendant | Enhance any slot to +10 |
 | Soul Convergence | Enhance all slots to +7 |
+| Persistent Hammering | Perform 100 total enhancement attempts |
 
 ### Stats
 
@@ -150,7 +151,7 @@ Press **T** to open the Title Browser from within the Achievement Browser.
 
 ## Retroactive Unlocking
 
-If you load a character that has already passed certain milestones (for example, a level 120 character), achievements for earlier milestones (Level 10, 25, 50, 75, 100) are automatically retroactively unlocked. This also applies to Haven tier milestones.
+If you load a character that has already passed certain milestones (for example, a level 120 character), achievements for earlier milestones (Level 10, 25, 50, 100) are automatically retroactively unlocked. This also applies to Haven tier milestones.
 
 Note that kill counts, boss kills, dungeon completions, and fish catches are tracked in the achievements file and cannot be retroactively synced -- they only count going forward.
 

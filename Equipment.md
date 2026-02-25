@@ -157,11 +157,11 @@ The item's rarity matches the fish's rarity. Item level is based on the zone you
 
 When an item drops, the game automatically decides whether it's an upgrade using a weighted scoring system:
 
-1. Each item is scored based on its attribute bonuses, affix values, and how well they match your character's current build
-2. Attributes that your character already has high values in are weighted more heavily (reinforcing your natural strengths)
-3. If the new item scores higher than your current item in that slot, it's equipped automatically
+1. Each item has an intrinsic **power score** based on its attribute bonuses and weighted affix values (see table below)
+2. The scoring is character-independent -- it doesn't consider your current build or attributes
+3. If the new item's power score is higher than your current item in that slot, it's equipped automatically
 
-You don't need to manage equipment manually. The auto-equip system is smart enough to value damage affixes highly for offense-focused builds and HP/defense for tankier builds.
+You don't need to manage equipment manually. God (Mythic) items are never auto-replaced by lower rarity items.
 
 ### Affix Score Weights
 

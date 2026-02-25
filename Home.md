@@ -23,6 +23,7 @@ Quest is designed to run in the background. Leave it going while you work, check
 | [[Soulforge]] | Equipment enhancement system (+0 to +10 per slot) | Prestige 15+ |
 | [[Stormglass]] | Currency for invoking challenges, time surges, and Storm Sigils | Prestige 15+ |
 | [[Achievements]] | Track milestones across combat, exploration, and progression | Start |
+| Time Vault | Save history browser with branching and cloud sync via GitHub | Start |
 
 ## Endgame Path
 

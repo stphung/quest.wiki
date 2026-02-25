@@ -313,7 +313,7 @@ The prestige multiplier has diminishing returns (`1 + 0.5 * rank^0.7`), so each 
 
 ### Achievement Hunting
 - Press **A** to open the achievement browser anytime.
-- Achievements span 5 categories: Combat, Level, Progression, Challenges, and Exploration.
+- Achievements span 6 categories: Combat, Level, Progression, Challenges, Exploration, and Stats.
 - Some achievements are progression gates (like TheStormbreaker for Zone 10).
 
 ---

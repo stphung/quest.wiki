@@ -72,7 +72,7 @@ Each prestige rank has a name, a level requirement, and an XP multiplier. The mu
 | 20 | Eternal | 235 | 5.07x |
 | 25 | Eternal | 310 | 5.76x |
 | 30 | Eternal | 385 | 6.41x |
-| 50 | Eternal | 685 | 9.84x |
+| 50 | Eternal | 685 | 8.73x |
 
 From rank 20 onward, all ranks are named "Eternal" and the level requirement increases by 15 per rank. The XP multiplier continues to grow, but with diminishing returns -- each rank gives a smaller boost than the last.
 
@@ -126,7 +126,7 @@ Certain game systems are only available after reaching specific prestige ranks:
 | [[Challenges]] | P1+ | Minigames start appearing randomly |
 | [[Haven]] | P10+ | Account-level base building with bonuses |
 | [[Soulforge]] | P15+ | Equipment enhancement system |
-| [[Stormglass]] | P15+ | Currency for invoking challenges, time surges, and Storm Sigils |
+| [[Stormglass and Storm Sigils]] | P15+ | Currency for invoking challenges, time surges, and Storm Sigils |
 
 ## Vault: Keeping Items Through Prestige
 

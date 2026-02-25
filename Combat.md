@@ -30,21 +30,21 @@ All bosses have a **60-second enrage timer**. If you can't defeat a boss within 
 
 When your hero attacks an enemy, damage is calculated in this order:
 
-1. **Base damage** from your attributes (STR gives physical damage, INT gives magic damage)
-2. **Equipment affixes** that boost damage % are applied
-3. **Giant's Might** (Megingjord god item) multiplies damage by +150% if equipped
-4. **Haven Armory bonus** (if you have one) adds a percentage multiplier
-5. **Prestige flat damage** is added (a flat bonus based on your prestige rank)
-6. **Enemy defense** is subtracted (minimum 1 damage)
-7. **Divine Bulwark** (Asprika god item) reduces incoming enemy damage by 30% if equipped (applied after defense on enemy attacks)
-8. **Critical hit check** -- if the hit crits, damage is doubled (2x base multiplier, increased by equipment affixes)
-9. **Double Strike** (from Haven War Room) -- chance to immediately attack again
+1. **Base damage** from your attributes (STR gives physical damage, INT gives magic damage, plus equipment bonuses)
+2. **Giant's Might** (Megingjord god item) multiplies damage by +150% if equipped
+3. **Haven Armory bonus** (if you have one) adds a percentage multiplier
+4. **Prestige flat damage** is added (a flat bonus based on your prestige rank)
+5. **Enemy defense** is subtracted (minimum 1 damage)
+6. **Critical hit check** -- if the hit crits, damage is doubled (2x base multiplier, increased by equipment affixes)
+7. **Double Strike** (from Haven War Room or Storm Sigils) -- chance to immediately attack again
+
+**Windborne** (Sleipnir god item) doubles your attack speed, letting you attack twice as fast. It also reduces HP regen delay, dungeon travel time, and fishing timers by 50%.
+
+**Divine Bulwark** (Asprika god item) reduces incoming enemy damage by 30% (applied after defense on enemy attacks).
 
 Damage always deals at least 1, even against heavily armored enemies.
 
 When enemies hit you, **damage reflection** (from equipment affixes) bounces a percentage of the damage back to the attacker.
-
-**Windborne** (Sleipnir god item) doubles your attack speed, letting you attack twice as fast. It also reduces HP regen delay, dungeon travel time, and fishing timers by 50%.
 
 ### Your Damage Stats
 
@@ -98,7 +98,7 @@ Higher prestige ranks give flat combat bonuses that are applied every fight. The
 
 | Bonus | Formula | P1 | P5 | P10 | P20 | P30 |
 |-------|---------|-----|-----|------|------|------|
-| Flat Damage | 5.0 x rank^0.7 | +5 | +15 | +25 | +40 | +52 |
+| Flat Damage | 5.0 x rank^0.7 | +5 | +15 | +25 | +40 | +54 |
 | Flat Defense | 3.0 x rank^0.6 | +3 | +7 | +11 | +18 | +23 |
 | Crit Chance | +0.5% per rank (cap 15%) | +0.5% | +2.5% | +5% | +10% | +15% |
 | Flat HP | 15.0 x rank^0.6 | +15 | +39 | +59 | +90 | +115 |
@@ -134,13 +134,13 @@ These all stack, so at high prestige with good WIS/CHA and Haven bonuses, you ca
 
 ## Boss Enrage Timer
 
-Bosses have a **60-second enrage timer**. If you haven't defeated a boss within 60 seconds, it enters an enraged state with increased damage output. This prevents infinite stalemate situations where your hero and the boss trade blows indefinitely. If you're hitting the enrage timer regularly, you likely need more prestige ranks or better gear before attempting that boss.
+Bosses have a **60-second enrage timer**. If you haven't defeated a boss within 60 seconds, the boss enrages and **instantly kills your hero**. This prevents infinite stalemate situations where your hero and the boss trade blows indefinitely. If you're hitting the enrage timer regularly, you likely need more prestige ranks or better gear before attempting that boss.
 
 ## Death
 
 When your hero dies:
 
-- **To a regular enemy**: You respawn and continue (no penalty)
+- **To a regular enemy**: You respawn and continue. After 3 consecutive deaths to regular mobs, you're automatically retreated to the last safe zone (the highest zone where you've defeated the boss). A 30-second mob fight timeout also triggers an auto-retreat if a single fight takes too long.
 - **To a zone boss**: You are **reset to subzone 1** of the current zone, and your kill counter resets partially. You need 5 more kills to trigger the boss again (instead of the usual 10). No prestige loss.
 - **To a subzone boss**: Your kill counter resets partially. You need 5 more kills to retry the boss. No prestige loss. You stay in the same subzone.
 - **In a dungeon**: You exit the dungeon. No prestige or zone progress lost.

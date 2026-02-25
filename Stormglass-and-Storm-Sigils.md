@@ -4,7 +4,12 @@ Stormglass is a currency earned from completing [[Challenges|challenge minigames
 
 ## Earning Stormglass
 
-Stormglass is awarded when you **win** a challenge minigame. Higher difficulty challenges award more Stormglass. Losing or forfeiting a challenge grants nothing.
+Stormglass is earned from multiple sources:
+
+- **Challenge wins** -- Win any challenge minigame. Higher difficulty awards more Stormglass. Losing or forfeiting grants nothing.
+- **Item salvage** -- Salvaging unwanted equipment yields Stormglass.
+- **Dungeon treasure** -- Treasure rooms in dungeons can contain Stormglass.
+- **Soulforge consolation** -- Failed enhancement attempts at +5 or higher refund a portion as Stormglass.
 
 You can view your current Stormglass balance in the stats panel and in the Stormglass Exchange overlay.
 
@@ -14,11 +19,11 @@ Press **G** during gameplay to open the Stormglass Exchange. It offers three opt
 
 | Option | Cost | Effect |
 |--------|------|--------|
-| **Invoke Challenge** | 3,000 SG | Immediately triggers a new challenge minigame |
+| **Invoke Trial** | 3,000 SG | Immediately triggers a new challenge minigame |
 | **Chrono Surge** | 500 / 2,000 / 8,000 / 16,000 SG | Accelerates game time for 15min / 1hr / 4hr / 8hr |
 | **Etch Storm Sigils** | 25,000 SG per etch | Opens the sigil etching screen |
 
-**Invoke Challenge** is useful when you want to grind Stormglass faster -- spend some to earn more. **Chrono Surge** provides a burst of accelerated progression at various price points and durations.
+**Invoke Trial** is useful when you want to grind Stormglass faster -- spend some to earn more. **Chrono Surge** provides a burst of accelerated progression at various price points and durations.
 
 ## Storm Sigils
 
@@ -40,7 +45,7 @@ Sigil slots must be unlocked with Stormglass before you can etch sigils into the
 
 Once a slot is unlocked, you can etch a sigil into it for **25,000 Stormglass**. Etching presents you with **3 randomly rolled sigils** -- you pick the one you want. Each sigil has a random effect type drawn from the daily rotation pool and a random value within that effect's range.
 
-You can re-etch (reroll) a slot at any time, but the reroll cost **doubles each time** (25,000 -> 50,000 -> 100,000 and so on). Choose wisely.
+You can re-etch (reroll) a slot at any time for the same flat cost of **25,000 Stormglass** per attempt.
 
 ### Daily Rotation
 
@@ -108,9 +113,9 @@ Grades are displayed with color coding -- S-tier sigils glow gold while lower gr
 ## Tips
 
 - **Check the daily rotation.** The pool changes every day, so a sigil type you need might appear tomorrow.
-- **Don't reroll too aggressively.** Reroll costs double each time. A B-grade sigil is still valuable.
+- **Don't reroll too aggressively.** Each reroll costs 25,000 SG. A B-grade sigil is still valuable.
 - **Prioritize slot unlocks over rerolls.** Having 5 mediocre sigils is better than 1 perfect sigil in most cases.
-- **Use Invoke Challenge wisely.** At 3,000 SG per challenge, it's an efficient way to grind when you have spare currency.
+- **Use Invoke Trial wisely.** At 3,000 SG per challenge, it's an efficient way to grind when you have spare currency.
 
 ## Related Pages
 

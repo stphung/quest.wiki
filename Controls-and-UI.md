@@ -41,9 +41,10 @@ The main game screen shows your hero auto-battling. These controls are available
 | **G** | Open Stormglass Exchange (when discovered, P15+) |
 | **A** | Open Achievement browser |
 | **Tab** | Open Challenge menu (when challenges are available) |
+| **T** | Open Time Vault (save history browser) |
+| **?** | Open help overlay (keyboard shortcuts reference) |
 | **!** | File a bug report (opens a pre-filled GitHub issue in your browser) |
 | **U** | Toggle update details (when update is available) |
-| **?** | Open help overlay |
 
 > **Pro Tip:** Combat is fully automatic. You don't need to press any keys to fight, loot, or equip items. The game handles everything for you.
 
@@ -150,8 +151,8 @@ If you have a **Vault** built in Haven, confirming opens the Vault item selectio
 | Key | Action |
 |-----|--------|
 | **Up / Down** | Navigate equipment slots |
-| **Enter** | Toggle item for preservation |
-| **Space** | Confirm prestige with selected items preserved |
+| **Space** | Toggle item for preservation |
+| **Enter** | Confirm prestige with selected items preserved |
 | **Esc** | Cancel prestige |
 
 The number of items you can preserve depends on your Vault tier (T1: 1 item, T2: 3 items, T3: 5 items).
@@ -290,6 +291,34 @@ Real-time game at ~60 FPS. Build walls to contain bouncing balls. Capture enough
 | **Space** | Swap runes |
 | **R** | Manual rise (force grid to advance) |
 | **Esc** | Forfeit |
+
+---
+
+## Time Vault
+
+Opened with **T** from the main game screen. The Time Vault is a save history browser with branching and optional cloud sync.
+
+**Browse Mode:**
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Navigate commit history |
+| **Left / Right** | Switch between branches |
+| **R** | Restore to selected commit |
+| **B** | Create a new branch from selected commit |
+| **X** | Delete selected branch (not the active branch) |
+| **L** | Link to GitHub (cloud sync setup) |
+| **Esc** or **T** | Close Time Vault |
+
+**When cloud-linked:**
+
+| Key | Action |
+|-----|--------|
+| **P** | Push saves to cloud |
+| **F** | Pull saves from cloud |
+| **C** | Change repository |
+| **K** | Update authentication token |
+| **U** | Unlink from cloud |
 
 ---
 
