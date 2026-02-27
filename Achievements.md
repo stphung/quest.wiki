@@ -152,7 +152,7 @@ Unviewed achievements show a badge indicator. Opening the Achievement Browser cl
 
 ## Titles
 
-Some achievements grant **titles** -- display names that appear after your character's name (e.g., "Hero, Godslayer"). There are 44 titles across combat, challenges, exploration, and enhancement categories.
+Some achievements grant **titles** -- display names that appear after your character's name (e.g., "Hero, Godslayer"). There are 50 titles across combat, level, prestige, challenges, exploration, enhancement, and Deep categories.
 
 ### How to Use Titles
 
@@ -179,6 +179,22 @@ Your selected title is account-wide and appears in:
 | Exploration | Storm Leviathan | Leviathan Slayer |
 | Enhancement | Soulforge Ascendant (+10) | Soulforged |
 | The Deep | Vanguard Overlord (Rank 5) | Vanguard Overlord |
+
+## Achievement Score
+
+Every achievement has a point value based on its difficulty tier. Your total achievement score is the sum of points from all unlocked achievements.
+
+| Tier | Points | Examples |
+|------|--------|---------|
+| Trivial | 5 | First kills, basic discoveries |
+| Easy | 10 | Early milestones (Level 10, Slayer I) |
+| Medium | 25 | Mid-game milestones (Zone completions, Journeyman wins) |
+| Hard | 50 | Challenging milestones (Master difficulty wins, P25) |
+| Very Hard | 100 | Endgame goals (P50, Soulforge Ascendant) |
+| Elite | 250 | Prestigious feats (Storm Leviathan, P100, 1B kills) |
+| Pinnacle | 500 | Ultimate achievements (Gateway opened, 10M bosses) |
+
+Your score is displayed in the browser title bar, the unlock modal, the achievement detail panel, and the Stats view.
 
 ## Achievement Browser
 

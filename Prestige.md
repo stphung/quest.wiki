@@ -21,6 +21,8 @@ When you prestige:
 - [[Soulforge]] enhancement levels
 - [[Achievements]] progress
 - Challenge minigame stats
+- [[Stormglass]] balance and sigil slots
+- [[The Deep]] state (guild rank, infrastructure, cleared layers, mercenaries, missions, Warband Marks)
 
 ## Prestige Tiers
 
@@ -126,7 +128,7 @@ Certain game systems are only available after reaching specific prestige ranks:
 | [[Challenges]] | P1+ | Minigames start appearing randomly |
 | [[Haven]] | P10+ | Account-level base building with bonuses |
 | [[Soulforge]] | P15+ | Equipment enhancement system |
-| [[Stormglass and Storm Sigils]] | P15+ | Currency for invoking challenges, time surges, and Storm Sigils |
+| [[Stormglass]] | P15+ | Currency for invoking challenges, time surges, and Storm Sigils |
 | [[The Deep]] | P15+ and first Endless kill | Endgame mercenary expedition system (opened with **D**) |
 
 ## Vault: Keeping Items Through Prestige

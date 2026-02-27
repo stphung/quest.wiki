@@ -183,7 +183,7 @@ Beyond +4, the **Soul Tithe** option lets you pay more prestige ranks for guaran
 
 ### The Deep Discovery (P15+)
 
-Also at P15+, you'll discover **[[The Deep]]** -- a mercenary expedition system where you recruit squads of mercenaries and send them on multi-hour missions into a vast underground labyrinth. Press **D** to open The Deep overlay once discovered.
+When you defeat **The Endless** (the Zone 11 cycle boss) for the first time at P15+, you unlock **[[The Deep]]** -- a mercenary expedition system where you recruit squads of mercenaries and send them on multi-hour missions into a vast underground labyrinth. This is a guaranteed trigger, not a random discovery. Press **D** to open The Deep overlay once discovered.
 
 The Deep runs on **real-time wall-clock time** -- missions take 2 to 24 hours and progress even while the game is closed. This gives you something meaningful to manage between prestige cycles.
 
@@ -192,7 +192,7 @@ The Deep runs on **real-time wall-clock time** -- missions take 2 to 24 hours an
 - Send mercs on **Supply Runs** to earn Warband Marks (the Deep's currency)
 - Use Marks to recruit more mercenaries and build infrastructure on cleared layers
 - Send **Breakthrough** missions to push deeper and unlock higher guild ranks
-- Each prestige resets your mercs and marks, but keeps your guild rank, cleared layers, and infrastructure
+- All Deep progress persists across prestige -- guild rank, cleared layers, infrastructure, mercs, marks, and active missions all carry over
 
 The Deep is a long-term side system. Don't feel pressured to optimize it immediately -- the infrastructure and guild rank you build persist permanently and compound across prestige cycles.
 
@@ -281,7 +281,7 @@ You'll need **P50+** to farm here comfortably. The Expanse is about pushing your
 
 ### The Deep Unlock (P15+)
 
-If your prestige rank is at least 15, your **first kill of The Endless** (the Expanse cycle boss) unlocks **The Deep**. Press **D** to open it.
+The Deep is discovered when you defeat **The Endless** (the Zone 11 cycle boss) for the first time at **Prestige 15+**. This is a guaranteed trigger -- not a random discovery like Haven or Soulforge. Press **D** to open it.
 
 The Deep runs in wall-clock time and is best treated as a parallel progression track:
 - Keep at least one mission active whenever possible
@@ -290,9 +290,9 @@ The Deep runs in wall-clock time and is best treated as a parallel progression t
 
 ### Storm Sigils (P15+)
 
-Once you're earning Stormglass from challenge wins, start investing in **Storm Sigils** through the Stormglass Exchange (press **G**). Sigils provide permanent passive bonuses across 11 categories (XP, Damage, DR, Crit, Drop Rate, HP, Fishing Speed, Offline XP, Attack Speed, Double Strike, Regen Delay).
+Once you're earning Stormglass from challenge wins, start investing in **Storm Sigils** through the Stormglass Exchange (press **G**). Sigils provide permanent passive bonuses across 12 categories (XP, Damage, DR, Crit, Drop Rate, HP, Fishing Speed, Offline XP, Attack Speed, Double Strike, Regen Delay, Chrono Overcharge).
 
-The sigil pool rotates daily (5 of 11 effect types available each day), so check back regularly. Each etch presents 3 random sigils -- pick the one that best fits your build. Prioritize **Damage %** and **XP %** sigils early, then fill in utility slots with **Crit %**, **Attack Speed %**, or **Drop Rate %** as you unlock more sigil slots.
+The sigil pool rotates daily (5 of 12 effect types available each day), so check back regularly. Each etch presents 3 random sigils -- pick the one that best fits your build. Prioritize **Damage %** and **XP %** sigils early, then fill in utility slots with **Crit %**, **Attack Speed %**, or **Drop Rate %** as you unlock more sigil slots.
 
 ### Endgame Optimization Checklist
 
@@ -339,7 +339,7 @@ The prestige multiplier has diminishing returns (`1 + 0.5 * rank^0.7`), so each 
 
 ### Achievement Hunting
 - Press **A** to open the achievement browser anytime.
-- Achievements span 6 categories: Combat, Level, Progression, Challenges, Exploration, and Stats.
+- Achievements span 7 categories: Combat, Level, Progression, Challenges, Exploration, Deep, and Stats.
 - Some achievements are progression gates (like TheStormbreaker for Zone 10).
 
 ---
@@ -352,7 +352,7 @@ The prestige multiplier has diminishing returns (`1 + 0.5 * rank^0.7`), so each 
 | P1 | Bronze | 10 | 1.50x |
 | P2 | Silver | 25 | 1.81x |
 | P3 | Gold | 50 | 2.08x |
-| P4 | Platinum | 65 | 2.31x |
+| P4 | Platinum | 65 | 2.32x |
 | P5 | Diamond | 80 | 2.54x |
 | P10 | Celestial | 130 | 3.51x |
 | P15 | Transcendent | 180 | 4.33x |

@@ -97,26 +97,6 @@ Opened with **S** from the main game screen.
 
 ---
 
-## The Deep Overlay
-
-Opened with **D** from the main game screen (after first Endless kill at P15+).
-
-| Key | Action |
-|-----|--------|
-| **Tab / Left / Right** | Cycle Deep tabs (Hub, Missions, Roster, Infrastructure, Events, Recruit) |
-| **Up / Down** | Navigate lists |
-| **Enter** | Confirm selected action |
-| **Esc** | Back/close current Deep view |
-| **D** (from Hub) | Close The Deep overlay |
-| **?** | Toggle help panel |
-
-**Deep-specific shortcuts:**
-- **Space**: Toggle merc selection while staging a squad
-- **1 / 2 / 3**: Pick event choices in Event Response view
-- **G** (Hub): Attempt guild rank promotion
-
----
-
 ## Stormglass Exchange
 
 Opened with **G** from the main game screen (requires P15+).
@@ -166,9 +146,12 @@ The Deep uses a tabbed interface with 6 views. Navigate between tabs and interac
 
 | Key | Action |
 |-----|--------|
-| **Left / Right** | Switch between tabs (Hub, Events, Missions, Roster, Recruit, Layers) |
+| **Tab / Right** | Next tab |
+| **Shift+Tab / Left** | Previous tab |
 | **Esc** | Close The Deep overlay |
 | **?** | Toggle help reference panel |
+
+Tabs cycle through: Hub, Events, Missions, Roster, Recruit, Layers.
 
 **Hub View:**
 

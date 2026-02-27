@@ -24,7 +24,7 @@ Quest is designed to run in the background. Leave it going while you work, check
 | [[Stormglass]] | Currency for invoking challenges, time surges, and Storm Sigils | Prestige 15+ |
 | [[The Deep]] | Mercenary expedition system -- recruit squads, explore underground layers | First Endless kill at P15+ |
 | [[Achievements]] | Track milestones across combat, exploration, and progression | Start |
-| Time Vault | Save history browser with branching and cloud sync via GitHub | Start |
+| [[Time Vault]] | Save history browser with branching and cloud sync via GitHub | Start |
 
 ## Endgame Path
 

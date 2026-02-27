@@ -76,6 +76,8 @@ Treasure rooms provide guaranteed item drops with a rarity boost based on dungeo
 
 Larger dungeons have more treasure rooms (up to 8 in Legendary), making them especially rewarding for gear upgrades.
 
+At P15+, treasure rooms also award **[[Stormglass]]** caches. Cache size scales with dungeon size (Small: 5 SG, Medium: 15, Large: 30, Epic: 50, Legendary: 75).
+
 ## The Dungeon Display
 
 While exploring, you'll see two views:
@@ -95,4 +97,4 @@ While exploring, you'll see two views:
 
 - [[Combat]] -- How fighting works in dungeons
 - [[Prestige]] -- How prestige affects dungeon size
-- [[Items]] -- Item drops and rarity tiers
+- [[Equipment]] -- Item drops and rarity tiers

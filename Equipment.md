@@ -185,6 +185,20 @@ Offensive affixes are valued more highly than defensive ones, reflecting the fac
 
 If you've built the [[Haven]] Vault, you can select equipment items to preserve across prestige resets. The Vault **remembers your item selections** between prestiges, so you don't need to re-select items each time. The number of items you can preserve depends on Vault tier (T1: 1 item, T2: 3 items, T3: 5 items).
 
+## Item Salvage (Stormglass)
+
+At P15+, non-equipped item drops are automatically salvaged into [[Stormglass]] currency. Higher rarity items yield more Stormglass:
+
+| Item Rarity | Stormglass |
+|------------|-----------|
+| Common | 1 |
+| Magic | 1 |
+| Rare | 3 |
+| Epic | 8 |
+| Legendary | 25 |
+
+God items are never salvaged.
+
 ## Soulforge Enhancement
 
 If you've unlocked the [[Soulforge]], you can enhance each equipment slot from +0 to +10. Enhancement multiplies the stat contributions of whatever item is in that slot, making even modest items significantly more powerful.

@@ -6,9 +6,7 @@ Unlike other systems in Quest that operate on a seconds-to-minutes timescale, Th
 
 ## Discovery
 
-The Deep is discovered randomly at P15+ while your hero is adventuring. The discovery chance increases with prestige rank. On average, expect to find it after about 2 hours of gameplay at P15.
-
-Discovery works through a multi-stage **Rift Resonance** story chain. Each time you prestige after reaching The Expanse (Zone 11), your Rift Resonance increases. As resonance builds, story fragments appear during your adventures. After accumulating enough resonance, you'll receive a prompt to press **[D]** and enter The Deep for the first time.
+The Deep is discovered when you defeat **The Endless** (the Zone 11 cycle boss) for the first time at **Prestige 15 or higher**. Unlike Haven and Soulforge which use per-tick random discovery rolls, The Deep uses a deterministic boss-kill trigger -- it's guaranteed on your first Expanse cycle boss kill at P15+.
 
 When you discover The Deep, you're given **3 starter mercenaries** -- a Vanguard, a Scout, and a Medic -- and your guild begins as **Freelancers** (Guild Rank 1).
 
@@ -184,7 +182,7 @@ You can build **infrastructure** on cleared layers to provide permanent bonuses.
 |----------------|--------|-----------|
 | **Outpost** | -25% mission duration on this layer | 60 + 4 per layer |
 | **Supply Cache** | Supply runs yield bonus Warband Marks | 80 + 5 per layer |
-| **Watchtower** | Better intel, improved auto-resolve, +25 familiarity | 70 + 4 per layer |
+| **Watchtower** | Better intel, improved auto-resolve, +40 familiarity | 70 + 4 per layer |
 | **Bridge** | Shortcut -- missions can skip this layer when pushing deeper | 100 + 5 per layer |
 
 Infrastructure is built by sending **Construction** missions to cleared layers. Build costs scale with layer depth -- deeper layers cost more.
@@ -199,7 +197,7 @@ Warband Marks are The Deep's currency. You earn them primarily from missions (es
 - **Building infrastructure** on cleared layers
 - **Upgrading guild rank** (when breakthrough requirements are met)
 
-Warband Marks **reset on prestige** -- each generation starts fresh. However, the infrastructure and guild rank you've built with those marks persists permanently. Think of Marks as a per-cycle resource that feeds into permanent upgrades.
+Warband Marks **persist across prestige** -- your balance carries over to the next cycle. Combined with the permanent infrastructure and guild rank you've built, this means your Deep progress compounds across prestige cycles.
 
 ## Check-In Events
 
@@ -215,19 +213,24 @@ Each event presents 2-3 choices:
 
 Events add a layer of decision-making on top of the time-management core. Having diverse squad compositions (especially Scouts and Saboteurs) gives you more event options.
 
-## What Persists vs. What Resets
+## What Persists Across Prestige
 
-The Deep uses a two-tier persistence model:
+The Deep uses a two-tier persistence model, and **both tiers survive prestige**:
 
-| Persists Across Prestiges | Resets Each Prestige |
-|---------------------------|---------------------|
-| Guild rank (1-5) | Mercenary roster |
-| Cleared layers | Active missions |
-| Infrastructure (Outpost, Cache, etc.) | Warband Marks balance |
-| Layer familiarity | Available mission pool |
-| Deepest layer reached | Recruit pool |
+| Data | Persistence Level | Survives Prestige? |
+|------|------------------|-------------------|
+| Guild rank (1-5) | Account | Yes |
+| Cleared layers | Account | Yes |
+| Infrastructure (Outpost, Cache, etc.) | Account | Yes |
+| Layer familiarity | Account | Yes |
+| Deepest layer reached | Account | Yes |
+| Mercenary roster | Operational | Yes |
+| Active missions | Operational | Yes |
+| Warband Marks balance | Operational | Yes |
+| Available mission pool | Operational | Yes |
+| Recruit pool | Operational | Yes |
 
-Each prestige cycle is a **new generation** of mercenaries. They inherit the infrastructure and maps of their predecessors but start fresh with their own marks and roster. This means early prestige cycles build the foundation (clearing layers, building infrastructure) that later cycles can leverage for faster progress.
+When you prestige, The Deep advances a **generation counter** and records stats from the current cycle, but all operational state (mercs, missions, marks, recruit pools) is preserved. Your mercenaries continue their careers across prestige cycles -- they are never wiped.
 
 ## The Gateway
 
@@ -247,15 +250,15 @@ At Layer 30, a special one-time mission becomes available: the **Gateway Expedit
 
 ### Infrastructure Strategy
 - **Outposts first** on layers you'll farm with Supply Runs. The 25% duration reduction pays for itself quickly.
-- **Watchtowers** are great on frontier layers for the instant +25 familiarity bonus.
+- **Watchtowers** are great on frontier layers for the instant +40 familiarity bonus.
 - **Bridges** shine when you're pushing deep. Skipping layers on the way down saves hours per mission.
 - **Supply Caches** boost mark income from Supply Runs -- build them on your main farming layers.
 
 ### Prestige Cycle Strategy
-- **Prestige doesn't kill your progress.** Guild rank, layers, and infrastructure all persist. Only mercs and marks reset.
-- **Build infrastructure before prestiging** if you can afford it. It's permanent value.
+- **Prestige doesn't kill your progress.** Everything in The Deep persists across prestiges -- guild rank, layers, infrastructure, mercs, marks, and missions all carry over.
+- **Build infrastructure when you can.** It's permanent value that benefits every future mission on that layer.
 - **Higher guild ranks compound.** More concurrent missions and better recruits mean faster progress each cycle.
-- **Deeper layers yield more marks.** Push as deep as you can each cycle to maximize income.
+- **Deeper layers yield more marks.** Push as deep as you can to maximize income.
 
 ### Advanced Tips
 - **Saboteurs are secret MVPs.** The -10% to -15% duration reduction applies to every mission they join.

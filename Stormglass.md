@@ -109,7 +109,7 @@ Slots get exponentially more expensive to unlock:
 
 ### Sigil Effect Types
 
-There are 11 possible sigil effects. Each day, 5 of these are available in the **daily rotation**. The rotation changes at midnight UTC and is deterministic (the same day always offers the same pool).
+There are 12 possible sigil effects. Each day, 5 of these are available in the **daily rotation**. The rotation changes at midnight UTC and is deterministic (the same day always offers the same pool).
 
 | Sigil Name | Effect | Range |
 |-----------|--------|-------|
@@ -124,6 +124,7 @@ There are 11 possible sigil effects. Each day, 5 of these are available in the *
 | Sigil of Swiftness | +Attack Speed% | 2 -- 10% |
 | Sigil of the Twin Strike | +Double Strike% | 1 -- 5% |
 | Sigil of Renewal | -Regen Delay% | 2 -- 10% |
+| Sigil of Overcharge | +Chrono Overcharge% | 5 -- 20% |
 
 ### Sigil Grades
 
@@ -131,7 +132,7 @@ Each rolled sigil is assigned a grade from **F-** to **S+** (21 grades across 7 
 
 ### Daily Rotation
 
-Each day, 5 of the 11 effect types are available. If you want a specific effect (like Damage or XP), you may need to wait for a day when it appears in the rotation. The Exchange shows today's available effects and a countdown to the next rotation.
+Each day, 5 of the 12 effect types are available. If you want a specific effect (like Damage or XP), you may need to wait for a day when it appears in the rotation. The Exchange shows today's available effects and a countdown to the next rotation.
 
 ## Strategy
 

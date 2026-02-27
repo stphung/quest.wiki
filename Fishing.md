@@ -4,7 +4,7 @@ Fishing is a separate progression track where your hero discovers fishing spots,
 
 ## Getting Started
 
-Fishing spots are discovered randomly while your hero is adventuring. Each time you're between battles, there's a 5% chance per tick that a fishing spot appears. Once discovered, your hero automatically begins a fishing session.
+Fishing spots are discovered randomly while your hero is adventuring. Each time you defeat an enemy, there's a 5% chance per kill that a fishing spot appears. Once discovered, your hero automatically begins a fishing session.
 
 A single fishing session catches 3-8 fish before the spot is exhausted. Each fish goes through three phases:
 
@@ -131,5 +131,5 @@ The [[Haven]] provides several bonuses that make fishing faster and more rewardi
 - [[Haven]] -- Fishing-related Haven upgrades
 - [[Stormbreaker Path]] -- The full Storm Leviathan to Stormbreaker journey
 - [[Stormglass]] -- Storm Sigils can boost fishing speed (Sigil of the Tide), plus the Storm Lure consumable
-- [[Items]] -- Item rarity and equipment
+- [[Equipment]] -- Item rarity and equipment
 - [[Achievements]] -- Fishing rank milestones and catch achievements

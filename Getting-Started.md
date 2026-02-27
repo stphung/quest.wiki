@@ -107,12 +107,12 @@ Prestige is the key to long-term progression. Each prestige makes you permanentl
 As you play, new systems unlock through **discoveries** -- random events that trigger during gameplay:
 
 - **Dungeons**: After defeating enemies, there's a 1% chance per kill to discover a dungeon. These are grid-based adventures with treasure rooms, elite enemies, and a boss at the end.
-- **Fishing Spots**: A 5% chance per kill to discover a fishing spot. Fishing earns XP, ranks up a separate fishing progression track, and can drop rare items.
+- **Fishing Spots**: After defeating an enemy, there's a 5% chance per kill to discover a fishing spot. Fishing earns XP, ranks up a separate fishing progression track, and can drop rare items.
 - **Challenges**: At Prestige 1+, you'll gradually discover playable minigames (Chess, Go, Minesweeper, Snake, and more).
 - **Haven**: At Prestige 10+, you'll discover Haven, an account-level base where you build rooms that provide permanent bonuses.
 - **Soulforge**: At Prestige 15+, you'll discover the Soulforge, where you can enhance equipment slots for permanent stat boosts.
 - **Stormglass**: Also at Prestige 15+, you'll discover [[Stormglass]], a currency earned through gameplay that lets you invoke challenges, fast-forward time, and activate powerful Storm Sigils.
-- **The Deep**: At Prestige 15+, your first kill of The Endless in Zone 11 (The Expanse) unlocks The Deep, an endgame mercenary expedition system accessed with **D**.
+- **The Deep**: At Prestige 15+, defeating The Endless (Zone 11's cycle boss) for the first time automatically unlocks The Deep -- this is a guaranteed trigger, not a random discovery. Access it with **D**.
 
 ## Offline Progress
 

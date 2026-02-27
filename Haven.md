@@ -134,6 +134,6 @@ The ultimate Haven room. Requires both capstone rooms (War Room and Vault), cost
 - [[Prestige]] -- How prestige ranks fuel Haven upgrades
 - [[Fishing]] -- How Haven bonuses affect fishing
 - [[Soulforge]] -- The equipment enhancement system (separate from Haven)
-- [[Stormglass]] -- Currency earned from dungeon treasure caches (Haven dungeons)
+- [[Stormglass]] -- Currency earned from challenge wins, item salvage, dungeon treasure, and Soulforge consolation
 - [[Stormbreaker Path]] -- The journey to Storm Forge and beyond
 - [[Challenges]] -- Library boosts challenge discovery
