@@ -15,15 +15,16 @@ You can view your current Stormglass balance in the stats panel and in the Storm
 
 ## The Stormglass Exchange
 
-Press **G** during gameplay to open the Stormglass Exchange. It offers three options:
+Press **G** during gameplay to open the Stormglass Exchange. It offers four options:
 
 | Option | Cost | Effect |
 |--------|------|--------|
 | **Invoke Trial** | 3,000 SG | Immediately triggers a new challenge minigame |
 | **Chrono Surge** | 500 / 2,000 / 8,000 / 16,000 SG | Accelerates game time for 15min / 1hr / 4hr / 8hr |
 | **Etch Storm Sigils** | 25,000 SG per etch | Opens the sigil etching screen |
+| **Storm Lure** | 50,000 SG | Guarantees Storm Leviathan encounters at fishing rank 40 |
 
-**Invoke Trial** is useful when you want to grind Stormglass faster -- spend some to earn more. **Chrono Surge** provides a burst of accelerated progression at various price points and durations.
+**Invoke Trial** is useful when you want to grind Stormglass faster -- spend some to earn more. **Chrono Surge** provides a burst of accelerated progression at various price points and durations. **Storm Lure** is a one-use consumable that makes every Legendary fish trigger a Leviathan encounter -- see [[Fishing]] for details.
 
 ## Storm Sigils
 

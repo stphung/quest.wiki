@@ -181,15 +181,31 @@ See [[Soulforge]] for the full mechanics, but here's the key insight: **levels +
 
 Beyond +4, the **Soul Tithe** option lets you pay more prestige ranks for guaranteed success at +5/+6/+7 (4/6/8 PR respectively). This is much more reliable than gambling on the standard rates. Don't push past +4 until you have prestige ranks to spare.
 
+### The Deep Discovery (P15+)
+
+Also at P15+, you'll discover **[[The Deep]]** -- a mercenary expedition system where you recruit squads of mercenaries and send them on multi-hour missions into a vast underground labyrinth. Press **D** to open The Deep overlay once discovered.
+
+The Deep runs on **real-time wall-clock time** -- missions take 2 to 24 hours and progress even while the game is closed. This gives you something meaningful to manage between prestige cycles.
+
+**Getting started with The Deep:**
+- You start as **Freelancers** (Guild Rank 1) with 3 starter mercenaries and 1 concurrent mission slot
+- Send mercs on **Supply Runs** to earn Warband Marks (the Deep's currency)
+- Use Marks to recruit more mercenaries and build infrastructure on cleared layers
+- Send **Breakthrough** missions to push deeper and unlock higher guild ranks
+- Each prestige resets your mercs and marks, but keeps your guild rank, cleared layers, and infrastructure
+
+The Deep is a long-term side system. Don't feel pressured to optimize it immediately -- the infrastructure and guild rank you build persist permanently and compound across prestige cycles.
+
 ### Stormglass Discovery (P15+)
 
 Also at P15+, you'll discover **[[Stormglass]]** -- a currency earned from item salvage, dungeon treasure, challenge wins, and failed Soulforge attempts. Press **G** to open the Stormglass Exchange.
 
-The Exchange has three spending options:
+The Exchange has four spending options:
 
 - **Invoke Trial** (3,000 SG): Instantly generate a challenge to play, bypassing the ~2 hour discovery wait
 - **Chrono Surge** (500-16,000 SG): Fast-forward game time for accelerated progression
 - **Storm Sigils**: Unlock up to 5 persistent sigil slots with percentage-based bonuses (damage, XP, crit, etc.)
+- **Storm Lure** (50,000 SG): Guarantees Storm Leviathan encounters while fishing at rank 40 (see [[Fishing]])
 
 See [[Stormglass]] for the full system breakdown.
 
@@ -278,6 +294,7 @@ The sigil pool rotates daily (5 of 11 effect types available each day), so check
 - [ ] All 5 Storm Sigil slots unlocked and etched with combat-focused sigils
 - [ ] Vault preserving your best items through each prestige
 - [ ] God items obtained (Asprika, Sleipnir, Megingjord) for massive endgame bonuses
+- [ ] The Deep guild rank progressing (invest spare time in Breakthrough missions)
 - [ ] Prestige as soon as you hit the level threshold every cycle
 
 ### The Infinite Grind
@@ -345,6 +362,7 @@ The prestige multiplier has diminishing returns (`1 + 0.5 * rank^0.7`), so each 
 - [[Haven]] -- Full Haven room reference
 - [[Soulforge]] -- Enhancement mechanics deep dive
 - [[Stormglass]] -- Stormglass currency and Storm Sigils
+- [[The Deep]] -- Mercenary expedition system
 - [[Fishing]] -- Fishing system guide
 - [[Dungeons]] -- Dungeon exploration guide
 - [[Challenges]] -- All 10 challenge minigames

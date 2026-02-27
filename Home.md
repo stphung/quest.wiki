@@ -22,12 +22,13 @@ Quest is designed to run in the background. Leave it going while you work, check
 | [[Haven]] | Account-level base building with combat and QoL bonuses | Prestige 10+ |
 | [[Soulforge]] | Equipment enhancement system (+0 to +10 per slot) | Prestige 15+ |
 | [[Stormglass]] | Currency for invoking challenges, time surges, and Storm Sigils | Prestige 15+ |
+| [[The Deep]] | Mercenary expedition system -- recruit squads, explore underground layers | Prestige 15+ |
 | [[Achievements]] | Track milestones across combat, exploration, and progression | Start |
 | Time Vault | Save history browser with branching and cloud sync via GitHub | Start |
 
 ## Endgame Path
 
-The ultimate goal is to forge the **Stormbreaker**, a legendary weapon needed to conquer Storm Citadel and unlock the infinite post-game zone, The Expanse. Getting there requires mastering fishing, building the Storm Forge in Haven, and reaching high prestige ranks. See the [[Strategy Guide]] for the full path.
+The ultimate goal is to forge the **Stormbreaker**, a legendary weapon needed to conquer Storm Citadel and unlock the infinite post-game zone, The Expanse. Getting there requires mastering fishing, building the Storm Forge in Haven, and reaching high prestige ranks. Along the way, you can recruit a mercenary company and send them on expeditions into [[The Deep]], a vast underground labyrinth. See the [[Strategy Guide]] for the full path.
 
 ## Quick Links
 
@@ -37,6 +38,7 @@ The ultimate goal is to forge the **Stormbreaker**, a legendary weapon needed to
 - [[Strategy Guide]] -- Tips for efficient progression
 - [[Stormbreaker Path]] -- How to forge the legendary weapon
 - [[Stormglass]] -- Stormglass currency and Storm Sigils
+- [[The Deep]] -- Mercenary expedition system
 - [[Controls and UI]] -- Keyboard shortcuts and UI guide
 
 ## Installation

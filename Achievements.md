@@ -4,7 +4,7 @@ Achievements are account-level milestones that track your progress across every 
 
 ## Categories
 
-Achievements are organized into 6 categories:
+Achievements are organized into 7 categories:
 
 ### Combat
 Track your kills and boss victories.
@@ -85,6 +85,49 @@ Track discoveries and progression in side systems.
 | Soul Convergence | Enhance all slots to +7 |
 | Persistent Hammering | Perform 100 total enhancement attempts |
 
+### The Deep
+
+Track your progress through [[The Deep]] mercenary expedition system.
+
+**Discovery & Missions:**
+
+| Achievement | Requirement |
+|------------|-------------|
+| Into The Deep | Discover The Deep mercenary guild |
+| First Contract | Complete your first Deep mission |
+| Seasoned Contractor | Complete 10 Deep missions |
+| Veteran Contractor | Complete 25 Deep missions |
+| Elite Contractor | Complete 50 Deep missions |
+| Legendary Contractor | Complete 100 Deep missions |
+| Breakthrough | Complete your first breakthrough mission |
+
+**Layer Progress:**
+
+| Achievement | Requirement |
+|------------|-------------|
+| Warrens Explorer | Reach Layer 5 |
+| Hollows Delver | Reach Layer 10 |
+| Sunken Pioneer | Reach Layer 15 |
+| Abyss Breacher | Reach Layer 20 |
+| Abyssal Pioneer | Reach Layer 25 |
+| Void Explorer | Reach Layer 26 (The Void) |
+
+**Guild Ranks:**
+
+| Achievement | Requirement |
+|------------|-------------|
+| Company Captain | Reach Guild Rank 2 (Company) |
+| Battalion Commander | Reach Guild Rank 3 (Battalion) |
+| Legion Marshal | Reach Guild Rank 4 (Legion) |
+| Vanguard Overlord | Reach Guild Rank 5 (Vanguard) |
+
+**Other:**
+
+| Achievement | Requirement |
+|------------|-------------|
+| The Cost of War | Lose a mercenary in The Deep |
+| The Gate Opens | Open the Gateway beneath the world |
+
 ### Stats
 
 The Stats tab is a special category in the Achievement Browser that displays your aggregate game statistics rather than unlockable achievements. It shows lifetime totals across two columns:
@@ -135,6 +178,7 @@ Your selected title is account-wide and appears in:
 | Challenge | Grand Champion | Grand Champion |
 | Exploration | Storm Leviathan | Leviathan Slayer |
 | Enhancement | Soulforge Ascendant (+10) | Soulforged |
+| The Deep | Vanguard Overlord (Rank 5) | Vanguard Overlord |
 
 ## Achievement Browser
 
@@ -172,4 +216,5 @@ Note that kill counts, boss kills, dungeon completions, and fish catches are tra
 - [[Dungeons]] -- Dungeon completion achievements
 - [[Haven]] -- Haven building achievements
 - [[Soulforge]] -- Enhancement level achievements
+- [[The Deep]] -- The Deep mission and layer achievements
 - [[Stormglass]] -- Stormglass currency and Storm Sigils system

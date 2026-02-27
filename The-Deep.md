@@ -1,0 +1,274 @@
+# The Deep
+
+The Deep is an endgame mercenary expedition system where you recruit and manage a company of mercenaries, sending squads on long-duration missions into a vast underground labyrinth. It unlocks at **Prestige 15+** alongside Soulforge and Stormglass.
+
+Unlike other systems in Quest that operate on a seconds-to-minutes timescale, The Deep runs on **real-time wall-clock hours**. Missions take 2 to 24 hours and progress even while the game is closed. Each prestige cycle represents a new generation of mercenaries inheriting the maps, outposts, and infrastructure left behind by those who came before.
+
+## Discovery
+
+The Deep is discovered randomly at P15+ while your hero is adventuring. The discovery chance increases with prestige rank. On average, expect to find it after about 2 hours of gameplay at P15.
+
+Discovery works through a multi-stage **Rift Resonance** story chain. Each time you prestige after reaching The Expanse (Zone 11), your Rift Resonance increases. As resonance builds, story fragments appear during your adventures. After accumulating enough resonance, you'll receive a prompt to press **[D]** and enter The Deep for the first time.
+
+When you discover The Deep, you're given **3 starter mercenaries** -- a Vanguard, a Scout, and a Medic -- and your guild begins as **Freelancers** (Guild Rank 1).
+
+## How It Works
+
+The core gameplay loop is straightforward:
+
+1. **Recruit mercenaries** to build your roster
+2. **Choose a mission** from the available pool
+3. **Assign a squad** of mercs to the mission
+4. **Wait** (missions run in real time, including while the game is closed)
+5. **Collect results** -- earn Warband Marks, gain merc XP, push deeper
+6. **Invest** in infrastructure, recruit more mercs, and repeat
+
+Press **D** from the main game screen to open The Deep overlay. The overlay is organized into 6 tabs that you navigate with **Left/Right** arrow keys:
+
+| Tab | What It Shows |
+|-----|---------------|
+| **Hub** | Active missions, progress bars, pending results |
+| **Events** | Check-in events that need your response |
+| **Missions** | Available missions to start |
+| **Roster** | Your mercenary company with stats and status |
+| **Recruit** | Daily recruit pool -- hire new mercs |
+| **Layers** | Layer map with infrastructure and familiarity |
+
+## Mercenaries
+
+Your mercenaries are the heart of The Deep. Each merc has a name, an archetype, three stats, and a level.
+
+### Archetypes
+
+There are 5 mercenary archetypes, each with distinct strengths:
+
+| Archetype | Role | Strengths | Unlock |
+|-----------|------|-----------|--------|
+| **Vanguard** | Frontline tank | High Power and Resilience | Guild Rank 1 |
+| **Scout** | Recon specialist | High Expertise, reveals events early | Guild Rank 1 |
+| **Arcanist** | Elemental specialist | Highest Expertise, counters hazards | Guild Rank 2 |
+| **Medic** | Healer | Highest Resilience, reduces injuries | Guild Rank 1 |
+| **Saboteur** | Trap specialist | Speeds missions, unlocks alternate routes | Guild Rank 3 |
+
+### Stats
+
+Every merc has three core stats:
+
+- **Power** -- Raw combat effectiveness. Determines whether your squad can handle tough missions.
+- **Resilience** -- Survival chance when things go wrong. Reduces injury severity and prevents merc loss.
+- **Expertise** -- Bonus to mission-specific tasks. Helps with check-in events and auto-resolve.
+
+Stats scale with level and vary by archetype. Mercs also have a **quality tier** (Common, Uncommon, Rare, or Elite) that affects their base stat spread.
+
+### Leveling
+
+Mercenaries gain XP by completing missions. Each level grants stat increases based on their archetype's growth rates. The XP curve scales with level -- early levels come quickly, later levels require more missions.
+
+Max merc level is 20. A level 10 Vanguard will have roughly triple the stats of a freshly recruited one.
+
+### Injuries
+
+Risky missions (Recon, Expedition, Breakthrough) can injure your mercs. Injured mercs can't go on missions until they recover:
+
+- **Light injury** -- Recovers after a few missions
+- **Moderate injury** -- Longer recovery
+- **Severe injury** -- Extended recovery period
+
+In the worst case, a merc can be **permanently lost**. Medics in the squad reduce injury severity and help prevent losses.
+
+### Recruitment
+
+New mercs are available from a **daily recruit pool** that refreshes every 24 hours. The pool size and quality improve with guild rank:
+
+| Guild Rank | Pool Size | Quality Range |
+|------------|-----------|---------------|
+| 1 (Freelancers) | 3 | Common only |
+| 2 (Company) | 4 | Common - Uncommon |
+| 3 (Battalion) | 4 | Common - Rare |
+| 4 (Legion) | 5 | Uncommon - Elite |
+| 5 (Vanguard) | 5 | Uncommon - Elite |
+
+Recruiting costs **Warband Marks**. Better quality mercs cost more.
+
+## Mission Types
+
+There are 6 mission types, each with different durations, risks, and rewards:
+
+| Mission Type | Duration | Risk | Layer | Purpose |
+|-------------|----------|------|-------|---------|
+| **Supply Run** | 0.5-3h | None | Cleared | Farm Warband Marks safely |
+| **Recon** | 1-6h | Low | Frontier | Gather intel, reveal events |
+| **Expedition** | 2-12h | Medium | Frontier | Primary progression missions |
+| **Breakthrough** | 4-24h | High | Frontier | Unlock the next layer (once per layer) |
+| **Construction** | 1-6h | None | Cleared | Build infrastructure on a layer |
+| **Gateway Expedition** | 24h | High | Layer 30 | One-time mission to open the Gateway |
+
+**Supply Runs** are your bread and butter -- safe missions on already-cleared layers that earn Warband Marks. **Recon** and **Expedition** missions push into frontier territory and carry risks but yield better rewards. **Breakthrough** missions are the big ones -- completing one clears a layer and unlocks the next.
+
+### Mission Pool
+
+Available missions refresh periodically. The pool draws from your current frontier and cleared layers, offering a mix of mission types appropriate to your progress.
+
+### Duration Modifiers
+
+Several factors reduce mission duration:
+
+| Modifier | Reduction |
+|----------|-----------|
+| Outpost on the layer | -25% |
+| Familiarity: Mapped | -10% |
+| Familiarity: Familiar | -20% |
+| Familiarity: Mastered | -30% |
+| Saboteur in squad | -10% (or -15% at level 10+) |
+| Overpowered squad (>150% required power) | -10% |
+
+These stack multiplicatively. An Outpost + Mastered familiarity + Saboteur can cut mission time nearly in half. Minimum mission duration is 30 minutes.
+
+## Layer Tiers
+
+The Deep is divided into layers, grouped into 6 tiers of increasing difficulty:
+
+| Tier | Layers | Name | Difficulty |
+|------|--------|------|-----------|
+| Shallows | 1-3 | The Shallows | Beginner |
+| Warrens | 4-7 | The Warrens | Moderate |
+| Hollows | 8-12 | The Hollows | Challenging |
+| Sunken Reach | 13-18 | The Sunken Reach | Hard |
+| Abyss | 19-25 | The Abyss | Very Hard |
+| Void | 26+ | The Void | Infinite scaling |
+
+Each layer has a unique theme name and a difficulty rating that determines the power thresholds for missions. The Void (Layer 26+) scales infinitely -- there's always another layer to push into.
+
+### Familiarity
+
+As you run missions on a layer, your **familiarity** with it increases (0-100%):
+
+| Familiarity Level | Range | Benefit |
+|-------------------|-------|---------|
+| Unknown | 0-24% | No bonus |
+| Mapped | 25-49% | -10% mission duration |
+| Familiar | 50-74% | -20% mission duration |
+| Mastered | 75-100% | -30% mission duration |
+
+Different mission types contribute different amounts of familiarity:
+
+| Mission Type | Familiarity Gain |
+|-------------|-----------------|
+| Supply Run | +5 |
+| Recon | +15 |
+| Expedition | +10 |
+| Breakthrough | +15 |
+| Construction | +5 |
+
+## Guild Ranks
+
+Your guild rank determines how many mercs you can have and how many missions you can run simultaneously. Guild rank **persists across prestiges** -- it's permanent progress.
+
+| Rank | Name | Max Roster | Concurrent Missions | Unlock Requirement |
+|------|------|-----------|--------------------|--------------------|
+| 1 | Freelancers | 5 | 1 | Discovery |
+| 2 | Company | 7 | 2 | Breakthrough Layer 3 |
+| 3 | Battalion | 9 | 2 | Breakthrough Layer 7 |
+| 4 | Legion | 12 | 3 | Breakthrough Layer 13 |
+| 5 | Vanguard | 15 | 4 | Breakthrough Layer 19 |
+
+Advancing in guild rank requires completing a Breakthrough mission on the required layer. Higher ranks unlock additional archetype recruitment (Arcanist at Rank 2, Saboteur at Rank 3).
+
+**Bonus:** Breaking through Layer 3 grants an extra concurrent mission slot even before you formally reach Rank 2.
+
+## Infrastructure
+
+You can build **infrastructure** on cleared layers to provide permanent bonuses. Each layer supports all 4 infrastructure types, each buildable once. Infrastructure **persists across prestiges**.
+
+| Infrastructure | Effect | Base Cost |
+|----------------|--------|-----------|
+| **Outpost** | -25% mission duration on this layer | 60 + 4 per layer |
+| **Supply Cache** | Supply runs yield bonus Warband Marks | 80 + 5 per layer |
+| **Watchtower** | Better intel, improved auto-resolve, +25 familiarity | 70 + 4 per layer |
+| **Bridge** | Shortcut -- missions can skip this layer when pushing deeper | 100 + 5 per layer |
+
+Infrastructure is built by sending **Construction** missions to cleared layers. Build costs scale with layer depth -- deeper layers cost more.
+
+**Strategy tip:** Build Outposts on layers you farm frequently (for faster Supply Runs) and Bridges on layers you want to skip when pushing deeper.
+
+## Warband Marks
+
+Warband Marks are The Deep's currency. You earn them primarily from missions (especially Supply Runs) and spend them on:
+
+- **Recruiting** new mercenaries from the daily pool
+- **Building infrastructure** on cleared layers
+- **Upgrading guild rank** (when breakthrough requirements are met)
+
+Warband Marks **reset on prestige** -- each generation starts fresh. However, the infrastructure and guild rank you've built with those marks persists permanently. Think of Marks as a per-cycle resource that feeds into permanent upgrades.
+
+## Check-In Events
+
+During riskier missions (Recon, Expedition, Breakthrough), **check-in events** may fire at scheduled points. These are narrative moments where something happens mid-mission and you're asked to respond.
+
+Each event presents 2-3 choices:
+
+- A **safe choice** that costs extra time but avoids risk
+- One or more **risky choices** that may save time or yield bonuses, but carry a chance of injury or merc loss
+- Some choices are **archetype-gated** -- only available if your squad includes that archetype
+
+**If you don't respond**, the event auto-resolves with the safe choice. The Deep never punishes you for being away -- it just takes the cautious path.
+
+Events add a layer of decision-making on top of the time-management core. Having diverse squad compositions (especially Scouts and Saboteurs) gives you more event options.
+
+## What Persists vs. What Resets
+
+The Deep uses a two-tier persistence model:
+
+| Persists Across Prestiges | Resets Each Prestige |
+|---------------------------|---------------------|
+| Guild rank (1-5) | Mercenary roster |
+| Cleared layers | Active missions |
+| Infrastructure (Outpost, Cache, etc.) | Warband Marks balance |
+| Layer familiarity | Available mission pool |
+| Deepest layer reached | Recruit pool |
+
+Each prestige cycle is a **new generation** of mercenaries. They inherit the infrastructure and maps of their predecessors but start fresh with their own marks and roster. This means early prestige cycles build the foundation (clearing layers, building infrastructure) that later cycles can leverage for faster progress.
+
+## The Gateway
+
+At Layer 30, a special one-time mission becomes available: the **Gateway Expedition**. This is a 24-hour high-risk mission that opens the Gateway beneath the world -- the deepest point in The Deep. Opening the Gateway is one of the game's ultimate endgame achievements.
+
+## Tips and Strategy
+
+### Getting Started
+- **Run Supply Runs early.** They're safe and build up your Warband Marks for recruitment and infrastructure.
+- **Don't rush Breakthroughs.** Make sure your squad's combined Power exceeds the mission threshold before attempting one.
+- **Recruit every cycle.** Fresh mercs are cheap and even Common-quality ones contribute to squad power.
+
+### Building Your Roster
+- **Diversify archetypes.** Vanguards for power, Medics for safety, Scouts for events, Saboteurs for speed.
+- **Level your mercs.** A level 5 merc is significantly stronger than a level 1. Run easy missions to build XP.
+- **Don't be afraid of injuries.** Light injuries heal quickly. Avoiding all risk means slower progress.
+
+### Infrastructure Strategy
+- **Outposts first** on layers you'll farm with Supply Runs. The 25% duration reduction pays for itself quickly.
+- **Watchtowers** are great on frontier layers for the instant +25 familiarity bonus.
+- **Bridges** shine when you're pushing deep. Skipping layers on the way down saves hours per mission.
+- **Supply Caches** boost mark income from Supply Runs -- build them on your main farming layers.
+
+### Prestige Cycle Strategy
+- **Prestige doesn't kill your progress.** Guild rank, layers, and infrastructure all persist. Only mercs and marks reset.
+- **Build infrastructure before prestiging** if you can afford it. It's permanent value.
+- **Higher guild ranks compound.** More concurrent missions and better recruits mean faster progress each cycle.
+- **Deeper layers yield more marks.** Push as deep as you can each cycle to maximize income.
+
+### Advanced Tips
+- **Saboteurs are secret MVPs.** The -10% to -15% duration reduction applies to every mission they join.
+- **Stack duration modifiers.** Outpost + high familiarity + Saboteur + overpower bonus can cut missions below 30 minutes (the floor).
+- **Check-in events are optional but rewarding.** The risky choices can save hours on long missions if you have the right archetype.
+- **The Void scales infinitely.** There's always another layer. Don't feel obligated to push past your comfort zone.
+
+## See Also
+
+- [[Strategy Guide]] -- General progression advice including The Deep
+- [[Soulforge]] -- Equipment enhancement (also P15+)
+- [[Stormglass]] -- Stormglass currency and Storm Sigils (also P15+)
+- [[Haven]] -- Account-level base building
+- [[Prestige]] -- Prestige system and what persists
+- [[Achievements]] -- The Deep achievement category
+- [[Controls and UI]] -- The Deep overlay keyboard shortcuts

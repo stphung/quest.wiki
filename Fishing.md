@@ -77,6 +77,23 @@ The Storm Leviathan hunt is a progressive 10-encounter saga:
 4. After 10 encounters, you gain a **25% catch chance** per Legendary fish
 5. Catching the Storm Leviathan awards **10,000-15,000 XP**
 
+### Storm Lure (Stormglass Consumable)
+
+Tired of waiting for the Leviathan to show up? The **Storm Lure** is a one-use consumable available from the [[Stormglass]] Exchange for **50,000 Stormglass**. It guarantees that every Legendary fish you catch triggers a Storm Leviathan encounter (or catch attempt, once you're past 10 encounters).
+
+**Requirements:**
+- Fishing Rank **40** (The Unchained)
+- 50,000 Stormglass
+- No lure currently active
+
+**How it works:**
+- Purchase the Storm Lure from the Stormglass Exchange (4th option)
+- While the lure is active, every Legendary fish automatically triggers a Leviathan encounter
+- The lure is consumed after a successful encounter (escape or catch)
+- If the encounter is missed, the lure builds up a small tracking bonus that persists across lure uses, making future encounters slightly more likely
+
+The Storm Lure is especially useful during the later encounters (8th-10th) when natural trigger chances drop to 1% or below. It turns a potentially weeks-long hunt into something much more predictable.
+
 ### Why It Matters
 
 Catching the Storm Leviathan unlocks the path to **Stormbreaker**, the legendary weapon needed to challenge Zone 10's final boss. The full path is:
@@ -113,6 +130,6 @@ The [[Haven]] provides several bonuses that make fishing faster and more rewardi
 
 - [[Haven]] -- Fishing-related Haven upgrades
 - [[Stormbreaker Path]] -- The full Storm Leviathan to Stormbreaker journey
-- [[Stormglass]] -- Storm Sigils can boost fishing speed (Sigil of the Tide)
+- [[Stormglass]] -- Storm Sigils can boost fishing speed (Sigil of the Tide), plus the Storm Lure consumable
 - [[Items]] -- Item rarity and equipment
 - [[Achievements]] -- Fishing rank milestones and catch achievements

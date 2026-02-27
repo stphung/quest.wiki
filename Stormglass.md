@@ -53,7 +53,7 @@ Winning [[Challenges]] awards Stormglass. Higher difficulties give more. Before 
 
 ## The Stormglass Exchange
 
-Press **G** from the main game screen to open the Stormglass Exchange overlay. It has three options:
+Press **G** from the main game screen to open the Stormglass Exchange overlay. It has four options:
 
 ### Invoke Trial (3,000 Stormglass)
 
@@ -71,6 +71,14 @@ Fast-forwards the game by simulating ticks. Your hero fights, earns XP, collects
 | 8 hours | 16,000 |
 
 After the surge completes, you see a summary of kills, levels gained, and items equipped.
+
+### Storm Lure (50,000 Stormglass)
+
+A one-use consumable that guarantees Storm Leviathan encounters whenever you catch a Legendary fish at fishing rank 40. Requires rank 40 and no lure currently active.
+
+While the lure is active, every Legendary fish automatically triggers a Leviathan encounter (or catch attempt if you've completed all 10 encounters). The lure is consumed after a successful encounter. If the Leviathan doesn't appear despite the lure (e.g., the fish wasn't Legendary), the lure builds a small tracking bonus that makes future attempts slightly more likely.
+
+This is the most expensive single purchase in the Exchange, but it turns the Storm Leviathan's punishing RNG into something manageable. See [[Fishing]] for the full Leviathan hunt details.
 
 ### Storm Sigils
 

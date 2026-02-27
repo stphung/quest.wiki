@@ -39,6 +39,7 @@ The main game screen shows your hero auto-battling. These controls are available
 | **H** | Open Haven overlay (when discovered, P10+) |
 | **S** | Open Soulforge overlay (when discovered, P15+) |
 | **G** | Open Stormglass Exchange (when discovered, P15+) |
+| **D** | Open The Deep overlay (when discovered, P15+) |
 | **A** | Open Achievement browser |
 | **Tab** | Open Challenge menu (when challenges are available) |
 | **T** | Open Time Vault (save history browser) |
@@ -132,6 +133,65 @@ Opened with **G** from the main game screen (requires P15+).
 | **Enter** | Unlock slot / etch / reroll |
 | **Left / Right** | Select among 3 sigil choices |
 | **Esc** | Back to menu |
+
+---
+
+## The Deep Overlay
+
+Opened with **D** from the main game screen (requires P15+ and discovery).
+
+The Deep uses a tabbed interface with 6 views. Navigate between tabs and interact with missions, mercs, and infrastructure.
+
+**Tab Navigation:**
+
+| Key | Action |
+|-----|--------|
+| **Left / Right** | Switch between tabs (Hub, Events, Missions, Roster, Recruit, Layers) |
+| **Esc** | Close The Deep overlay |
+| **?** | Toggle help reference panel |
+
+**Hub View:**
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Navigate active missions |
+| **Enter** | Collect completed mission results |
+
+**Missions View (New Mission):**
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Navigate available missions |
+| **Enter** | Select mission / toggle merc for squad assignment |
+| **L** | Launch mission with selected squad |
+| **Esc** | Back to mission list |
+
+**Roster View:**
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Navigate mercenary list |
+
+**Recruit View:**
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Navigate recruit candidates |
+| **Enter** | Recruit selected mercenary (costs Warband Marks) |
+
+**Events View:**
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Navigate event choices |
+| **Enter** | Select choice for check-in event |
+
+**Layers View (Infrastructure):**
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Navigate layers / infrastructure options |
+| **Enter** | Build selected infrastructure (costs Warband Marks) |
 
 ---
 
@@ -332,6 +392,7 @@ Various events show modal dialogs that block other input:
 | Haven discovery | **Enter** or **Esc** |
 | Soulforge discovery | **Enter** or **Esc** |
 | Stormglass discovery | **Enter** or **Esc** |
+| Deep discovery | **Enter** or **Esc** |
 | Achievement unlocked | **Enter**, **Esc**, or **Space** |
 | Storm Leviathan encounter | **Enter** |
 
@@ -439,4 +500,5 @@ Debug options include triggering dungeons, fishing sessions, all challenge types
 - [[Haven]] -- Haven room tree and bonuses
 - [[Soulforge]] -- Equipment enhancement system
 - [[Stormglass]] -- Stormglass Exchange and Storm Sigils
+- [[The Deep]] -- The Deep mercenary expedition system
 - [[Achievements]] -- Achievement tracking
