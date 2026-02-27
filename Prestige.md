@@ -127,6 +127,7 @@ Certain game systems are only available after reaching specific prestige ranks:
 | [[Haven]] | P10+ | Account-level base building with bonuses |
 | [[Soulforge]] | P15+ | Equipment enhancement system |
 | [[Stormglass and Storm Sigils]] | P15+ | Currency for invoking challenges, time surges, and Storm Sigils |
+| [[The Deep]] | P15+ and first Endless kill | Endgame mercenary expedition system (opened with **D**) |
 
 ## Vault: Keeping Items Through Prestige
 

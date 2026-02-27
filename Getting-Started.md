@@ -112,7 +112,7 @@ As you play, new systems unlock through **discoveries** -- random events that tr
 - **Haven**: At Prestige 10+, you'll discover Haven, an account-level base where you build rooms that provide permanent bonuses.
 - **Soulforge**: At Prestige 15+, you'll discover the Soulforge, where you can enhance equipment slots for permanent stat boosts.
 - **Stormglass**: Also at Prestige 15+, you'll discover [[Stormglass]], a currency earned through gameplay that lets you invoke challenges, fast-forward time, and activate powerful Storm Sigils.
-- **The Deep**: Also at Prestige 15+, you may discover [[The Deep]], a mercenary expedition system where you recruit squads and send them on multi-hour missions into an underground labyrinth. Missions run in real time -- even while the game is closed.
+- **The Deep**: At Prestige 15+, your first kill of The Endless in Zone 11 (The Expanse) unlocks The Deep, an endgame mercenary expedition system accessed with **D**.
 
 ## Offline Progress
 

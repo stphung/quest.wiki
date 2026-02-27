@@ -39,7 +39,7 @@ The main game screen shows your hero auto-battling. These controls are available
 | **H** | Open Haven overlay (when discovered, P10+) |
 | **S** | Open Soulforge overlay (when discovered, P15+) |
 | **G** | Open Stormglass Exchange (when discovered, P15+) |
-| **D** | Open The Deep overlay (when discovered, P15+) |
+| **D** | Open The Deep overlay (when discovered, after first Endless kill at P15+) |
 | **A** | Open Achievement browser |
 | **Tab** | Open Challenge menu (when challenges are available) |
 | **T** | Open Time Vault (save history browser) |
@@ -94,6 +94,26 @@ Opened with **S** from the main game screen.
 **Hammering Phase:** No input accepted (animation playing).
 
 **Result Phase:** Any key returns to the menu.
+
+---
+
+## The Deep Overlay
+
+Opened with **D** from the main game screen (after first Endless kill at P15+).
+
+| Key | Action |
+|-----|--------|
+| **Tab / Left / Right** | Cycle Deep tabs (Hub, Missions, Roster, Infrastructure, Events, Recruit) |
+| **Up / Down** | Navigate lists |
+| **Enter** | Confirm selected action |
+| **Esc** | Back/close current Deep view |
+| **D** (from Hub) | Close The Deep overlay |
+| **?** | Toggle help panel |
+
+**Deep-specific shortcuts:**
+- **Space**: Toggle merc selection while staging a squad
+- **1 / 2 / 3**: Pick event choices in Event Response view
+- **G** (Hub): Attempt guild rank promotion
 
 ---
 
@@ -483,12 +503,12 @@ If you launch Quest with the `--debug` flag, a debug menu is available:
 | Key | Action |
 |-----|--------|
 | **Backtick (`)** | Toggle debug menu |
-| **Left / Right** | Switch category tab (Challenges, World, Resources, Items) |
+| **Left / Right** | Switch category tab (Challenges, World, Resources, Items, Borders) |
 | **Up / Down** | Navigate options within tab |
 | **Enter** | Trigger selected option |
 | **Esc** | Close debug menu |
 
-Debug options include triggering dungeons, fishing sessions, all challenge types, Haven/Soulforge discovery, granting Stormglass, and etching sigils. This is for testing only and not part of normal gameplay.
+Debug options include triggering dungeons, fishing sessions, all challenge types, Haven/Soulforge/Deep discovery, granting Stormglass, and etching sigils. This is for testing only and not part of normal gameplay.
 
 ---
 

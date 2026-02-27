@@ -279,6 +279,15 @@ The Expanse is a massive difficulty wall:
 
 You'll need **P50+** to farm here comfortably. The Expanse is about pushing your prestige rank as high as possible and seeing how far you can scale.
 
+### The Deep Unlock (P15+)
+
+If your prestige rank is at least 15, your **first kill of The Endless** (the Expanse cycle boss) unlocks **The Deep**. Press **D** to open it.
+
+The Deep runs in wall-clock time and is best treated as a parallel progression track:
+- Keep at least one mission active whenever possible
+- Spend early Warband Marks on roster depth and mission throughput
+- Check in when events are pending, then return to your normal prestige loop
+
 ### Storm Sigils (P15+)
 
 Once you're earning Stormglass from challenge wins, start investing in **Storm Sigils** through the Stormglass Exchange (press **G**). Sigils provide permanent passive bonuses across 11 categories (XP, Damage, DR, Crit, Drop Rate, HP, Fishing Speed, Offline XP, Attack Speed, Double Strike, Regen Delay).

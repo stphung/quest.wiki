@@ -100,6 +100,8 @@ Zones are organized into 5 tiers of increasing difficulty, plus an endgame tier:
 
 The Expanse unlocks after completing Zone 10. Its 4 subzones cycle infinitely -- after defeating the Avatar of Infinity, you loop back to Void's Edge with enemies that remain at the same punishing difficulty.
 
+At Prestige 15+, your first kill of **The Endless** also unlocks **The Deep** endgame system.
+
 The Expanse is a true endgame wall. Its enemies have roughly **6x the HP, 4.5x the damage, and 5x the defense** of Zone 10 enemies. Expect to need Prestige 50+ to farm comfortably here.
 
 ## How Progression Works
