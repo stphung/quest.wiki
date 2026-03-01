@@ -183,11 +183,11 @@ You can build **infrastructure** on cleared layers to provide permanent bonuses.
 | **Outpost** | -25% mission duration on this layer | 60 + 4 per layer |
 | **Supply Cache** | Supply runs yield bonus Warband Marks | 80 + 5 per layer |
 | **Watchtower** | Better intel, improved auto-resolve, +40 familiarity | 70 + 4 per layer |
-| **Bridge** | Shortcut -- missions can skip this layer when pushing deeper | 100 + 5 per layer |
+| **Bridge** | -2% mission duration per bridged layer (max -30%) | 100 + 5 per layer |
 
 Infrastructure is built by sending **Construction** missions to cleared layers. Build costs scale with layer depth -- deeper layers cost more.
 
-**Strategy tip:** Build Outposts on layers you farm frequently (for faster Supply Runs) and Bridges on layers you want to skip when pushing deeper.
+**Strategy tip:** Build Outposts on layers you farm frequently (for faster Supply Runs) and Bridges broadly across many layers for cumulative duration reduction (each bridged layer saves 2%, up to 30% total).
 
 ## Warband Marks
 
@@ -266,7 +266,7 @@ At Layer 30, a special one-time mission becomes available: the **Gateway Expedit
 ### Infrastructure Strategy
 - **Outposts first** on layers you'll farm with Supply Runs. The 25% duration reduction pays for itself quickly.
 - **Watchtowers** are great on frontier layers for the instant +40 familiarity bonus.
-- **Bridges** shine when you're pushing deep. Skipping layers on the way down saves hours per mission.
+- **Bridges** shine when built broadly -- each bridged layer gives -2% mission duration (max -30% total). Spread them across many layers for maximum effect.
 - **Supply Caches** boost mark income from Supply Runs -- build them on your main farming layers.
 
 ### Prestige Cycle Strategy
