@@ -390,7 +390,7 @@ Each chapter's cap zone (the last zone in the chapter) cycles infinitely until t
 ### Achievement Hunting
 - Press **A** to open the achievement browser anytime.
 - Achievements span 8 categories: Combat, Level, Prestige, Progression, Challenges, Exploration, Deep, and Stats.
-- There are 207 achievements total, including 19 fracture zone completions and 6 Ascension milestones.
+- There are 213 achievements total, including 19 fracture zone completions, 6 Ascension milestones, and 6 Power Core milestones.
 - Some achievements are progression gates (like TheStormbreaker for Zone 10).
 
 ---
