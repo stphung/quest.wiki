@@ -116,8 +116,17 @@ Higher prestige ranks unlock new zones to explore:
 | 10 | Volcanic Wastes, Frozen Tundra |
 | 15 | Crystal Caverns, Sunken Kingdom |
 | 20 | Floating Isles, Storm Citadel |
+| 25 | The Expanse (Zone 11, also requires Zone 10 clear) |
+| 50 | Zones 12-14 (also requires [[The Deep]] Layer 3) |
+| 75 | Zones 15-17 (also requires Deep Layer 7) |
+| 100 | Zones 18-20 (also requires Deep Layer 12) |
+| 150 | Zones 21-23 (also requires Deep Layer 18) |
+| 200 | Zones 24-26 (also requires Deep Layer 25) |
+| 300 | Zones 27-30 (also requires Deep Layer 30) |
 
 When you prestige, all zones up to your new prestige rank's tier are immediately available. You can travel to any unlocked zone without having to clear earlier ones.
+
+Fracture zones (12-30) use **dual-gating** -- you need both the prestige rank *and* the corresponding Deep layer breakthrough to access them. See [[Zones and Progression]] for the full fracture zone breakdown.
 
 ## System Unlocks
 
@@ -130,6 +139,11 @@ Certain game systems are only available after reaching specific prestige ranks:
 | [[Soulforge]] | P15+ | Equipment enhancement system |
 | [[Stormglass]] | P15+ | Currency for invoking challenges, time surges, and Storm Sigils |
 | [[The Deep]] | P15+ and first Endless kill | Endgame mercenary expedition system (opened with **D**) |
+| [[Ascension]] | Deep Layer 3+ | Per-character combat power multiplier (costs PR) |
+
+### Ascension and PR Investment
+
+The [[Ascension]] system uses prestige ranks as its currency. Each Ascension level costs a significant amount of PR (35 to 500 per level, 1,245 total for levels I-VI). Ascension levels survive prestige, so the PR investment is permanent -- but the ranks themselves are consumed and gone. See [[Ascension]] for the full cost table and strategy advice.
 
 ## Vault: Keeping Items Through Prestige
 
@@ -151,8 +165,10 @@ This is especially valuable for preserving high-rarity items from late-game zone
 ## Related Pages
 
 - [[Combat]] -- How prestige bonuses affect combat
-- [[Zones and Progression]] -- Zone prestige requirements
+- [[Zones and Progression]] -- Zone prestige requirements (including fracture zones P50-P300)
 - [[Haven]] -- Account-level bonuses and the Vault
 - [[Soulforge]] -- Equipment enhancement
 - [[Stormglass]] -- Currency and Storm Sigils (unlocks at P15+)
+- [[Ascension]] -- Combat power multiplier purchased with PR
+- [[The Deep]] -- Deep layer milestones gate fracture zones and Ascension
 - [[Strategy Guide]] -- Prestige timing and efficiency tips

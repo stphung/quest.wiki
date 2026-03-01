@@ -232,6 +232,21 @@ The Deep uses a two-tier persistence model, and **both tiers survive prestige**:
 
 When you prestige, The Deep advances a **generation counter** and records stats from the current cycle, but all operational state (mercs, missions, marks, recruit pools) is preserved. Your mercenaries continue their careers across prestige cycles -- they are never wiped.
 
+## Fracture Zone Unlocks
+
+Deep layer breakthroughs don't just push you deeper -- they also unlock new combat zones on the surface. Each breakthrough at a milestone layer opens a **fracture chapter**, a set of 3-4 new zones with dramatically harder enemies. These zones also require a minimum prestige rank to access (dual-gating).
+
+| Breakthrough Layer | Fracture Chapter | Zones Unlocked | Prestige Required | Ascension Unlocked |
+|-------------------|-----------------|----------------|-------------------|--------------------|
+| Layer 3 | Ch.1: The Red Fault | Zones 12-14 | P50 | [[Ascension]] I (2x) |
+| Layer 7 | Ch.2: The Mirror Scar | Zones 15-17 | P75 | Ascension II (4x) |
+| Layer 12 | Ch.3: The Black Mouth | Zones 18-20 | P100 | Ascension III (8x) |
+| Layer 18 | Ch.4: The Hollow Throne | Zones 21-23 | P150 | Ascension IV (16x) |
+| Layer 25 | Ch.5: The Wailing Reach | Zones 24-26 | P200 | Ascension V (32x) |
+| Layer 30 | Ch.6: The Origin Wound | Zones 27-30 | P300 | Ascension VI (64x) |
+
+Each breakthrough also unlocks the next [[Ascension]] level, which provides the combat power multiplier needed to survive the newly opened fracture zones. See [[Zones and Progression]] for full fracture zone details.
+
 ## The Gateway
 
 At Layer 30, a special one-time mission becomes available: the **Gateway Expedition**. This is a 24-hour high-risk mission that opens the Gateway beneath the world -- the deepest point in The Deep. Opening the Gateway is one of the game's ultimate endgame achievements.
@@ -273,5 +288,7 @@ At Layer 30, a special one-time mission becomes available: the **Gateway Expedit
 - [[Stormglass]] -- Stormglass currency and Storm Sigils (also P15+)
 - [[Haven]] -- Account-level base building
 - [[Prestige]] -- Prestige system and what persists
+- [[Ascension]] -- Combat power multiplier unlocked by Deep layer milestones
+- [[Zones and Progression]] -- Fracture zones unlocked by Deep breakthroughs
 - [[Achievements]] -- The Deep achievement category
 - [[Controls and UI]] -- The Deep overlay keyboard shortcuts

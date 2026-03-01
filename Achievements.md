@@ -1,10 +1,10 @@
 # Achievements
 
-Achievements are account-level milestones that track your progress across every aspect of Quest. They persist across all characters and prestige resets, serving as a permanent record of everything you've accomplished.
+Achievements are account-level milestones that track your progress across every aspect of Quest. There are **207 achievements** that persist across all characters and prestige resets, serving as a permanent record of everything you've accomplished.
 
 ## Categories
 
-Achievements are organized into 7 categories:
+Achievements are organized into 8 categories:
 
 ### Combat
 Track your kills and boss victories.
@@ -21,19 +21,55 @@ Track your highest character level.
 |------------|-------------|
 | Level 10 | Reach level 10 |
 | Level 25 | Reach level 25 |
-| Level 50, 100, 150, 200, 250, 500, 750, 1000, 1500 | Progressively higher levels |
+| Level 50, 100, 150, 200, 250, 500, 750, 1000, 1500, 2000, 3000, 5000, 7500, 10000, 20000, 100000 | Progressively higher levels (18 milestones) |
 
-### Progression
-Track prestige milestones and zone completions.
+### Prestige
+Track prestige milestones and Ascension levels.
 
 | Achievement | Requirement |
 |------------|-------------|
 | First Prestige | Prestige for the first time |
-| Prestige milestones | P5, P10, P15, P20, P25, P30, P40, P50, P70, P90, P100 (Eternal) |
+| Prestige milestones | P5, P10, P15, P20, P25, P30, P40, P50, P70, P90, P100 (Eternal), P150, P200, P300, P500, P700, P1000, P10000 |
+| Ascension I | Reach [[Ascension]] I -- double your power |
+| Ascension II | Reach Ascension II -- 4x power |
+| Ascension III | Reach Ascension III -- 8x power |
+| Ascension IV | Reach Ascension IV -- 16x power |
+| Ascension V | Reach Ascension V -- 32x power |
+| Ascension VI | Reach Ascension VI -- 64x power, the apex of mortal strength |
+
+### Progression
+Track zone completions and key milestones.
+
+| Achievement | Requirement |
+|------------|-------------|
 | Zone 1-10 Complete | Fully clear each zone's subzones |
 | The Stormbreaker | Forge Stormbreaker |
 | Storm's End | Defeat Zone 10's final boss |
 | Beyond Infinity | Complete a cycle of The Expanse (Zone 11) |
+
+**Fracture Zone Completions (Zones 12-30):**
+
+| Achievement | Zone | Chapter |
+|------------|------|---------|
+| Rimbreaker | Zone 12: Splintered Rim | Ch.1: The Red Fault |
+| Cinderfall | Zone 13: Ember Ravine | Ch.1: The Red Fault |
+| Heart Piercer | Zone 14: Heart of the Fault | Ch.1: The Red Fault |
+| Shard Breaker | Zone 15: Shard Fields | Ch.2: The Mirror Scar |
+| Light Bender | Zone 16: Refraction Steps | Ch.2: The Mirror Scar |
+| Sunslayer | Zone 17: Hall of Second Suns | Ch.2: The Mirror Scar |
+| Ashen Sentinel | Zone 18: Ashen Verge | Ch.3: The Black Mouth |
+| Throat Runner | Zone 19: Throat of the World | Ch.3: The Black Mouth |
+| Maw Closer | Zone 20: The Black Mouth | Ch.3: The Black Mouth |
+| Amber March | Zone 21: Sunken Processional | Ch.4: The Hollow Throne |
+| Pale Scholar | Zone 22: The Pale Archive | Ch.4: The Hollow Throne |
+| Thronebreaker | Zone 23: The Hollow Throne | Ch.4: The Hollow Throne |
+| Stillwater | Zone 24: The Stillborn Sea | Ch.5: The Wailing Reach |
+| Resonance Breaker | Zone 25: Resonance Fault | Ch.5: The Wailing Reach |
+| Edge Walker | Zone 26: The Wailing Reach | Ch.5: The Wailing Reach |
+| Scar Render | Zone 27: The Scar Root | Ch.6: The Origin Wound |
+| Echo Silencer | Zone 28: Echoing Abyss | Ch.6: The Origin Wound |
+| Last Listener | Zone 29: Threshold of Silence | Ch.6: The Origin Wound |
+| Scar Mender | Zone 30: The Origin Wound | Ch.6: The Origin Wound |
 
 ### Challenges
 Track wins across all 10 challenge types and 4 difficulty levels.
@@ -72,7 +108,7 @@ Track discoveries and progression in side systems.
 | Haven Builder I-II | Build Haven room milestones |
 | Haven Architect | Build all Haven rooms |
 
-### Progression (Soulforge)
+### Exploration (Soulforge)
 
 | Achievement | Requirement |
 |------------|-------------|
@@ -140,7 +176,7 @@ The Stats tab is a special category in the Achievement Browser that displays you
 - **Enhancement** -- Soulforge attempts, successes, failures, highest level reached
 
 **Right column:**
-- **Zones Cleared** -- Checklist of all 10 zones showing cleared status
+- **Zones Cleared** -- Checklist of all zones showing cleared status (including fracture zones 12-30)
 - **Challenge Wins** -- Grid of all challenge types with win counts per difficulty
 - **Achievement Summary** -- Overall unlock counts per category and total progress
 
@@ -152,7 +188,7 @@ Unviewed achievements show a badge indicator. Opening the Achievement Browser cl
 
 ## Titles
 
-Some achievements grant **titles** -- display names that appear after your character's name (e.g., "Hero, Godslayer"). There are 50 titles across combat, level, prestige, challenges, exploration, enhancement, and Deep categories.
+Some achievements grant **titles** -- display names that appear after your character's name (e.g., "Hero, Godslayer"). There are **63 titles** across combat, level, prestige, ascension, challenges, exploration, enhancement, fracture, and Deep categories.
 
 ### How to Use Titles
 
@@ -175,10 +211,15 @@ Your selected title is account-wide and appears in:
 | Combat | Boss Hunter XV (10M bosses) | Godslayer |
 | Level | Level 1500 | Transcendent |
 | Prestige | Eternal (P100) | Everlasting |
+| Ascension | Ascension I | Ascended I |
+| Ascension | Ascension III | Ascended III |
+| Ascension | Ascension VI | Ascended VI |
 | Challenge | Grand Champion | Grand Champion |
 | Exploration | Storm Leviathan | Leviathan Slayer |
 | Enhancement | Soulforge Ascendant (+10) | Soulforged |
-| The Deep | Vanguard Overlord (Rank 5) | Vanguard Overlord |
+| Fracture | Scar Mender (Zone 30) | Scar Mender |
+| The Deep | Vanguard Overlord (Rank 5) | Overlord |
+| The Deep | Gateway Opened | Unbinder |
 
 ## Achievement Score
 
@@ -188,11 +229,11 @@ Every achievement has a point value based on its difficulty tier. Your total ach
 |------|--------|---------|
 | Trivial | 5 | First kills, basic discoveries |
 | Easy | 10 | Early milestones (Level 10, Slayer I) |
-| Medium | 25 | Mid-game milestones (Zone completions, Journeyman wins) |
-| Hard | 50 | Challenging milestones (Master difficulty wins, P25) |
-| Very Hard | 100 | Endgame goals (P50, Soulforge Ascendant) |
-| Elite | 250 | Prestigious feats (Storm Leviathan, P100, 1B kills) |
-| Pinnacle | 500 | Ultimate achievements (Gateway opened, 10M bosses) |
+| Medium | 25 | Mid-game milestones (Zone completions, Journeyman wins, Ascension I) |
+| Hard | 50 | Challenging milestones (Master difficulty wins, P25, Ascension II-III) |
+| Very Hard | 100 | Endgame goals (P50, Soulforge Ascendant, Ascension IV-V, fracture zone completions) |
+| Elite | 250 | Prestigious feats (Storm Leviathan, P100, 1B kills, Ascension VI, Maw Closer) |
+| Pinnacle | 500 | Ultimate achievements (Gateway opened, 10M bosses, Scar Mender) |
 
 Your score is displayed in the browser title bar, the unlock modal, the achievement detail panel, and the Stats view.
 
@@ -220,17 +261,21 @@ Note that kill counts, boss kills, dungeon completions, and fish catches are tra
 - **Achievements are permanent.** Once unlocked, they stay unlocked forever, even across new characters.
 - **Check the browser regularly.** It's a great way to see what milestones are coming up next and plan your goals.
 - **Challenge achievements reward breadth.** Winning each challenge at each difficulty gives you a large collection of achievements.
-- **Some achievements are endgame.** Storm Leviathan, Soulforge Ascendant (+10), and Beyond Infinity are designed to be long-term goals that take many prestige cycles to reach.
+- **Fracture zone achievements are major milestones.** Each of the 19 fracture zone completions earns an achievement, with the final Zone 30 "Scar Mender" being worth 500 points.
+- **Ascension achievements track your power growth.** Six achievements mark Ascension I through VI, with three granting titles.
+- **Some achievements are endgame.** Storm Leviathan, Soulforge Ascendant (+10), Beyond Infinity, and Scar Mender are designed to be long-term goals that take many prestige cycles to reach.
 - **Titles are cosmetic rewards.** Some achievements grant display titles that appear after your character's name. Browse and select titles with [T] in the Achievement Browser.
 
 ## Related Pages
 
 - [[Combat]] -- Combat-related achievements
 - [[Prestige]] -- Progression milestone achievements
+- [[Ascension]] -- Ascension milestone achievements
 - [[Challenges]] -- Challenge win achievements
 - [[Fishing]] -- Fishing rank and catch achievements
 - [[Dungeons]] -- Dungeon completion achievements
 - [[Haven]] -- Haven building achievements
 - [[Soulforge]] -- Enhancement level achievements
 - [[The Deep]] -- The Deep mission and layer achievements
+- [[Zones and Progression]] -- Fracture zone completion achievements
 - [[Stormglass]] -- Stormglass currency and Storm Sigils system

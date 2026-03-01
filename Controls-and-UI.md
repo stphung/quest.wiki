@@ -40,6 +40,7 @@ The main game screen shows your hero auto-battling. These controls are available
 | **S** | Open Soulforge overlay (when discovered, P15+) |
 | **G** | Open Stormglass Exchange (when discovered, P15+) |
 | **D** | Open The Deep overlay (when discovered, after first Endless kill at P15+) |
+| **U** | Open Ascension dialog (when The Deep is discovered and Ascension is available) |
 | **A** | Open Achievement browser |
 | **Tab** | Open Challenge menu (when challenges are available) |
 | **T** | Open Time Vault (save history browser) |
@@ -222,6 +223,19 @@ The number of items you can preserve depends on your Vault tier (T1: 1 item, T2:
 
 ---
 
+## Ascension Dialog
+
+Opened with **U** from the main game screen (requires The Deep discovered and eligible for Ascension).
+
+| Key | Action |
+|-----|--------|
+| **Enter** | Confirm Ascension (spends PR, gains combat multiplier) |
+| **Esc** | Cancel |
+
+The dialog shows your current Ascension level, the cost and Deep gate for the next level, and the resulting combat multiplier. See [[Ascension]] for full details.
+
+---
+
 ## Achievement Browser
 
 Opened with **A** from the main game screen.
@@ -396,6 +410,8 @@ Various events show modal dialogs that block other input:
 | Soulforge discovery | **Enter** or **Esc** |
 | Stormglass discovery | **Enter** or **Esc** |
 | Deep discovery | **Enter** or **Esc** |
+| Fracture region unlocked | **Enter** or **Esc** |
+| Ascension complete | **Enter** or **Esc** |
 | Achievement unlocked | **Enter**, **Esc**, or **Space** |
 | Storm Leviathan encounter | **Enter** |
 
@@ -504,4 +520,5 @@ Debug options include triggering dungeons, fishing sessions, all challenge types
 - [[Soulforge]] -- Equipment enhancement system
 - [[Stormglass]] -- Stormglass Exchange and Storm Sigils
 - [[The Deep]] -- The Deep mercenary expedition system
+- [[Ascension]] -- Combat power multiplier system
 - [[Achievements]] -- Achievement tracking

@@ -13,7 +13,7 @@ Quest is designed to run in the background. Leave it going while you work, check
 | System | Summary | Unlocks At |
 |--------|---------|------------|
 | [[Combat]] | Automatic turn-based fighting with damage, defense, and crits | Start |
-| [[Zones and Progression]] | 11 zones with subzones, bosses, and prestige gates | Start |
+| [[Zones and Progression]] | 30 zones with subzones, bosses, and prestige/Deep gates | Start |
 | [[Equipment]] | 7 gear slots, 6 rarity tiers (including God items), procedural items with affixes | Start |
 | [[Prestige]] | Reset for permanent XP multipliers, combat bonuses, and higher attribute caps | Level 10 |
 | [[Dungeons]] | Procedural grid dungeons with treasure, elites, and boss fights | After kills (random) |
@@ -23,12 +23,13 @@ Quest is designed to run in the background. Leave it going while you work, check
 | [[Soulforge]] | Equipment enhancement system (+0 to +10 per slot) | Prestige 15+ |
 | [[Stormglass]] | Currency for invoking challenges, time surges, and Storm Sigils | Prestige 15+ |
 | [[The Deep]] | Mercenary expedition system -- recruit squads, explore underground layers | First Endless kill at P15+ |
-| [[Achievements]] | Track milestones across combat, exploration, and progression | Start |
+| [[Ascension]] | Per-character combat power multiplier (2x to 64x) for fracture zones | Deep Layer 3+ |
+| [[Achievements]] | 207 milestones across combat, exploration, progression, and more | Start |
 | [[Time Vault]] | Save history browser with branching and cloud sync via GitHub | Start |
 
 ## Endgame Path
 
-The ultimate goal is to forge the **Stormbreaker**, a legendary weapon needed to conquer Storm Citadel and unlock the infinite post-game zone, The Expanse. Getting there requires mastering fishing, building the Storm Forge in Haven, and reaching high prestige ranks. Along the way, you can recruit a mercenary company and send them on expeditions into [[The Deep]], a vast underground labyrinth. See the [[Strategy Guide]] for the full path.
+The ultimate goal is to forge the **Stormbreaker**, a legendary weapon needed to conquer Storm Citadel and unlock the infinite post-game zone, The Expanse. Beyond The Expanse, [[The Deep]] mercenary expeditions unlock six fracture chapters (Zones 12-30), each requiring the [[Ascension]] combat multiplier system to survive. The journey from the Meadow to sealing The Origin Wound at Zone 30 spans hundreds of prestige cycles and the full depth of every system Quest offers. See the [[Strategy Guide]] for the full path.
 
 ## Quick Links
 
@@ -39,6 +40,7 @@ The ultimate goal is to forge the **Stormbreaker**, a legendary weapon needed to
 - [[Stormbreaker Path]] -- How to forge the legendary weapon
 - [[Stormglass]] -- Stormglass currency and Storm Sigils
 - [[The Deep]] -- Mercenary expedition system
+- [[Ascension]] -- Combat power multiplier for endgame zones
 - [[Controls and UI]] -- Keyboard shortcuts and UI guide
 
 ## Installation

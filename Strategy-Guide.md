@@ -320,6 +320,56 @@ The prestige multiplier has diminishing returns (`1 + 0.5 * rank^0.7`), so each 
 
 ---
 
+## Phase 6: Fracture Zones and Ascension (P50+)
+
+**Where you are:** You've been farming The Expanse, pushing through The Deep, and accumulating prestige ranks. Deep layer breakthroughs start opening fracture zones -- 19 new zones across six chapters that extend the game far beyond Zone 11.
+
+### The Fracture Zone Loop
+
+Fracture zones use **dual-gating**: you need both a Deep layer breakthrough *and* sufficient prestige rank. The progression loop is:
+
+1. **Push through The Deep** -- breakthrough missions on milestone layers (3, 7, 12, 18, 25, 30) unlock new fracture chapters
+2. **Ascend** -- each breakthrough also unlocks the next [[Ascension]] level, which multiplies your combat stats
+3. **Explore fracture zones** -- use your Ascension-boosted power to fight through the new zones
+4. **Prestige** -- keep building your rank to meet the next chapter's prestige requirement
+5. **Repeat** -- deeper layers, higher Ascension, harder zones
+
+### Ascension Strategy
+
+The [[Ascension]] system is essential for fracture zones. Each level doubles your combat stats (I-VI), costing prestige ranks:
+
+| Ascension | Deep Gate | PR Cost | Multiplier | Fracture Chapter |
+|-----------|-----------|---------|-----------|-----------------|
+| I | Layer 3 | 35 PR | 2x | The Red Fault (Z12-14) |
+| II | Layer 7 | 65 PR | 4x | The Mirror Scar (Z15-17) |
+| III | Layer 12 | 120 PR | 8x | The Black Mouth (Z18-20) |
+| IV | Layer 18 | 200 PR | 16x | The Hollow Throne (Z21-23) |
+| V | Layer 25 | 325 PR | 32x | The Wailing Reach (Z24-26) |
+| VI | Layer 30 | 500 PR | 64x | The Origin Wound (Z27-30) |
+
+**Key tips:**
+- **Ascend as soon as you can.** The combat power spike is enormous and makes fracture zones manageable.
+- **Budget PR for Ascension.** Total cost for I-VI is 1,245 PR. That's a lot of ranks not going into Haven or Soulforge, so plan ahead.
+- **Don't skip prestige gates.** Even with Ascension, you need P50 for Zone 12, P75 for Zone 15, P100 for Zone 18, P150 for Zone 21, P200 for Zone 24, and P300 for Zone 27. Keep prestiging.
+
+### Fracture Zone Difficulty
+
+Enemy stats in fracture zones scale at **1.6x per zone** from Zone 11's base. This is exponential -- Zone 30 enemies are roughly **700x stronger** than Zone 11 enemies. Without the Ascension multiplier, these zones are impassable.
+
+Each chapter's cap zone (the last zone in the chapter) cycles infinitely until the next chapter unlocks. Non-cap zones advance forward normally.
+
+### Endgame Checklist (Extended)
+
+- [ ] All previous endgame checklist items complete
+- [ ] The Deep guild rank 5 (Vanguard) for maximum concurrent missions
+- [ ] Deep infrastructure built on farming layers (Outposts for speed, Supply Caches for income)
+- [ ] Ascension I through VI purchased (1,245 total PR)
+- [ ] Fracture zone achievements earned (19 achievements for zones 12-30)
+- [ ] Zone 30 cleared -- "Scar Mender" achievement and title
+- [ ] The Gateway opened -- ultimate Deep achievement
+
+---
+
 ## General Tips
 
 ### Combat Efficiency
@@ -339,7 +389,8 @@ The prestige multiplier has diminishing returns (`1 + 0.5 * rank^0.7`), so each 
 
 ### Achievement Hunting
 - Press **A** to open the achievement browser anytime.
-- Achievements span 7 categories: Combat, Level, Progression, Challenges, Exploration, Deep, and Stats.
+- Achievements span 8 categories: Combat, Level, Prestige, Progression, Challenges, Exploration, Deep, and Stats.
+- There are 207 achievements total, including 19 fracture zone completions and 6 Ascension milestones.
 - Some achievements are progression gates (like TheStormbreaker for Zone 10).
 
 ---
@@ -365,15 +416,16 @@ The prestige multiplier has diminishing returns (`1 + 0.5 * rank^0.7`), so each 
 
 - [[Getting Started]] -- Installation and first steps
 - [[Combat]] -- Combat mechanics
-- [[Zones-and-Progression]] -- Zone data and progression
+- [[Zones and Progression]] -- Zone data and progression (including fracture zones 12-30)
 - [[Stormbreaker Path]] -- Complete Stormbreaker walkthrough
 - [[Prestige]] -- Prestige system details
 - [[Haven]] -- Full Haven room reference
 - [[Soulforge]] -- Enhancement mechanics deep dive
 - [[Stormglass]] -- Stormglass currency and Storm Sigils
 - [[The Deep]] -- Mercenary expedition system
+- [[Ascension]] -- Combat power multiplier for fracture zone progression
 - [[Fishing]] -- Fishing system guide
 - [[Dungeons]] -- Dungeon exploration guide
 - [[Challenges]] -- All 10 challenge minigames
 - [[Achievements]] -- Achievement tracking
-- [[Controls-and-UI]] -- Keyboard controls reference
+- [[Controls and UI]] -- Keyboard controls reference
