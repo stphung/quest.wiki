@@ -24,7 +24,8 @@ Quest is designed to run in the background. Leave it going while you work, check
 | [[Stormglass]] | Currency for invoking challenges, time surges, and Storm Sigils | Prestige 15+ |
 | [[The Deep]] | Mercenary expedition system -- recruit squads, explore underground layers | First Endless kill at P15+ |
 | [[Ascension]] | Per-character combat power multiplier (2x to 64x) for fracture zones | Deep Layer 3+ |
-| [[Achievements]] | 207 milestones across combat, exploration, progression, and more | Start |
+| [[Power Cores]] | Passive prestige rank generation (up to 48 PR/day) | Deep Layer 3+ |
+| [[Achievements]] | 213 milestones across combat, exploration, progression, and more | Start |
 | [[Time Vault]] | Save history browser with branching and cloud sync via GitHub | Start |
 
 ## Endgame Path
@@ -41,6 +42,7 @@ The ultimate goal is to forge the **Stormbreaker**, a legendary weapon needed to
 - [[Stormglass]] -- Stormglass currency and Storm Sigils
 - [[The Deep]] -- Mercenary expedition system
 - [[Ascension]] -- Combat power multiplier for endgame zones
+- [[Power Cores]] -- Passive prestige rank generation
 - [[Controls and UI]] -- Keyboard shortcuts and UI guide
 
 ## Installation

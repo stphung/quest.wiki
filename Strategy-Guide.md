@@ -22,14 +22,14 @@ Your goal each cycle: reach the level threshold, prestige, spend your ranks on H
 
 - **Just let it run.** Combat is fully automatic. Your hero attacks every 1.5 seconds, enemies every 2 seconds. You don't need to do anything to progress through basic zones.
 - **Watch for gear upgrades.** Items drop from enemies (15% base chance from mobs, guaranteed from bosses). The auto-equip system handles scoring, so better gear is equipped automatically.
-- **Learn the boss rhythm.** After 10 kills in a subzone, the boss spawns. If you die to a boss, you only need 5 more kills to retry -- not 10.
+- **Learn the boss rhythm.** After 10 kills in a subzone, the boss spawns. If you die to a boss, you're retreated to your last safe zone -- make sure you're ready before engaging.
 - **Level up attributes.** Every level-up grants +3 random attribute points distributed across your six stats. There's nothing to optimize here yet -- just enjoy the ride.
 
 ### When to Prestige
 
 Your first prestige requires **level 10**. This goes quickly in the Meadow. Don't wait -- prestige as soon as you can. The 1.5x XP multiplier from P1 makes your second cycle noticeably faster.
 
-> **Pro Tip:** Dying to a subzone boss is relatively painless -- you keep your level and XP, and only need 5 more kills to retry. Dying to a **zone boss** (the final boss of a zone) is a bit harsher: it resets you back to subzone 1 of that zone. Either way, no prestige is ever lost.
+> **Pro Tip:** Dying to any boss (subzone or zone) retreats you to your last safe zone -- the highest zone where you've defeated a boss. You keep your level, XP, and prestige rank, but you'll need to fight your way back. Don't be afraid to prestige first for more power before reattempting a tough boss.
 
 ---
 
@@ -304,6 +304,7 @@ The sigil pool rotates daily (5 of 12 effect types available each day), so check
 - [ ] Vault preserving your best items through each prestige
 - [ ] God items obtained (Asprika, Sleipnir, Megingjord) for massive endgame bonuses
 - [ ] The Deep guild rank progressing (invest spare time in Breakthrough missions)
+- [ ] [[Power Cores]] unlocking passively via Deep layer milestones (up to 48 PR/day)
 - [ ] Prestige as soon as you hit the level threshold every cycle
 
 ### The Infinite Grind
@@ -375,7 +376,7 @@ Each chapter's cap zone (the last zone in the chapter) cycles infinitely until t
 ### Combat Efficiency
 - **Prestige multiplier is king.** The fastest way to get stronger is to prestige more, not to grind longer in one cycle.
 - **Zone-based enemy stats** mean you can't outlevel a zone. Push to higher zones for better rewards, but if you're dying a lot, prestige first for more power.
-- **Boss retry only costs 5 kills** (not 10) after dying. Dying to a zone boss resets you to subzone 1 though, so gear up before attempting final bosses.
+- **Boss death retreats you** to your last safe zone (the highest zone where you've defeated a boss). You lose all progress in the current zone, so gear up and prestige before attempting tough bosses.
 
 ### Item Strategy
 - **Mob drops** cap at Epic rarity. Only bosses can drop Legendary items (2% chance for normal bosses, 5% for Zone 10's final boss).

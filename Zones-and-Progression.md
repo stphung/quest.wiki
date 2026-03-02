@@ -242,13 +242,9 @@ In each subzone, you fight regular enemies one at a time. After defeating **10 e
 
 ### Dying to a Boss
 
-If a boss kills you, don't worry too much:
-- Your kill counter partially resets -- you only need **5 more kills** (not 10) to trigger the boss again
-- No prestige rank is lost
-- **Subzone boss death**: You stay in the same subzone
-- **Zone boss death** (the final boss of a zone): You are **reset to subzone 1** of the current zone, which means you'll need to fight through all subzones again to rechallenge the zone boss
+If a boss kills you (subzone boss or zone boss), your hero **immediately retreats** to the last safe zone -- the highest zone where you've previously defeated a boss. You're placed at subzone 1 of that safe zone with your kill counter reset to 0. No prestige rank is lost.
 
-Zone boss deaths are more punishing to encourage you to be well-prepared before attempting the final boss of a zone.
+This means dying to a boss costs you all progress in the current zone. You'll need to fight your way back from your safe zone, clearing 10 kills per subzone to respawn each boss along the way. Make sure you're well-geared and have sufficient prestige power before pushing into tough zones.
 
 ### Item Level Scaling
 

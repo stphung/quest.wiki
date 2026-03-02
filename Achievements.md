@@ -74,7 +74,7 @@ Track zone completions and key milestones.
 ### Challenges
 Track wins across all 10 challenge types and 4 difficulty levels.
 
-Each challenge type has 4 achievements (one per difficulty: Novice, Apprentice, Journeyman, Master) for winning at that difficulty level. This covers Chess, Go, Nine Men's Morris, Gomoku, Minesweeper, Rune Deciphering, Snake, Flappy Bird, JezzBall, and Sigil Surge.
+Each challenge type has 4 achievements (one per difficulty: Novice, Apprentice, Journeyman, Master) for winning at that difficulty level. This covers Chess, Go, Nine Men's Morris, Gomoku, Minesweeper, Rune Deciphering, Snake, Skyward Gauntlet, Containment Breach, and Sigil Surge.
 
 | Achievement | Requirement |
 |------------|-------------|

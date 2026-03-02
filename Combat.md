@@ -140,12 +140,11 @@ Bosses have a **60-second enrage timer**. If you haven't defeated a boss within 
 
 When your hero dies:
 
-- **To a regular enemy**: You respawn and continue. After 3 consecutive deaths to regular mobs, you're automatically retreated to the last safe zone (the highest zone where you've defeated the boss). A 30-second mob fight timeout also triggers an auto-retreat if a single fight takes too long.
-- **To a zone boss**: You are **reset to subzone 1** of the current zone, and your kill counter resets partially. You need 5 more kills to trigger the boss again (instead of the usual 10). No prestige loss.
-- **To a subzone boss**: Your kill counter resets partially. You need 5 more kills to retry the boss. No prestige loss. You stay in the same subzone.
+- **To a regular enemy**: You respawn and continue fighting. After 3 consecutive deaths to regular mobs, you're automatically **retreated** to the last safe zone (the highest zone where you've defeated a boss). A 30-second mob fight timeout also triggers an auto-retreat if a single fight takes too long.
+- **To any boss** (subzone or zone): You are **immediately retreated** to the last safe zone -- the highest zone where you've previously defeated a boss. Your kill counter resets to 0 and you start from subzone 1 of that safe zone. No prestige loss.
 - **In a dungeon**: You exit the dungeon. No prestige or zone progress lost.
 
-Death is never permanent and never costs you prestige rank. The boss retry mechanic is intentionally forgiving -- it only takes 5 kills to get another shot. Note that dying to a **zone boss** (the final boss of a zone) is more punishing than dying to a subzone boss, since it resets you back to the first subzone.
+Death is never permanent and never costs you prestige rank. Boss deaths are punishing -- you lose all progress in the current zone and must fight your way back from your last safe zone. Make sure you're well-geared and have sufficient prestige rank before attempting tough bosses.
 
 ## Item Drops
 

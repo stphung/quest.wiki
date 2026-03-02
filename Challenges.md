@@ -132,7 +132,7 @@ A panel-matching action puzzle on a 6x12 grid. Swap adjacent rune panels to crea
 - **Novice is worth it.** Even Novice difficulty grants rewards. Don't skip easy wins.
 - **Build the Library.** The Haven Library room increases your challenge discovery rate, giving you more opportunities to play.
 - **Forfeiting is safe.** If a challenge is going badly, forfeiting just counts as a loss -- no penalty beyond missing the reward.
-- **Action games need a steady hand.** Snake and Flappy Bird at Master difficulty are genuinely hard. Practice at lower difficulties first.
+- **Action games need a steady hand.** Snake and Skyward Gauntlet at Master difficulty are genuinely hard. Practice at lower difficulties first.
 
 ## Related Pages
 

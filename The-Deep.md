@@ -94,14 +94,14 @@ There are 6 mission types, each with different durations, risks, and rewards:
 
 | Mission Type | Duration | Risk | Layer | Purpose |
 |-------------|----------|------|-------|---------|
-| **Supply Run** | 0.5-3h | None | Cleared | Farm Warband Marks safely |
-| **Recon** | 1-6h | Low | Frontier | Gather intel, reveal events |
-| **Expedition** | 2-12h | Medium | Frontier | Primary progression missions |
-| **Breakthrough** | 4-24h | High | Frontier | Unlock the next layer (once per layer) |
-| **Construction** | 1-6h | None | Cleared | Build infrastructure on a layer |
-| **Gateway Expedition** | 24h | High | Layer 30 | One-time mission to open the Gateway |
+| **Supply Run** | 1-6h | None | Cleared | Farm Warband Marks safely |
+| **Recon** | 1-10h | Low | Frontier | Gather intel, reveal events |
+| **Expedition** | 3-30h | Medium | Frontier | Primary progression missions |
+| **Breakthrough** | 4-40h | High | Frontier | Unlock the next layer (once per layer) |
+| **Construction** | 2-20h | None | Cleared | Build infrastructure on a layer |
+| **Gateway Expedition** | 48h | High | Layer 30 | One-time mission to open the Gateway |
 
-**Supply Runs** are your bread and butter -- safe missions on already-cleared layers that earn Warband Marks. **Recon** and **Expedition** missions push into frontier territory and carry risks but yield better rewards. **Breakthrough** missions are the big ones -- completing one clears a layer and unlocks the next.
+**Supply Runs** are your bread and butter -- safe missions on already-cleared layers that earn Warband Marks. Their launch cost scales with depth (5 + layer Warband Marks). **Recon** and **Expedition** missions push into frontier territory and carry risks but yield better rewards. **Breakthrough** missions are the big ones -- completing one clears a layer and unlocks the next.
 
 ### Mission Pool
 
@@ -247,9 +247,24 @@ Deep layer breakthroughs don't just push you deeper -- they also unlock new comb
 
 Each breakthrough also unlocks the next [[Ascension]] level, which provides the combat power multiplier needed to survive the newly opened fracture zones. See [[Zones and Progression]] for full fracture zone details.
 
+## Power Cores
+
+Deep layer breakthroughs also unlock **[[Power Cores]]** -- passive prestige rank generators. Each fracture milestone activates a Power Core that produces PR over real-time wall-clock hours, even while the game is closed. See [[Power Cores]] for full details.
+
+| Core | Deep Layer | PR/Day |
+|------|-----------|--------|
+| I - Red Fault | 3 | 2 |
+| II - Mirror Scar | 7 | 3 |
+| III - Black Mouth | 12 | 5 |
+| IV - Hollow Throne | 18 | 8 |
+| V - Wailing Reach | 25 | 12 |
+| VI - Origin Wound | 30 | 18 |
+
+With all 6 cores active, you earn **48 PR/day** passively -- a significant boost to your prestige rank accumulation.
+
 ## The Gateway
 
-At Layer 30, a special one-time mission becomes available: the **Gateway Expedition**. This is a 24-hour high-risk mission that opens the Gateway beneath the world -- the deepest point in The Deep. Opening the Gateway is one of the game's ultimate endgame achievements.
+At Layer 30, a special one-time mission becomes available: the **Gateway Expedition**. This is a 48-hour high-risk mission that opens the Gateway beneath the world -- the deepest point in The Deep. Opening the Gateway is one of the game's ultimate endgame achievements.
 
 ## Tips and Strategy
 
@@ -289,6 +304,7 @@ At Layer 30, a special one-time mission becomes available: the **Gateway Expedit
 - [[Haven]] -- Account-level base building
 - [[Prestige]] -- Prestige system and what persists
 - [[Ascension]] -- Combat power multiplier unlocked by Deep layer milestones
+- [[Power Cores]] -- Passive PR generation unlocked by Deep layer milestones
 - [[Zones and Progression]] -- Fracture zones unlocked by Deep breakthroughs
 - [[Achievements]] -- The Deep achievement category
 - [[Controls and UI]] -- The Deep overlay keyboard shortcuts
