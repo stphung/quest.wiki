@@ -23,7 +23,7 @@ Quest is an idle RPG. Your character fights automatically -- you don't need to p
 3. **Leveling up** grants +3 random attribute points, making you stronger.
 4. **Equipment drops** from enemies (15% chance per kill). Better items auto-equip if they're an upgrade.
 5. **After 10 kills** in a subzone, a **boss** spawns. Defeat it to advance to the next area.
-6. **If you die** to a boss, you're reset to subzone 1 but only need 5 more kills (not 10) to try again.
+6. **If you die** to a boss, you're **retreated** to the last safe zone (the highest zone where you've beaten a boss) and your kill counter resets to 0.
 
 ## Understanding the Screen
 
@@ -126,7 +126,7 @@ If you have [[Haven]] unlocked, the Observatory room can boost your offline XP r
 - **Prestige early.** Don't grind forever at low levels -- the XP multiplier from prestige makes subsequent runs much faster.
 - **Watch for dungeons.** When a dungeon is discovered, you can explore it for bonus loot and XP. Death in a dungeon is safe (no prestige loss).
 - **Check your equipment.** The auto-equip system handles most upgrades, but you can see your gear in the stats panel.
-- **Boss retry is forgiving.** If a boss kills you, you're reset to subzone 1 but only need 5 more kills to try again (not the full 10).
+- **Boss death retreats you.** If a boss kills you, you're sent back to your last safe zone (highest zone where you've beaten a boss). You'll need to fight your way back with a fresh kill counter.
 
 ## Keyboard Controls
 

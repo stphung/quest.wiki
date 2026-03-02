@@ -40,7 +40,7 @@ The main game screen shows your hero auto-battling. These controls are available
 | **S** | Open Soulforge overlay (when discovered, P15+) |
 | **G** | Open Stormglass Exchange (when discovered, P15+) |
 | **D** | Open The Deep overlay (when discovered, after first Endless kill at P15+) |
-| **U** | Open Ascension dialog (when The Deep is discovered and Ascension is available) |
+| **U** | Open Ascension dialog (requires Deep Layer 3+ breakthrough and sufficient PR) |
 | **A** | Open Achievement browser |
 | **Tab** | Open Challenge menu (when challenges are available) |
 | **T** | Open Time Vault (save history browser) |
@@ -225,7 +225,7 @@ The number of items you can preserve depends on your Vault tier (T1: 1 item, T2:
 
 ## Ascension Dialog
 
-Opened with **U** from the main game screen (requires The Deep discovered and eligible for Ascension).
+Opened with **U** from the main game screen (requires reaching Deep Layer 3+ and meeting the PR cost for the next Ascension level).
 
 | Key | Action |
 |-----|--------|
