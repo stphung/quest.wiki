@@ -199,6 +199,36 @@ At P15+, non-equipped item drops are automatically salvaged into [[Stormglass]] 
 
 God items are never salvaged.
 
+## Equipment Power Display
+
+The equipment panel header shows your total equipment power as `⚡BASE+BONUS`, where:
+
+- **BASE** is the combined power score of all 7 equipped items
+- **BONUS** is the total stat bonus from [[Soulforge]] enhancements across all 7 slots
+
+Each individual slot also displays `[+N]` after its power value when that slot has been enhanced, so you can see exactly where your Soulforge investment is paying off.
+
+## Storm Sigils
+
+When you have sigils etched via the [[Stormglass and Storm Sigils|Stormglass Exchange]], they appear as a subsection inside the equipment panel, below your 7 equipment slots. A separator line divides gear from sigils:
+
+```
+├─ ⛆ Storm Sigils (3/5) ─────────┤
+│ ⚡ Fury        +5% DMG       A  │
+│ 🛡 Bulwark     +3% DEF       B  │
+│ · empty                         │
+│ 🔒 locked                       │
+│ 🔒 locked                       │
+```
+
+- **Etched sigils** show their icon, name, value, and grade letter (S/A/B/C/D)
+- **Empty slots** show `· empty` -- available for a new sigil
+- **Locked slots** show `🔒 locked` -- unlock more slots through Stormglass progression
+- You can have up to **5 sigil slots** total
+- The sigil subsection only appears when at least one sigil is etched; otherwise the equipment panel shows just the 7 gear slots
+
+See [[Stormglass and Storm Sigils]] for details on earning, etching, and upgrading sigils.
+
 ## Soulforge Enhancement
 
 If you've unlocked the [[Soulforge]], you can enhance each equipment slot from +0 to +10. Enhancement multiplies the stat contributions of whatever item is in that slot, making even modest items significantly more powerful.
@@ -210,5 +240,6 @@ See [[Soulforge]] for details on enhancement levels, success rates, and costs.
 - [[Combat]] -- How equipment stats affect combat
 - [[Zones and Progression]] -- Item level by zone
 - [[Soulforge]] -- Enhancing equipment slots
+- [[Stormglass and Storm Sigils]] -- Sigil etching and Stormglass currency
 - [[Haven]] -- Trophy Hall (drop rate) and Workshop (rarity) bonuses
 - [[Fishing]] -- Fishing item drops

@@ -1,6 +1,6 @@
 # The Deep
 
-The Deep is an endgame mercenary expedition system where you recruit and manage a company of mercenaries, sending squads on long-duration missions into a vast underground labyrinth. It unlocks at **Prestige 15+** alongside Soulforge and Stormglass.
+The Deep is an endgame mercenary expedition system where you recruit and manage a company of mercenaries, sending squads on long-duration missions into a vast underground labyrinth. It unlocks at **Prestige 15+** alongside Soulforge.
 
 Unlike other systems in Quest that operate on a seconds-to-minutes timescale, The Deep runs on **real-time wall-clock hours**. Missions take 2 to 24 hours and progress even while the game is closed. Each prestige cycle represents a new generation of mercenaries inheriting the maps, outposts, and infrastructure left behind by those who came before.
 
@@ -101,7 +101,7 @@ There are 6 mission types, each with different durations, risks, and rewards:
 | **Construction** | 2-20h | None | Cleared | Build infrastructure on a layer |
 | **Gateway Expedition** | 48h | High | Layer 30 | One-time mission to open the Gateway |
 
-**Supply Runs** are your bread and butter -- safe missions on already-cleared layers that earn Warband Marks. Their launch cost scales with depth (5 + layer Warband Marks). **Recon** and **Expedition** missions push into frontier territory and carry risks but yield better rewards. **Breakthrough** missions are the big ones -- completing one clears a layer and unlocks the next.
+**Supply Runs** are your bread and butter -- safe missions on already-cleared layers that earn Warband Marks. Their launch cost scales with depth (5 + layer Warband Marks, so Layer 1 costs 6 Marks, Layer 10 costs 15, Layer 25 costs 30). You get **one free Supply Run per day** per character. **Recon** and **Expedition** missions push into frontier territory and carry risks but yield better rewards. **Breakthrough** missions are the big ones -- completing one clears a layer and unlocks the next.
 
 ### Mission Pool
 
@@ -183,11 +183,11 @@ You can build **infrastructure** on cleared layers to provide permanent bonuses.
 | **Outpost** | -25% mission duration on this layer | 60 + 4 per layer |
 | **Supply Cache** | Supply runs yield bonus Warband Marks | 80 + 5 per layer |
 | **Watchtower** | Better intel, improved auto-resolve, +40 familiarity | 70 + 4 per layer |
-| **Bridge** | -2% mission duration per bridged layer (max -30%) | 100 + 5 per layer |
+| **Bridge** | -2% mission duration per bridged layer (cap 15, max -30%) | 140 + 7 per layer |
 
 Infrastructure is built by sending **Construction** missions to cleared layers. Build costs scale with layer depth -- deeper layers cost more.
 
-**Strategy tip:** Build Outposts on layers you farm frequently (for faster Supply Runs) and Bridges broadly across many layers for cumulative duration reduction (each bridged layer saves 2%, up to 30% total).
+**Strategy tip:** Build Outposts on layers you farm frequently (for faster Supply Runs) and Bridges broadly across many layers for cumulative duration reduction (each bridged layer saves 2%, up to 15 bridges for a max of 30% total).
 
 ## Warband Marks
 
@@ -281,7 +281,7 @@ At Layer 30, a special one-time mission becomes available: the **Gateway Expedit
 ### Infrastructure Strategy
 - **Outposts first** on layers you'll farm with Supply Runs. The 25% duration reduction pays for itself quickly.
 - **Watchtowers** are great on frontier layers for the instant +40 familiarity bonus.
-- **Bridges** shine when built broadly -- each bridged layer gives -2% mission duration (max -30% total). Spread them across many layers for maximum effect.
+- **Bridges** shine when built broadly -- each bridged layer gives -2% mission duration (cap 15 bridges, max -30% total). Spread them across many layers for maximum effect.
 - **Supply Caches** boost mark income from Supply Runs -- build them on your main farming layers.
 
 ### Prestige Cycle Strategy
@@ -300,7 +300,6 @@ At Layer 30, a special one-time mission becomes available: the **Gateway Expedit
 
 - [[Strategy Guide]] -- General progression advice including The Deep
 - [[Soulforge]] -- Equipment enhancement (also P15+)
-- [[Stormglass]] -- Stormglass currency and Storm Sigils (also P15+)
 - [[Haven]] -- Account-level base building
 - [[Prestige]] -- Prestige system and what persists
 - [[Ascension]] -- Combat power multiplier unlocked by Deep layer milestones

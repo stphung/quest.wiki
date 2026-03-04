@@ -426,20 +426,35 @@ Quest uses a responsive terminal layout that adapts to your terminal size:
 ```
 +----------------------------------------------+
 | [Challenge Banner - when pending]            |
-+----------------------+-----------------------+
-|                      |                       |
-|   Stats Panel (50%)  |  Combat Scene (50%)   |
-|   - Character info   |  - Enemy sprites      |
-|   - Attributes       |  - HP bars            |
-|   - Equipment        |  - Combat effects     |
-|   - Zone info        |  - Dungeon map        |
-|                      |                       |
-+----------------------+-----------------------+
++---------------------+------------------------+
+|                     | Zone Name              |
+|  Stats Panel (50%)  +------------------------+
+|  - Hero panel       |                        |
+|  - Attributes       |  Combat / Activity     |
+|  - Equipment        |  Content (middle)      |
+|  - The Deep status  |                        |
+|                     +------------------------+
+|                     | Player: [HP####  ] DPS |
+|                     | You: [=====>  1.5s]    |
+|                     | Foe: [===>    2.0s]    |
+|                     | Enemy: [HP###   ] DPS  |
++---------------------+------------------------+
 |  Loot Panel + Combat Log (full width)        |
 +----------------------------------------------+
 |  Footer                                      |
 +----------------------------------------------+
 ```
+
+The right panel uses a **unified bordered frame** with the current zone name as the title. The layout is divided into three sections:
+
+- **Zone info** (top) -- current zone and subzone context
+- **Combat/activity content** (middle) -- enemy sprites, combat effects, dungeon maps, or fishing scenes
+- **Status strip** (bottom 2 rows) -- a compact combat dashboard:
+  - **Player HP gauge** + **attack timer gauge** + DPS readout
+  - **Enemy HP gauge** + **attack timer gauge** + DPS readout
+  - Attack timers are visual gauges that fill up as the next attack approaches
+  - When idle (no enemy present), timers show frozen "You:1.5s" and "Foe:---" in dimmed gray
+  - Damage flash numbers appear inline in the status strip when hits land
 
 When a minigame is active, the right panel is replaced by the minigame interface:
 

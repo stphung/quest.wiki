@@ -103,6 +103,10 @@ Due to failure penalties setting you back, the expected prestige rank cost to re
 - **+7 (standard)**: Roughly 15-25 PR on average (accounting for failures)
 - **+10**: Can exceed 100+ PR on average for a single slot
 
+## Equipment Power Display
+
+Your Soulforge enhancements are reflected in the equipment panel header, which shows power as `⚡BASE+BONUS`. The BONUS portion is the total stat bonus from enhancements across all 7 slots. Individual slots also display `[+N]` after their power value, so you can see each slot's enhancement contribution at a glance.
+
 ## Tips
 
 - **Start with +4 on everything.** It's free value -- guaranteed success, low cost, 1.20x on all slots.

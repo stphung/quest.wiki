@@ -286,6 +286,8 @@ The Deep is discovered when you defeat **The Endless** (the Zone 11 cycle boss) 
 The Deep runs in wall-clock time and is best treated as a parallel progression track:
 - Keep at least one mission active whenever possible
 - Spend early Warband Marks on roster depth and mission throughput
+- Supply Run costs scale with depth (5 + layer Warband Marks per launch), so farm shallower layers early
+- Build Bridges broadly across cleared layers -- each bridged layer gives -2% mission duration, and you can build up to 15 for a total -30% reduction
 - Check in when events are pending, then return to your normal prestige loop
 
 ### Storm Sigils (P15+)
@@ -363,7 +365,7 @@ Each chapter's cap zone (the last zone in the chapter) cycles infinitely until t
 
 - [ ] All previous endgame checklist items complete
 - [ ] The Deep guild rank 5 (Vanguard) for maximum concurrent missions
-- [ ] Deep infrastructure built on farming layers (Outposts for speed, Supply Caches for income)
+- [ ] Deep infrastructure built on farming layers (Outposts for speed, Supply Caches for income, Bridges for cumulative -2% duration each, up to 15 bridges for -30% total)
 - [ ] Ascension I through VI purchased (1,245 total PR)
 - [ ] Fracture zone achievements earned (19 achievements for zones 12-30)
 - [ ] Zone 30 cleared -- "Scar Mender" achievement and title
