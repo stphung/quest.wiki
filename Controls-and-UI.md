@@ -26,6 +26,13 @@ Quest is played entirely with the keyboard. This page is a complete reference fo
 | **H** | Open Haven overlay (if discovered) |
 | **Esc** | Quit game |
 
+The character select screen shows each character's stats at a glance:
+
+- **Prestige rank and level**: `P{rank} Lv{level}`
+- **Ascension level** (if any): `Asc I`, `Asc II`, etc.
+- **Power rating**: Full combat power including attributes, equipment, enhancements, prestige bonuses, Haven bonuses, god items, sigils, and ascension multiplier
+- **Account-level badges**: Haven tier, Deep Layer reached (`⛏ L{layer}`)
+
 ---
 
 ## Main Game Screen
@@ -420,6 +427,13 @@ Various events show modal dialogs that block other input:
 ## UI Layout
 
 Quest uses a responsive terminal layout that adapts to your terminal size:
+
+The UI features dynamic visual elements that respond to your progression:
+
+- **Zone backgrounds**: The Location panel displays a dimmed zone-themed sky gradient and weather particles matching your current zone
+- **Equipment power**: The Equipment section shows base power plus any [[Soulforge]] enhancement bonus, with per-slot color-coded enhancement values
+- **Soulforge effects**: Animated particle effects on the Equipment panel that intensify with enhancement level (see [[Soulforge]])
+- **Storm Sigil effects**: Animated storm-blue effects on the Sigils panel that intensify with sigil grade total (see [[Stormglass]])
 
 ### Large / Extra Large Terminals (80x30+)
 

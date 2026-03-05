@@ -103,6 +103,16 @@ Due to failure penalties setting you back, the expected prestige rank cost to re
 - **+7 (standard)**: Roughly 15-25 PR on average (accounting for failures)
 - **+10**: Can exceed 100+ PR on average for a single slot
 
+## Visual Feedback
+
+As you enhance your equipment, the Stats panel gains animated visual effects that intensify with your total enhancement level across all 7 slots:
+
+- **Background tint**: A faint glow in the enhancement tier color (white, yellow, magenta, or gold) fills the Equipment panel background
+- **Heat line**: A glowing line at the bottom of the panel, brighter as total enhancement increases
+- **Rising motes**: Animated particles drift upward from the base of the panel. Mote size and color evolve with enhancement tier -- small dots at low levels, glowing symbols at high levels. At +8 and above, motes leave fading trails behind them
+
+The Equipment panel title also shows your enhancement power contribution: `Equipment ⚡{base}+{bonus}`, where the bonus reflects the total stat boost from Soulforge enhancements across all slots. Each equipped item displays its base power alongside its enhancement bonus, color-coded by enhancement tier.
+
 ## Tips
 
 - **Start with +4 on everything.** It's free value -- guaranteed success, low cost, 1.20x on all slots.

@@ -118,7 +118,7 @@ As you play, new systems unlock through **discoveries** -- random events that tr
 
 When you close Quest and come back later, the game calculates what happened while you were away. You'll earn XP at 25% of the normal rate for up to 7 days of offline time.
 
-If you have [[Haven]] unlocked, the Observatory room can boost your offline XP rate.
+If you have [[Haven]] unlocked, the Hearthstone room can boost your offline XP rate.
 
 ## Tips for New Players
 
