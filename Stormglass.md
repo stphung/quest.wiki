@@ -134,6 +134,16 @@ Each rolled sigil is assigned a grade from **F-** to **S+** (21 grades across 7 
 
 Each day, 5 of the 12 effect types are available. If you want a specific effect (like Damage or XP), you may need to wait for a day when it appears in the rotation. The Exchange shows today's available effects and a countdown to the next rotation.
 
+### Visual Feedback
+
+As your sigil grades improve, the Storm Sigils panel gains animated visual effects similar to [[Soulforge]] enhancements:
+
+- **Background tint**: A faint storm-blue glow fills the panel background, intensifying with your total sigil grade score
+- **Heat line**: A glowing electric blue line at the bottom of the panel
+- **Rising motes**: Storm-themed particles drift upward, growing larger and brighter as your total grade score increases. At very high grade totals, motes leave trailing afterimages
+
+These effects give you immediate visual feedback on the power of your sigil collection.
+
 ## Strategy
 
 ### Early Stormglass (P15-P20)
