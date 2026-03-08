@@ -61,7 +61,7 @@ Instantly generates a challenge without waiting for random discovery. You're pre
 
 ### Chrono Surge (500 -- 16,000 Stormglass)
 
-Fast-forwards the game by simulating ticks. Your hero fights, earns XP, collects loot, and levels up at accelerated speed. A 10-second animation shows the progress.
+Fast-forwards the game by simulating ticks. Your hero fights, earns XP, collects loot, and levels up at accelerated speed. A 10-second animation shows the progress with a live kill/level/item counter.
 
 | Duration | Cost |
 |---------|------|
@@ -70,9 +70,11 @@ Fast-forwards the game by simulating ticks. Your hero fights, earns XP, collects
 | 4 hours | 8,000 |
 | 8 hours | 16,000 |
 
-Chrono Surge also **accelerates [[The Deep]] mission timers** by the equivalent wall-clock time. A 1-hour surge advances all active Deep missions by 1 hour. This makes Chrono Surge doubly valuable once you have The Deep active.
+Chrono Surge also **accelerates [[The Deep]] mission timers** by the equivalent wall-clock time. A 4-hour surge advances all active Deep missions by 4 hours. Missions can complete during the surge and auto-resolve. After the surge completes, you see a summary of kills, levels gained, items equipped, and Deep missions completed.
 
-After the surge completes, you see a summary of kills, levels gained, items equipped, and Deep missions completed.
+**Overcharge:** If you have a **Sigil of Overcharge** etched, each surge has a 5-20% chance (depending on sigil grade) to trigger an Overcharge, adding 50% bonus ticks. The animation banner shifts to gold and displays "OVERCHARGE" when this procs.
+
+**Note:** Stormglass salvage from item drops is suppressed during surge (items still drop and equip normally). Challenge discovery is also paused during surge.
 
 ### Storm Lure (50,000 Stormglass)
 
@@ -177,8 +179,9 @@ With more slots unlocked and steady Stormglass income:
 - **Sigils survive prestige.** Your etched sigils carry over when you prestige -- they're permanent power.
 - **Check the daily rotation.** If today's pool doesn't have the effect you want, wait for tomorrow.
 - **Invoke Trial stacks with natural discovery.** You can have both invoked and naturally discovered challenges pending.
-- **Chrono Surge simulates real gameplay.** Your hero fights real enemies, drops real items, and gains real XP during a surge. It also accelerates [[The Deep]] mission timers.
+- **Chrono Surge simulates real gameplay.** Your hero fights real enemies, drops real items, and gains real XP during a surge. It also accelerates all active Deep missions.
 - **Chrono Surge + The Deep is powerful.** Once you have active Deep missions, every surge does double duty -- combat progression and mission advancement in one purchase.
+- **Overcharge is free bonus.** If you have a Sigil of Overcharge etched, every surge has a chance to grant 50% extra duration at no additional cost.
 
 ## Related Pages
 

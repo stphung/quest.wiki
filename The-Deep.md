@@ -21,17 +21,17 @@ The core gameplay loop is straightforward:
 5. **Collect results** -- earn Warband Marks, gain merc XP, push deeper
 6. **Invest** in infrastructure, recruit more mercs, and repeat
 
-Press **D** from the main game screen to open The Deep overlay. The overlay is organized into 5 top-level tabs that you navigate with **Tab/Shift+Tab** or **Left/Right** arrow keys:
+Press **D** from the main game screen to open The Deep overlay. The overlay is organized into 5 top-level tabs that you navigate with **Left/Right** arrow keys. Each tab shows a dynamic count badge:
 
-| Tab | What It Shows |
-|-----|---------------|
-| **Layers** | Layer map with infrastructure, familiarity, and fracture unlock progress |
-| **Active** | Active missions with progress bars, pending results, and check-in events |
-| **Deploy** | Available missions to start and squad assignment |
-| **Roster** | Your mercenary company with stats, status, and level progress |
-| **Recruit** | Daily recruit pool -- hire new mercs with Warband Marks |
+| Tab | Badge | What It Shows |
+|-----|-------|---------------|
+| **Layers** | Deepest layer (L7) | Layer map with infrastructure, familiarity, and fracture unlock progress |
+| **Active** | Active/max missions (2/3) | Active missions with progress bars, pending results, and check-in events |
+| **Deploy** | Available count (5) | Available missions to start and squad assignment |
+| **Roster** | Alive/max mercs (5/7) | Your mercenary company with stats, status, and level progress |
+| **Recruit** | Candidate count (3) | Daily recruit pool -- hire new mercs with Warband Marks |
 
-Each tab shows a dynamic count badge (e.g., active mission count, pending events, available recruits) so you can see at a glance what needs attention.
+Check-in events appear as a yellow badge on the Active tab when pending. Press **?** from any tab to toggle the help panel.
 
 ## Mercenaries
 

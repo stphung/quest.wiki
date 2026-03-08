@@ -149,14 +149,14 @@ Opened with **G** from the main game screen (requires P15+).
 
 Opened with **D** from the main game screen (requires P15+ and discovery).
 
-The Deep uses a tabbed interface with 5 top-level tabs. Navigate between tabs and interact with missions, mercs, and infrastructure. Each tab shows a dynamic count badge.
+The Deep uses a tabbed interface with 5 top-level tabs. Each tab shows a dynamic count badge (e.g., active missions, roster size).
 
 **Tab Navigation:**
 
 | Key | Action |
 |-----|--------|
-| **Tab / Right** | Next tab |
-| **Shift+Tab / Left** | Previous tab |
+| **Right** | Next tab |
+| **Left** | Previous tab |
 | **Esc** | Close The Deep overlay |
 | **?** | Toggle help reference panel |
 
