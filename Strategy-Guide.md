@@ -326,7 +326,7 @@ The prestige multiplier has diminishing returns (`1 + 0.5 * rank^0.7`), so each 
 
 ## Phase 6: Fracture Zones and Ascension (P50+)
 
-**Where you are:** You've been farming The Expanse, pushing through The Deep, and accumulating prestige ranks. Deep layer breakthroughs start opening fracture zones -- 19 new zones across six chapters that extend the game far beyond Zone 11.
+**Where you are:** You've been farming The Expanse, pushing through The Deep, and accumulating prestige ranks. Deep layer breakthroughs start opening fracture zones -- 19 new zones across six chapters that extend the game far beyond Zone 11. Later, Ascension VII-X unlocks Loom zones (Z31-50), pushing your power multiplier from 96x all the way to 324x.
 
 ### The Fracture Zone Loop
 
@@ -340,7 +340,7 @@ Fracture zones use **dual-gating**: you need both a Deep layer breakthrough *and
 
 ### Ascension Strategy
 
-The [[Ascension]] system is essential for fracture zones. Each level doubles your combat stats (I-VI), costing prestige ranks:
+The [[Ascension]] system is essential for fracture and Loom zones. Each level doubles your combat stats (I-VI), with VII-X scaling further via Loom Pattern gates:
 
 | Ascension | Deep Gate | PR Cost | Multiplier | Fracture Chapter |
 |-----------|-----------|---------|-----------|-----------------|
@@ -350,10 +350,14 @@ The [[Ascension]] system is essential for fracture zones. Each level doubles you
 | IV | Layer 18 | 200 PR | 16x | The Hollow Throne (Z21-23) |
 | V | Layer 25 | 325 PR | 32x | The Wailing Reach (Z24-26) |
 | VI | Layer 30 | 500 PR | 64x | The Origin Wound (Z27-30) |
+| VII | 8 Patterns | 1,500 PR | 96x | Woven Frontier (Z35-38) |
+| VIII | 16 Patterns | 4,000 PR | 144x | The Unraveling (Z39-42) |
+| IX | 22 Patterns | 8,000 PR | 216x | Grand Design (Z43-46) |
+| X | 28 Patterns | 15,000 PR | 324x | Final Weave (Z47-50) |
 
 **Key tips:**
-- **Ascend as soon as you can.** The combat power spike is enormous and makes fracture zones manageable.
-- **Budget PR for Ascension.** Total cost for I-VI is 1,245 PR. That's a lot of ranks not going into Haven or Soulforge, so plan ahead.
+- **Ascend as soon as you can.** The combat power spike is enormous and makes fracture and Loom zones manageable.
+- **Budget PR for Ascension.** Total cost for I-VI is 1,245 PR. Total cost for I-X is 29,745 PR. Plan your prestige rank spending carefully.
 - **Don't skip prestige gates.** Even with Ascension, you need P50 for Zone 12, P75 for Zone 15, P100 for Zone 18, P150 for Zone 21, P200 for Zone 24, and P300 for Zone 27. Keep prestiging.
 
 ### Fracture Zone Difficulty
@@ -371,7 +375,41 @@ Each chapter's cap zone (the last zone in the chapter) cycles infinitely until t
 - [ ] Fracture zone achievements earned (19 achievements for zones 12-30)
 - [ ] Zone 30 cleared -- "Scar Mender" achievement and title
 - [ ] The Gateway opened -- ultimate Deep achievement, unlocks [[Loom of Worlds]]
-- [ ] [[Loom of Worlds]] patterns progressing -- 18 Woven Patterns across three arcs
+- [ ] [[Loom of Worlds]] patterns progressing -- 28 Woven Patterns across all arcs
+- [ ] Ascension VII-X purchased as Loom Patterns are completed (28,500 additional PR)
+- [ ] Loom zones (Z31-50) explored with Ascension VII-X power
+
+---
+
+## Phase 7: Loom Mastery and Beyond (All 28 Patterns)
+
+**Where you are:** You've opened the Gateway, cleared fracture zones through Zone 30, and begun weaving Loom Patterns. The [[Loom of Worlds]] is your final frontier -- completing all 28 Woven Patterns unlocks the full Ascension path to level X and opens Loom zones Z31-50.
+
+### The Loom Progression Loop
+
+Loom zones are gated by Woven Pattern completion rather than Deep layers:
+
+1. **Complete Woven Patterns** -- each pattern requires building resource production chains in the Loom
+2. **Unlock Ascension VII-X** -- pattern milestones (8, 16, 22, 28) gate each new Ascension level
+3. **Explore Loom zones** -- Ascension VII opens Z35-38, VIII opens Z39-42, IX opens Z43-46, and X opens Z47-50
+4. **Prestige for PR** -- Ascension VII-X costs a combined 28,500 PR, so keep cycling
+
+### Loom Zone Strategy
+
+Loom zones scale even more aggressively than fracture zones. Each Ascension level beyond VI uses a 1.5x multiplier rather than 2x, so your power growth slows while enemy difficulty keeps climbing. Prioritize:
+
+- **Complete Patterns efficiently.** Each pattern unlocked is progress toward the next Ascension gate. Focus on patterns that use resources you already produce.
+- **Stockpile PR before ascending.** Ascension VII costs 1,500 PR, VIII costs 4,000 PR, IX costs 8,000 PR, and X costs 15,000 PR. These are massive investments.
+- **Push Loom zones in order.** Zones 31-34 are accessible without a new Ascension level; Z35-38 require Ascension VII, and so on. Clear what you can before ascending.
+
+### Ultimate Checklist
+
+- [ ] All 28 Woven Patterns completed -- "Loom Perfected" achievement
+- [ ] Ascension X purchased (29,745 total PR across I-X)
+- [ ] All Loom zones (Z31-50) cleared
+- [ ] Final Weave (Z47-50) conquered with 324x power
+- [ ] All 224 [[Achievements]] unlocked
+- [ ] "The Absolute" title equipped
 
 ---
 
@@ -394,8 +432,8 @@ Each chapter's cap zone (the last zone in the chapter) cycles infinitely until t
 
 ### Achievement Hunting
 - Press **A** to open the achievement browser anytime.
-- Achievements span 8 categories: Combat, Level, Prestige, Progression, Challenges, Exploration, Deep, and Stats.
-- There are 213 achievements total, including 19 fracture zone completions, 6 Ascension milestones, and 6 Power Core milestones.
+- Achievements span 9 categories: Combat, Level, Prestige, Progression, Challenges, Exploration, Deep, Loom, and Stats.
+- There are 224 achievements total, including 19 fracture zone completions, 10 Ascension milestones, 7 Loom milestones, and 6 Power Core milestones.
 - Some achievements are progression gates (like TheStormbreaker for Zone 10).
 
 ---
@@ -421,14 +459,14 @@ Each chapter's cap zone (the last zone in the chapter) cycles infinitely until t
 
 - [[Getting Started]] -- Installation and first steps
 - [[Combat]] -- Combat mechanics
-- [[Zones and Progression]] -- Zone data and progression (including fracture zones 12-30)
+- [[Zones and Progression]] -- Zone data and progression (including fracture zones 12-30 and Loom zones 31-50)
 - [[Stormbreaker Path]] -- Complete Stormbreaker walkthrough
 - [[Prestige]] -- Prestige system details
 - [[Haven]] -- Full Haven room reference
 - [[Soulforge]] -- Enhancement mechanics deep dive
 - [[Stormglass]] -- Stormglass currency and Storm Sigils
 - [[The Deep]] -- Mercenary expedition system
-- [[Ascension]] -- Combat power multiplier for fracture zone progression
+- [[Ascension]] -- Combat power multiplier for fracture and Loom zone progression
 - [[Fishing]] -- Fishing system guide
 - [[Dungeons]] -- Dungeon exploration guide
 - [[Challenges]] -- All 10 challenge minigames

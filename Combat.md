@@ -77,6 +77,8 @@ Enemies don't scale based on your level or HP. Instead, each zone has **fixed ba
 
 Each subzone adds incremental stats on top of the base. For example, in Zone 1, each subzone depth adds +9 HP, +2 damage.
 
+Fracture zones (12-30) scale at **1.6x stats per zone** from Zone 11's base. Loom zones (31-50) scale at **1.25x stats per zone** from Zone 30's base.
+
 Enemy stats also have a small random variance of +/- 10% to keep fights from feeling identical.
 
 ### Boss Multipliers
@@ -171,3 +173,5 @@ See [[Equipment]] for details on item generation, rarity tiers, and affixes.
 - [[Prestige]] -- How prestige bonuses affect combat
 - [[Stormglass]] -- Storm Sigils provide additional combat bonuses
 - [[Dungeons]] -- Dungeon combat with elites and treasure
+- [[Loom of Worlds]] -- Loom zone enemy scaling (Z31-50)
+- [[Ascension]] -- Combat power multiplier system

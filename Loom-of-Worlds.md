@@ -1,6 +1,6 @@
 # Loom of Worlds
 
-The Loom of Worlds is an endgame resource production and crafting system where you manage Extractors, build Refineries, and connect them with Pipes to create Factorio-style production chains. Resources flow through your network, combining via recipes to produce higher-tier materials needed to sustain **Woven Patterns** -- the Loom's progression milestones.
+The Loom of Worlds is an endgame resource production and crafting system where you manage Extractors, build Shuttles, and wire up direct-pull production chains. Resources flow through your network, combining via recipes to produce higher-tier materials needed to sustain **Woven Patterns** -- the Loom's progression milestones. Complete all 28 patterns to unlock WR-to-PR conversion and push into Loom Zones 31-50.
 
 ## Discovery
 
@@ -10,15 +10,15 @@ Press **L** from the main game screen to open the Loom overlay.
 
 ## How It Works
 
-The Loom is a production chain puzzle. You have 6 fixed **Extractor** nodes that produce base resources automatically. You build **Refineries** that combine resources into higher-tier materials using recipes. **Pipes** connect nodes together, transporting resources from one to the next. The goal is to create efficient production networks that sustain **Woven Patterns** -- each pattern requires specific resources to be delivered at sufficient rates over time.
+The Loom is a production chain puzzle. You have 6 fixed **Extractor** nodes that produce base resources automatically. You build **Shuttles** -- recipe-locked processing nodes -- that pull directly from declared sources to combine resources into higher-tier materials. The goal is to create efficient production networks that sustain **Woven Patterns**, each requiring specific resources to be delivered at sufficient rates over time.
 
 ### Core Loop
 
 1. **Extractors produce base resources** automatically based on their level
-2. **Build Pipes** to transport resources between nodes
-3. **Build Refineries** to process resources using recipes (combining two inputs into a higher-tier output)
+2. **Build Shuttles** to process resources using recipes (combining two inputs into a higher-tier output)
+3. **Shuttles pull directly** from their declared sources -- no discrete pipe objects to manage
 4. **Sustain Woven Patterns** by delivering the required resources at the right rates
-5. **Complete patterns** to unlock more Refinery tiers and capacity
+5. **Complete patterns** to unlock more Shuttle capacity and higher tiers
 
 ## Archetype Selection
 
@@ -45,7 +45,7 @@ The 6 fixed Extractor nodes each produce a unique base resource:
 | Silence Well | Silence | Stillness |
 | Resonance Forge | Resonance | Vibration |
 
-Extractors produce resources automatically at a rate determined by their level. Higher-level extractors produce faster.
+Extractors produce resources automatically at a rate determined by their level. Higher-level Extractors produce faster.
 
 ## Resources
 
@@ -54,114 +54,180 @@ Resources come in three tiers:
 **Base Resources** (6 types) -- Produced directly by Extractors:
 - Ember, Reflection, Void Essence, Memory, Silence, Resonance
 
-**Confluence Resources** (3 types) -- Created by combining base resources in Refineries:
+**Confluence Resources** (3 types) -- Created by combining base resources in Shuttles:
 - Forged Light, Echo Glass, Stillborn Song
 
-**Reaction Products** (4 types) -- Advanced materials from further refinery processing:
+**Reaction Products** (4 types) -- Advanced materials from further Shuttle processing:
 - Condensed Ember, Ember Echo, Purified Void, Woven Reality
 
-## Refineries
+## Shuttles
 
-Refineries are player-built processing nodes. Each Refinery is locked to a single **recipe** when built and converts two input resources into one output resource.
+Shuttles are player-built, recipe-locked processing nodes. Each Shuttle is locked to a single **recipe** when built and converts two input resources into one output resource. Instead of discrete pipe connections, Shuttles pull directly from their declared sources each tick.
 
-### Building Refineries
+### Building Shuttles
 
-Refineries are gated by completed Woven Patterns and cost resources to build:
+Shuttles are gated by completed Woven Patterns and cost resources to build:
 
-| Tier | Gate | Resource Cost |
-|------|------|---------------|
+| Tier | Patterns Required | Resource Cost |
+|------|-------------------|---------------|
 | T1 | 1 pattern complete | 25 of input resource |
-| T2 | 6 patterns complete | 15 of input resource |
-| T3 | 12 patterns complete | 10 of input resource |
+| T2 | 8 patterns complete | 15 of input resource |
+| T3 | 15 patterns complete | 10 of input resource |
 
-The maximum number of Refineries you can have equals the number of completed Woven Patterns (up to 18).
+The maximum number of Shuttles you can have equals the number of completed Woven Patterns (up to 28).
 
-New Refineries have a short construction period before they become operational.
+New Shuttles have a short construction period before they become operational.
+
+### Direct-Pull System
+
+Shuttles declare their sources when built. Each tick, a Shuttle pulls resources directly from those sources -- there are no separate pipe objects to build or manage.
+
+**Source restrictions by tier:**
+- **T1 Shuttles** can only pull from Extractors
+- **T2 Shuttles** can pull from Extractors or T1 Shuttles
+- **T3 Shuttles** can pull from Extractors, T1 Shuttles, or T2 Shuttles
+
+Processing happens in tier order (T1 first, then T2, then T3), so lower-tier output is available for higher-tier consumption within the same tick.
+
+### Contention
+
+If multiple Shuttles share the same source, the source's available buffer is split equally among all consumers. Plan your network to avoid too many Shuttles competing for the same Extractor or lower-tier Shuttle.
+
+### Shuttle Upgrades
+
+Shuttles can be upgraded to increase their intake capacity. Each level adds 0.5x to the base multiplier (level 1 = 1.0x, level 2 = 1.5x, level 3 = 2.0x, and so on).
+
+Maximum Shuttle level is gated by your [[Ascension]] tier:
+
+| Ascension Level | Max Shuttle Level |
+|-----------------|-------------------|
+| 0-VI | 1 |
+| VII | 3 |
+| VIII | 5 |
+| IX | 7 |
+| X | 10 |
 
 ### Stall Detection
 
-If a Refinery's output buffer is full and it has no outgoing Pipes to drain it, the Refinery will **stall** -- it stops processing until the blockage is cleared. Build outgoing Pipes or consume the output with Woven Patterns to keep things flowing.
-
-## Pipes
-
-Pipes are the connections that transport resources between nodes. Each Pipe links a source node (Extractor or Refinery) to a destination node (Refinery or Pattern).
-
-### Pipe Features
-
-- **Tiers**: Pipes can be upgraded to increase throughput
-- **Split Ratios**: When a node has multiple outgoing Pipes, you can control how output is distributed between them
-- **Construction**: New Pipes have a short construction delay before becoming active
-
-### Flow Simulation
-
-Every game tick, resources flow through the pipe network:
-1. Extractors produce resources into their output buffers
-2. Pipes move resources from source buffers to destination buffers at their flow rate
-3. Refineries consume input resources and produce output resources
-4. Woven Patterns accumulate delivered resources toward their completion thresholds
+If a Shuttle's output buffer is full or its inputs cannot be sourced, the Shuttle will **stall** -- it stops processing until the blockage is cleared. Ensure downstream consumers are pulling output, or demolish and rebuild the Shuttle with better source assignments.
 
 ## Woven Patterns
 
-Woven Patterns are the Loom's progression milestones. There are **18 patterns** organized into three arcs:
+Woven Patterns are the Loom's progression milestones. There are **28 patterns** organized into three arcs:
 
-### Teaching Arc (Patterns 1-6)
+### Teaching Arc (Patterns 1-8)
 
 Early patterns that teach the basics of production chains:
-- **First Thread** -- Simple single-resource pattern
-- **The Bridge** -- Multi-resource pattern
-- **Long Road** -- Extended sustain challenge
-- **Balancing Act** -- Three-resource balancing
-- **Full Circle** -- All six base resources
-- **The Catalyst** -- First reaction product required
 
-### Mastery Arc (Patterns 7-12)
+1. **First Thread** -- Simple single-resource introduction
+2. **Still Waters** -- Learning resource flow
+3. **Echoing Halls** -- Multi-source patterns
+4. **Harmonic Pulse** -- Timing and rate management
+5. **Mirror and Void** -- Dual-resource balancing
+6. **Full Circle** -- All six base resources
+7. **The Catalyst** -- First reaction product required
+8. **Echo of Flame** -- Complex base resource combinations
 
-Intermediate patterns that require refined resources:
-- **Crossed Streams** -- Multiple reaction products
-- **The Diversion** -- Confluence + base resource mix
-- **Three Confluences** -- All three confluence resources
-- **Pressure Test** -- High-volume confluence production
-- **The Bottleneck** -- Single high-demand resource
-- **Shifting Gears** -- Efficient reconfiguration challenge
+### Mastery Arc (Patterns 9-16)
 
-### Endgame Arc (Patterns 13-18)
+Intermediate patterns that require refined resources and efficient networks:
+
+9. **Forged in Fire** -- High-volume base processing
+10. **Glass Resonance** -- Confluence resource mastery
+11. **The Unsung** -- Underused resource optimization
+12. **Void Distillation** -- Advanced reaction products
+13. **Crossed Streams** -- Multiple reaction products
+14. **The Asymmetry** -- Uneven production balancing
+15. **Pressure Test** -- High-volume confluence production
+16. **Three Confluences** -- All three confluence resources
+
+### Endgame Arc (Patterns 17-28)
 
 Advanced patterns that demand mastery of the full production chain:
-- **Harmony** -- Massive quantities of all base resources
-- **The Triad** -- All base and confluence resources together
-- **Razor's Edge** -- Precision high-volume confluence
-- **Resonance Cascade** -- Extreme single-resource demand
-- **The Unraveling** -- Woven Reality (highest-tier resource)
-- **Mended Loom** -- The final pattern, requiring everything at scale
 
-Completing patterns unlocks more Refinery capacity and higher Refinery tiers, creating a satisfying feedback loop of expanded capability.
+17. **The Amplifier** -- Scaled-up production networks
+18. **Purified Cascade** -- Multi-stage purification chains
+19. **Resonance Cascade** -- Extreme single-resource demand
+20. **First Weave** -- Introduction to Woven Reality
+21. **The Unraveling** -- Woven Reality at sustained rates
+22. **Grand Harmony** -- Massive quantities of all base resources
+23. **The Knot** -- Complex interlocking dependencies
+24. **Strange Alchemy** -- Unusual recipe combinations
+25. **Refined Purpose** -- Peak efficiency challenge
+26. **The Flood** -- Maximum throughput stress test
+27. **Everything Flows** -- All resource types simultaneously
+28. **Mended Loom** -- The final pattern, requiring everything at scale
+
+Completing patterns unlocks more Shuttle capacity and higher Shuttle tiers, creating a satisfying feedback loop of expanded capability.
+
+### How Patterns Work
+
+Each pattern requires you to sustain specific resource production rates for a set duration. Requirements complete independently -- you do not need to sustain all resources simultaneously. Progress never decays; it simply pauses when a rate drops below the required threshold.
+
+## Ascension Gates
+
+[[Ascension]] tiers VII through X require Woven Pattern completion milestones:
+
+| Ascension Tier | Patterns Required |
+|----------------|-------------------|
+| VII | 8 patterns |
+| VIII | 16 patterns |
+| IX | 22 patterns |
+| X | 28 patterns |
+
+## Loom Zones (31-50)
+
+Completing Woven Patterns unlocks **Loom Zones** -- five new chapters of zone content beyond the Fracture regions. Each chapter is triple-gated by patterns, [[Ascension]] tier, and [[Prestige]] rank:
+
+| Chapter | Zones | Patterns | Ascension | Prestige |
+|---------|-------|----------|-----------|----------|
+| Ch.7: Thread Wilds | Z31-34 | 4 | -- | P2,000 |
+| Ch.8: Woven Frontier | Z35-38 | 8 | VII | P5,000 |
+| Ch.9: The Unraveling | Z39-42 | 16 | VIII | P15,000 |
+| Ch.10: Grand Design | Z43-46 | 22 | IX | P30,000 |
+| Ch.11: Final Weave | Z47-50 | 28 | X | P50,000 |
+
+## WR-to-PR Generation
+
+When all 28 Woven Patterns are complete, the Loom begins converting your **Weave Rate (WR)** into [[Prestige]] Ranks per day. The conversion uses tiered brackets:
+
+| WR/hr Bracket | PR per WR/hr per Day |
+|---------------|----------------------|
+| 0-10 | 5 |
+| 10-25 | 10 |
+| 25+ | 15 |
+
+This gives the Loom a powerful endgame purpose: a fully optimized production network generates passive PR income indefinitely.
 
 ## Views
 
-The Loom overlay has three views, cycled with **Tab**:
+The Loom overlay has two views, cycled with **Tab**:
 
 | View | What It Shows |
 |------|---------------|
-| **Flow View** | 2D grid showing all Extractors (top) and Refineries (below) with Pipe connections |
-| **List Detail** | Vertical list of all nodes with a detail panel showing stats and buffers |
+| **Flow View** | 2D grid showing all Extractors (top) and Shuttles (below) with source connections and buffer levels |
 | **Codex** | Recipe book showing discovered recipes and Woven Pattern progress |
 
 ## Persistence
 
-Loom state is saved to `~/.quest/loom.json` and persists across prestige. All Extractors, Refineries, Pipes, and pattern progress carry over permanently.
+Loom state is saved to `~/.quest/loom.json` and persists across prestige. All Extractors, Shuttles, and pattern progress carry over permanently.
 
 ## Tips
 
-- **Start simple.** Your first few patterns only need base resources. Get comfortable with Pipes and flow before building Refineries.
-- **Watch for stalls.** A stalled Refinery means resources are backing up. Either add an outgoing Pipe or reduce input flow.
-- **Plan your layout.** Refineries require specific input resources. Think about which recipes you need before building, since each Refinery is locked to its recipe.
-- **Pipe split ratios matter.** When one Extractor feeds multiple destinations, adjust split ratios to ensure each destination gets enough resources.
-- **Complete patterns to expand.** Each completed pattern lets you build one more Refinery. The early patterns are quick wins that unlock more production capacity.
+- **Start simple.** Your first few patterns only need base resources. Get comfortable with Shuttles and the direct-pull system before building complex chains.
+- **Watch for stalls.** A stalled Shuttle means resources are backing up or inputs are starved. Check your source assignments and downstream consumers.
+- **Mind contention.** When multiple Shuttles share a source, the buffer splits equally. Spread demand across Extractors or add intermediate Shuttles to avoid bottlenecks.
+- **Plan your tiers.** T1 Shuttles only pull from Extractors, T2 can pull from T1, and T3 from T1/T2. Design your chain with this hierarchy in mind.
+- **Upgrade strategically.** Shuttle upgrades increase intake capacity but are gated by Ascension tier. Push Ascension to unlock higher upgrade levels.
+- **Complete patterns to expand.** Each completed pattern lets you build one more Shuttle. The early patterns are quick wins that unlock more production capacity.
+- **Chase all 28 patterns.** Completing every pattern unlocks WR-to-PR conversion, Ascension X eligibility, and access to all Loom Zones through Z50.
 - **The final pattern is the ultimate challenge.** Mended Loom requires massive quantities of every resource type, demanding a well-optimized production network.
 
 ## Related Pages
 
 - [[The Deep]] -- Gateway at Layer 30 unlocks the Loom
+- [[Ascension]] -- Tiers VII-X require pattern completion; gates Shuttle upgrade levels
+- [[Prestige]] -- Loom Zones require high Prestige ranks; WR-to-PR generates passive PR
 - [[Controls and UI]] -- Loom overlay keyboard shortcuts
 - [[Strategy Guide]] -- Endgame progression including the Loom
 - [[Achievements]] -- Progression milestones

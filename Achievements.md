@@ -1,10 +1,10 @@
 # Achievements
 
-Achievements are account-level milestones that track your progress across every aspect of Quest. There are **213 achievements** that persist across all characters and prestige resets, serving as a permanent record of everything you've accomplished.
+Achievements are account-level milestones that track your progress across every aspect of Quest. There are **224 achievements** that persist across all characters and prestige resets, serving as a permanent record of everything you've accomplished.
 
 ## Categories
 
-Achievements are organized into 8 categories:
+Achievements are organized into 9 categories:
 
 ### Combat
 Track your kills and boss victories.
@@ -36,6 +36,10 @@ Track prestige milestones and Ascension levels.
 | Ascension IV | Reach Ascension IV -- 16x power |
 | Ascension V | Reach Ascension V -- 32x power |
 | Ascension VI | Reach Ascension VI -- 64x power, the apex of mortal strength |
+| Ascension VII | Reach Ascension VII -- 96x power |
+| Ascension VIII | Reach Ascension VIII -- 144x power |
+| Ascension IX | Reach Ascension IX -- 216x power |
+| Ascension X | Reach Ascension X -- 324x power |
 
 ### Progression
 Track zone completions and key milestones.
@@ -164,6 +168,20 @@ Track your progress through [[The Deep]] mercenary expedition system.
 | The Cost of War | Lose a mercenary in The Deep |
 | The Gate Opens | Open the Gateway beneath the world |
 
+### Loom
+
+Track your progress through the [[Loom of Worlds]] resource production chain system.
+
+| Achievement | Requirement |
+|------------|-------------|
+| Thread Awakening | Discover the Loom of Worlds |
+| First Thread | Complete first Woven Pattern |
+| Threadweaver | Complete 4 Woven Patterns |
+| Pattern Adept | Complete 8 Woven Patterns |
+| Pattern Master | Complete 16 Woven Patterns |
+| Grand Weaver | Complete 22 Woven Patterns |
+| Loom Perfected | Complete all 28 Woven Patterns |
+
 ### Stats
 
 The Stats tab is a special category in the Achievement Browser that displays your aggregate game statistics rather than unlockable achievements. It shows lifetime totals across two columns:
@@ -176,7 +194,8 @@ The Stats tab is a special category in the Achievement Browser that displays you
 - **Enhancement** -- Soulforge attempts, successes, failures, highest level reached
 
 **Right column:**
-- **Zones Cleared** -- Checklist of all zones showing cleared status (including fracture zones 12-30)
+- **Zones Cleared** -- Checklist of all zones showing cleared status (including fracture zones 12-30 and Loom zones 31-50)
+- **Loom Progress** -- Woven Patterns completed and Loom zone clearings
 - **Challenge Wins** -- Grid of all challenge types with win counts per difficulty
 - **Achievement Summary** -- Overall unlock counts per category and total progress
 
@@ -188,7 +207,7 @@ Unviewed achievements show a badge indicator. Opening the Achievement Browser cl
 
 ## Titles
 
-Some achievements grant **titles** -- display names that appear after your character's name (e.g., "Hero, Godslayer"). There are **63 titles** across combat, level, prestige, ascension, challenges, exploration, enhancement, fracture, and Deep categories.
+Some achievements grant **titles** -- display names that appear after your character's name (e.g., "Hero, Godslayer"). There are **67 titles** across combat, level, prestige, ascension, challenges, exploration, enhancement, fracture, Deep, and Loom categories.
 
 ### How to Use Titles
 
@@ -220,6 +239,8 @@ Your selected title is account-wide and appears in:
 | Fracture | Scar Mender (Zone 30) | Scar Mender |
 | The Deep | Vanguard Overlord (Rank 5) | Overlord |
 | The Deep | Gateway Opened | Unbinder |
+| Ascension | Ascension VII | Loombound |
+| Ascension | Ascension X | The Absolute |
 
 ## Achievement Score
 
@@ -261,8 +282,8 @@ Note that kill counts, boss kills, dungeon completions, and fish catches are tra
 - **Achievements are permanent.** Once unlocked, they stay unlocked forever, even across new characters.
 - **Check the browser regularly.** It's a great way to see what milestones are coming up next and plan your goals.
 - **Challenge achievements reward breadth.** Winning each challenge at each difficulty gives you a large collection of achievements.
-- **Fracture zone achievements are major milestones.** Each of the 19 fracture zone completions earns an achievement, with the final Zone 30 "Scar Mender" being worth 500 points.
-- **Ascension achievements track your power growth.** Six achievements mark Ascension I through VI, with three granting titles.
+- **Fracture zone achievements are major milestones.** Each of the 19 fracture zone completions earns an achievement, with the final Zone 30 "Scar Mender" being worth 500 points. Beyond fracture zones, Loom zones (Z31-50) offer additional progression tied to Ascension VII-X.
+- **Ascension achievements track your power growth.** Ten achievements mark Ascension I through X, with several granting titles -- including Loombound (VII), Threadwarden (VIII), Worldweaver (IX), and The Absolute (X).
 - **Some achievements are endgame.** Storm Leviathan, Soulforge Ascendant (+10), Beyond Infinity, and Scar Mender are designed to be long-term goals that take many prestige cycles to reach.
 - **Titles are cosmetic rewards.** Some achievements grant display titles that appear after your character's name. Browse and select titles with [T] in the Achievement Browser.
 
@@ -278,4 +299,5 @@ Note that kill counts, boss kills, dungeon completions, and fish catches are tra
 - [[Soulforge]] -- Enhancement level achievements
 - [[The Deep]] -- The Deep mission and layer achievements
 - [[Zones and Progression]] -- Fracture zone completion achievements
+- [[Loom of Worlds]] -- Loom pattern achievements
 - [[Stormglass]] -- Stormglass currency and Storm Sigils system

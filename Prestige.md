@@ -23,7 +23,7 @@ When you prestige:
 - Challenge minigame stats
 - [[Stormglass]] balance and sigil slots
 - [[The Deep]] state (guild rank, infrastructure, cleared layers, mercenaries, missions, Warband Marks)
-- [[Loom of Worlds]] state (Extractors, Refineries, Pipes, Woven Pattern progress)
+- [[Loom of Worlds]] state (Extractors, Shuttles, Woven Pattern progress)
 
 ## Prestige Tiers
 
@@ -124,10 +124,15 @@ Higher prestige ranks unlock new zones to explore:
 | 150 | Zones 21-23 (also requires Deep Layer 18) |
 | 200 | Zones 24-26 (also requires Deep Layer 25) |
 | 300 | Zones 27-30 (also requires Deep Layer 30) |
+| 2,000 | Zones 31-34 (also requires 4 [[Loom of Worlds|Loom]] patterns) |
+| 5,000 | Zones 35-38 (also requires 8 patterns + [[Ascension]] VII) |
+| 15,000 | Zones 39-42 (also requires 16 patterns + Ascension VIII) |
+| 30,000 | Zones 43-46 (also requires 22 patterns + Ascension IX) |
+| 50,000 | Zones 47-50 (also requires 28 patterns + Ascension X) |
 
 When you prestige, all zones up to your new prestige rank's tier are immediately available. You can travel to any unlocked zone without having to clear earlier ones.
 
-Fracture zones (12-30) use **dual-gating** -- you need both the prestige rank *and* the corresponding Deep layer breakthrough to access them. See [[Zones and Progression]] for the full fracture zone breakdown.
+Fracture zones (12-30) use **dual-gating** -- you need both the prestige rank *and* the corresponding Deep layer breakthrough to access them. Loom zones (31-50) use **triple-gating** -- you need the prestige rank, Woven Patterns from the [[Loom of Worlds]], and (for Z35+) the corresponding [[Ascension]] level. See [[Zones and Progression]] for the full zone breakdown.
 
 ## System Unlocks
 
@@ -145,7 +150,7 @@ Certain game systems are only available after reaching specific prestige ranks:
 
 ### Ascension and PR Investment
 
-The [[Ascension]] system uses prestige ranks as its currency. Each Ascension level costs a significant amount of PR (35 to 500 per level, 1,245 total for levels I-VI). Ascension levels survive prestige, so the PR investment is permanent -- but the ranks themselves are consumed and gone. See [[Ascension]] for the full cost table and strategy advice.
+The [[Ascension]] system uses prestige ranks as its currency. Each Ascension level costs a significant amount of PR (35 to 500 per level for I-VI, with VII+ costing 500 + 75 per level above VI). The total for levels I-X is 29,745 PR. Ascension levels survive prestige, so the PR investment is permanent -- but the ranks themselves are consumed and gone. Note that Ascension VII-X are gated by [[Loom of Worlds]] Woven Patterns in addition to their PR cost. See [[Ascension]] for the full cost table and strategy advice.
 
 ## Vault: Keeping Items Through Prestige
 

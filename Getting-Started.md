@@ -72,7 +72,7 @@ See [[Equipment]] for the full breakdown of rarity, affixes, and drop rates.
 
 ## Zone Progression
 
-The world has 11 zones, each with 3-4 subzones. You start in the **Meadow** and work your way through increasingly dangerous areas.
+The world has 11 main zones (with 39 more unlocking through endgame progression), each with 3-4 subzones. You start in the **Meadow** and work your way through increasingly dangerous areas.
 
 Each subzone has a boss that spawns after you defeat 10 enemies. Beat the boss to advance to the next subzone. The final boss of each zone gates access to the next zone.
 
@@ -141,7 +141,7 @@ Quest runs in the terminal and uses keyboard input:
 ## What's Next?
 
 - [[Combat]] -- Deep dive into how combat mechanics work
-- [[Zones and Progression]] -- All 11 zones and their bosses
+- [[Zones and Progression]] -- All zones and their bosses
 - [[Controls and UI]] -- Full keyboard controls reference
 - [[Prestige]] -- Full prestige tier list and strategy
 - [[Equipment]] -- Item generation, rarity, and affixes

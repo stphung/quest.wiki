@@ -1,6 +1,6 @@
 # Zones and Progression
 
-Quest features 30 zones, each with multiple subzones, unique bosses, and increasing difficulty. Higher-tier zones are locked behind prestige requirements, and the six fracture chapters (zones 12-30) require both [[The Deep]] layer breakthroughs and sufficient prestige rank to access.
+Quest features 50 zones, each with multiple subzones, unique bosses, and increasing difficulty. Higher-tier zones are locked behind prestige requirements. The six fracture chapters (zones 12-30) require both [[The Deep]] layer breakthroughs and sufficient prestige rank to access, while the five Loom chapters (zones 31-50) are gated by [[Loom of Worlds]] pattern progress, [[Ascension]] level, and prestige rank.
 
 ## Zone Overview
 
@@ -36,10 +36,30 @@ Quest features 30 zones, each with multiple subzones, unique bosses, and increas
 | 28 | Echoing Abyss | 5 | P300 | Deep Layer 30 | 405-420 | The Eternal Reverberation |
 | 29 | Threshold of Silence | 5 | P300 | Deep Layer 30 | 420-435 | The Silent Warden |
 | 30 | The Origin Wound | 5 | P300 | Deep Layer 30 | 435+ | The First and Final |
+| 31 | Threadbare Wastes | 5 | P2,000 | Loom (Ch.7) | -- | The Threadbare |
+| 32 | Spindle Hollow | 5 | P2,000 | Loom (Ch.7) | -- | The Eternal Spindle |
+| 33 | The Weft Expanse | 5 | P2,000 | Loom (Ch.7) | -- | The Weft King |
+| 34 | Heart of the Thread Wilds | 5 | P2,000 | Loom (Ch.7) | -- | The Wild Heart |
+| 35 | Loom's Edge | 5 | P5,000 | Loom (Ch.8) | -- | Guardian of the Edge |
+| 36 | Shuttle Run | 5 | P5,000 | Loom (Ch.8) | -- | The Endless Shuttle |
+| 37 | The Pattern Gate | 5 | P5,000 | Loom (Ch.8) | -- | The Pattern Lord |
+| 38 | Heart of the Woven Frontier | 5 | P5,000 | Loom (Ch.8) | -- | Heart of the Frontier |
+| 39 | Frayed Reaches | 5 | P15,000 | Loom (Ch.9) | -- | The Frayed One |
+| 40 | The Loose Ends | 5 | P15,000 | Loom (Ch.9) | -- | The Loose End |
+| 41 | Tangle of Fates | 5 | P15,000 | Loom (Ch.9) | -- | The Fate Tangler |
+| 42 | Heart of the Unraveling | 5 | P15,000 | Loom (Ch.9) | -- | Heart of Unraveling |
+| 43 | The Blueprint Halls | 5 | P30,000 | Loom (Ch.10) | -- | The Grand Architect |
+| 44 | Architect's Loom | 5 | P30,000 | Loom (Ch.10) | -- | The Architect's Shadow |
+| 45 | Tapestry of Stars | 5 | P30,000 | Loom (Ch.10) | -- | The Pole Star |
+| 46 | Heart of the Grand Design | 5 | P30,000 | Loom (Ch.10) | -- | The Grand Designer |
+| 47 | The Last Shuttle | 5 | P50,000 | Loom (Ch.11) | -- | The Last Shuttle |
+| 48 | Reality's Seam | 5 | P50,000 | Loom (Ch.11) | -- | The Seam Keeper |
+| 49 | The World Loom | 5 | P50,000 | Loom (Ch.11) | -- | The World Weaver |
+| 50 | The Origin Thread | 5 | P50,000 | Loom (Ch.11) | -- | The Origin |
 
 ## Zone Tiers
 
-Zones are organized into 5 tiers of increasing difficulty, plus an endgame tier and six fracture chapters:
+Zones are organized into 5 tiers of increasing difficulty, plus an endgame tier, six fracture chapters, and five Loom chapters:
 
 ### Tier 1: Nature's Edge (No Prestige)
 
@@ -230,6 +250,105 @@ This exponential scaling is why the [[Ascension]] system exists -- without its m
 
 ---
 
+## Loom Zones (Zones 31-50)
+
+Beyond the fracture, the fabric of reality itself becomes the battlefield. Five Loom chapters contain 20 zones woven into the [[Loom of Worlds]] system. Enemy stats scale at **1.25x per zone** from Zone 30's base -- gentler than fracture scaling, but starting from a far higher baseline.
+
+Loom zones extend the [[Ascension]] system further, requiring Ascension VII through X to survive the later chapters.
+
+### Triple-Gating: Patterns + Ascension + Prestige
+
+Loom zones use **triple-gating** -- you need sufficient [[Loom of Worlds]] pattern progress, an [[Ascension]] level, *and* a prestige rank to access them:
+
+| Chapter | Zones | Patterns | Ascension | Prestige |
+|---------|-------|----------|-----------|----------|
+| Ch.7: Thread Wilds | 31-34 | 4 | -- | P2,000 |
+| Ch.8: Woven Frontier | 35-38 | 8 | VII | P5,000 |
+| Ch.9: The Unraveling | 39-42 | 16 | VIII | P15,000 |
+| Ch.10: Grand Design | 43-46 | 22 | IX | P30,000 |
+| Ch.11: Final Weave | 47-50 | 28 | X | P50,000 |
+
+### Chapter 7: Thread Wilds (Zones 31-34, 4 Patterns, P2,000)
+
+*The world's threads are exposed, raw and unspun.*
+
+**Threadbare Wastes (Zone 31)** -- 5 subzones. A desolate expanse where the fabric of reality has worn thin, exposing the threads beneath.
+
+**Spindle Hollow (Zone 32)** -- 5 subzones. A spiraling cavity where threads of creation coil around an ancient spindle.
+
+**The Weft Expanse (Zone 33)** -- 5 subzones. A vast horizontal plane of interwoven threads stretching to every horizon.
+
+**Heart of the Thread Wilds (Zone 34)** -- 5 subzones. The pulsing core of the wild threads. Cap zone.
+
+### Chapter 8: Woven Frontier (Zones 35-38, 8 Patterns, Ascension VII, P5,000)
+
+*Beyond the wilds, the threads have been shaped -- but by what hand?*
+
+**Loom's Edge (Zone 35)** -- 5 subzones. The boundary where raw thread gives way to deliberate pattern.
+
+**Shuttle Run (Zone 36)** -- 5 subzones. Corridors of woven energy where shuttles of light race endlessly.
+
+**The Pattern Gate (Zone 37)** -- 5 subzones. A massive gate constructed entirely from interlocking patterns.
+
+**Heart of the Woven Frontier (Zone 38)** -- 5 subzones. The central nexus of the frontier's design. Cap zone.
+
+### Chapter 9: The Unraveling (Zones 39-42, 16 Patterns, Ascension VIII, P15,000)
+
+*The weave is coming apart. Something pulls at every thread.*
+
+**Frayed Reaches (Zone 39)** -- 5 subzones. The edges of reality fray into loose, dangerous filaments.
+
+**The Loose Ends (Zone 40)** -- 5 subzones. Severed threads writhe with residual purpose, lashing out at anything nearby.
+
+**Tangle of Fates (Zone 41)** -- 5 subzones. Countless threads of destiny have knotted into an impassable maze.
+
+**Heart of the Unraveling (Zone 42)** -- 5 subzones. The epicenter of the great unraveling. Cap zone.
+
+### Chapter 10: Grand Design (Zones 43-46, 22 Patterns, Ascension IX, P30,000)
+
+*Someone -- or something -- planned all of this.*
+
+**The Blueprint Halls (Zone 43)** -- 5 subzones. Vast chambers lined with the original blueprints of creation.
+
+**Architect's Loom (Zone 44)** -- 5 subzones. The personal workshop of whatever entity first wove reality.
+
+**Tapestry of Stars (Zone 45)** -- 5 subzones. A celestial tapestry where each star is a knot in the grand pattern.
+
+**Heart of the Grand Design (Zone 46)** -- 5 subzones. The central mechanism of the design itself. Cap zone.
+
+### Chapter 11: Final Weave (Zones 47-50, 28 Patterns, Ascension X, P50,000)
+
+*The last thread. The final pattern. The end of all weaving.*
+
+**The Last Shuttle (Zone 47)** -- 5 subzones. A single shuttle carries the last thread through a dying loom.
+
+**Reality's Seam (Zone 48)** -- 5 subzones. The seam where woven reality meets the void beyond.
+
+**The World Loom (Zone 49)** -- 5 subzones. The loom upon which reality itself was woven, still turning.
+
+**The Origin Thread (Zone 50)** -- 5 subzones. The very first thread. The one that started everything. This is the final cap zone -- it cycles infinitely. Completing Zone 50 earns the **Master Weaver** achievement and the "Master Weaver" title.
+
+### Loom Zone Cycling
+
+Like fracture zones, the **last zone** in each Loom chapter (the cap zone) cycles infinitely until the next chapter unlocks. All other zones advance forward normally.
+
+### Enemy Scaling
+
+Loom zone enemies scale at **1.25x stats per zone** from Zone 30's base. This is a gentler curve than the fracture zones' 1.6x, but the starting baseline is already 723x Zone 11 power:
+
+| Zone | Approximate Power vs Zone 30 |
+|------|------------------------------|
+| Zone 31 | 1.25x |
+| Zone 34 | 1.95x |
+| Zone 38 | 3.81x |
+| Zone 42 | 7.45x |
+| Zone 46 | 14.6x |
+| Zone 50 | 28.4x |
+
+The combination of high [[Ascension]] levels and accumulated prestige power is essential for Loom zone progression.
+
+---
+
 ## How Progression Works
 
 ### Kill Tracking
@@ -259,6 +378,8 @@ Items dropped in a zone have an item level (ilvl) based on the zone number:
 | Zone 10 (Storm Citadel) | ilvl 100 | 4.0x |
 | Zone 20 (The Black Mouth) | ilvl 200 | 7.33x |
 | Zone 30 (The Origin Wound) | ilvl 300 | 10.67x |
+| Zone 40 (The Loose Ends) | ilvl 400 | 14.0x |
+| Zone 50 (The Origin Thread) | ilvl 500 | 17.33x |
 
 Higher zone items are significantly stronger, making zone advancement important for gear upgrades. Items also roll a quality tier (T0-T9) that further multiplies stats -- see [[Equipment]] for details.
 
@@ -269,7 +390,7 @@ When you prestige, your zone progress resets:
 - All boss kills are cleared
 - Kill progress is reset
 
-However, zones are **immediately unlocked** based on your new prestige rank. So if you prestige to rank 5, you can travel directly to Mountain Pass or Ancient Ruins without clearing the earlier zones again. Fracture zones (12-30) additionally require [[The Deep]] layer breakthroughs to unlock.
+However, zones are **immediately unlocked** based on your new prestige rank. So if you prestige to rank 5, you can travel directly to Mountain Pass or Ancient Ruins without clearing the earlier zones again. Fracture zones (12-30) additionally require [[The Deep]] layer breakthroughs, and Loom zones (31-50) additionally require [[Loom of Worlds]] pattern progress and [[Ascension]] levels to unlock.
 
 ## The Stormbreaker Gate
 
@@ -285,4 +406,5 @@ Getting Stormbreaker is a multi-step endgame quest. See [[Stormbreaker Path]] fo
 - [[Dungeons]] -- Random dungeon encounters within zones
 - [[Stormbreaker Path]] -- How to forge the legendary weapon
 - [[The Deep]] -- Mercenary expeditions that unlock fracture zones
-- [[Ascension]] -- Combat power multiplier for fracture zone progression
+- [[Ascension]] -- Combat power multiplier for fracture and Loom zone progression
+- [[Loom of Worlds]] -- Resource production system that unlocks Loom zones

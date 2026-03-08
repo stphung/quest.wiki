@@ -241,27 +241,18 @@ The dialog shows your current Ascension level, the cost and Deep gate for the ne
 
 Opened with **L** from the main game screen (requires Gateway opened at Deep Layer 30).
 
-The Loom has three views, cycled with **Tab**:
+The Loom has two views, cycled with **Tab**:
 
 **Flow View:**
 
 | Key | Action |
 |-----|--------|
-| **Arrow Keys** | Move cursor across Extractors and Refineries |
-| **B** | Build a new Refinery (opens recipe selection) |
-| **D** | Demolish selected Refinery |
-| **P** | Build or manage Pipes |
+| **Arrow Keys** | Move cursor across Extractors and Shuttles |
+| **B** | Build a new Shuttle (opens recipe selection) |
+| **D** | Demolish selected Shuttle |
+| **U** | Upgrade selected Shuttle level |
 | **Enter** | Select / interact with node |
-| **Tab** | Switch to next view |
-| **Esc** | Close Loom overlay |
-
-**List Detail View:**
-
-| Key | Action |
-|-----|--------|
-| **Up / Down** | Navigate node list |
-| **Enter** | Select node for details |
-| **Tab** | Switch to next view |
+| **Tab** | Switch to Codex view |
 | **Esc** | Close Loom overlay |
 
 **Codex View:**
@@ -269,7 +260,7 @@ The Loom has three views, cycled with **Tab**:
 | Key | Action |
 |-----|--------|
 | **Up / Down** | Scroll through recipes and Woven Patterns |
-| **Tab** | Switch to next view |
+| **Tab** | Switch to Flow view |
 | **Esc** | Close Loom overlay |
 
 ---

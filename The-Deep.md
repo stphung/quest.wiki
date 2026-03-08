@@ -248,6 +248,8 @@ Deep layer breakthroughs don't just push you deeper -- they also unlock new comb
 
 Each breakthrough also unlocks the next [[Ascension]] level, which provides the combat power multiplier needed to survive the newly opened fracture zones. See [[Zones and Progression]] for full fracture zone details.
 
+Beyond the fracture zones, completing Woven Patterns in the [[Loom of Worlds]] unlocks 20 additional **Loom zones** (Z31-50). See [[Zones and Progression]] for details.
+
 ## Power Cores
 
 Deep layer breakthroughs also unlock **[[Power Cores]]** -- passive prestige rank generators. Each fracture milestone activates a Power Core that produces PR over real-time wall-clock hours, even while the game is closed. See [[Power Cores]] for full details.
