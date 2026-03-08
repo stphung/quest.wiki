@@ -70,9 +70,9 @@ Shuttles are gated by completed Woven Patterns and cost resources to build:
 
 | Tier | Patterns Required | Resource Cost |
 |------|-------------------|---------------|
-| T1 | 1 pattern complete | 25 of input resource |
-| T2 | 8 patterns complete | 15 of input resource |
-| T3 | 15 patterns complete | 10 of input resource |
+| T1 | 1 pattern complete | 250 of input resource |
+| T2 | 8 patterns complete | 150 of input resource |
+| T3 | 15 patterns complete | 100 of input resource |
 
 The maximum number of Shuttles you can have equals the number of completed Woven Patterns (up to 28).
 

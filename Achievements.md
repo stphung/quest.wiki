@@ -207,7 +207,7 @@ Unviewed achievements show a badge indicator. Opening the Achievement Browser cl
 
 ## Titles
 
-Some achievements grant **titles** -- display names that appear after your character's name (e.g., "Hero, Godslayer"). There are **67 titles** across combat, level, prestige, ascension, challenges, exploration, enhancement, fracture, Deep, and Loom categories.
+Some achievements grant **titles** -- display names that appear after your character's name (e.g., "Hero, Godslayer"). There are **64 titles** across combat, level, prestige, ascension, challenges, exploration, enhancement, fracture, Deep, and Loom categories.
 
 ### How to Use Titles
 

@@ -153,9 +153,9 @@ Different mission types contribute different amounts of familiarity:
 
 | Mission Type | Familiarity Gain |
 |-------------|-----------------|
-| Supply Run | +5 |
-| Recon | +15 |
-| Expedition | +10 |
+| Supply Run | +2 |
+| Recon | +5 |
+| Expedition | +15 |
 | Breakthrough | +15 |
 | Construction | +5 |
 
@@ -181,9 +181,9 @@ You can build **infrastructure** on cleared layers to provide permanent bonuses.
 
 | Infrastructure | Effect | Base Cost |
 |----------------|--------|-----------|
-| **Outpost** | -25% mission duration on this layer | 60 + 4 per layer |
-| **Supply Cache** | Supply runs yield bonus Warband Marks | 80 + 5 per layer |
-| **Watchtower** | Better intel, improved auto-resolve, +40 familiarity | 70 + 4 per layer |
+| **Outpost** | -25% mission duration on this layer | 85 + 6 per layer |
+| **Supply Cache** | Supply runs yield bonus Warband Marks | 110 + 7 per layer |
+| **Watchtower** | Better intel, improved auto-resolve, +40 familiarity | 100 + 6 per layer |
 | **Bridge** | -2% mission duration per bridged layer (cap 15, max -30%) | 140 + 7 per layer |
 
 Infrastructure is built by sending **Construction** missions to cleared layers. Build costs scale with layer depth -- deeper layers cost more.

@@ -54,7 +54,6 @@ The main game screen shows your hero auto-battling. These controls are available
 | **T** | Open Time Vault (save history browser) |
 | **?** | Open help overlay (keyboard shortcuts reference) |
 | **!** | File a bug report (opens a pre-filled GitHub issue in your browser) |
-| **U** | Toggle update details (when update is available) |
 
 > **Pro Tip:** Combat is fully automatic. You don't need to press any keys to fight, loot, or equip items. The game handles everything for you.
 
