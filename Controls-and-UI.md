@@ -47,6 +47,7 @@ The main game screen shows your hero auto-battling. These controls are available
 | **S** | Open Soulforge overlay (when discovered, P15+) |
 | **G** | Open Stormglass Exchange (when discovered, P15+) |
 | **D** | Open The Deep overlay (when discovered, after first Endless kill at P15+) |
+| **L** | Open Loom of Worlds overlay (when discovered, after Gateway opened at Deep Layer 30) |
 | **U** | Open Ascension dialog (requires Deep Layer 3+ breakthrough and sufficient PR) |
 | **A** | Open Achievement browser |
 | **Tab** | Open Challenge menu (when challenges are available) |
@@ -148,7 +149,7 @@ Opened with **G** from the main game screen (requires P15+).
 
 Opened with **D** from the main game screen (requires P15+ and discovery).
 
-The Deep uses a tabbed interface with 6 views. Navigate between tabs and interact with missions, mercs, and infrastructure.
+The Deep uses a tabbed interface with 5 top-level tabs. Navigate between tabs and interact with missions, mercs, and infrastructure. Each tab shows a dynamic count badge.
 
 **Tab Navigation:**
 
@@ -159,16 +160,23 @@ The Deep uses a tabbed interface with 6 views. Navigate between tabs and interac
 | **Esc** | Close The Deep overlay |
 | **?** | Toggle help reference panel |
 
-Tabs cycle through: Hub, Events, Missions, Roster, Recruit, Layers.
+Tabs cycle through: Layers, Active, Deploy, Roster, Recruit.
 
-**Hub View:**
+**Layers Tab:**
 
 | Key | Action |
 |-----|--------|
-| **Up / Down** | Navigate active missions |
-| **Enter** | Collect completed mission results |
+| **Up / Down** | Navigate layers / infrastructure options |
+| **Enter** | Build selected infrastructure (costs Warband Marks) |
 
-**Missions View (New Mission):**
+**Active Tab:**
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Navigate active missions and events |
+| **Enter** | Collect completed mission results / respond to check-in events |
+
+**Deploy Tab:**
 
 | Key | Action |
 |-----|--------|
@@ -177,32 +185,18 @@ Tabs cycle through: Hub, Events, Missions, Roster, Recruit, Layers.
 | **L** | Launch mission with selected squad |
 | **Esc** | Back to mission list |
 
-**Roster View:**
+**Roster Tab:**
 
 | Key | Action |
 |-----|--------|
 | **Up / Down** | Navigate mercenary list |
 
-**Recruit View:**
+**Recruit Tab:**
 
 | Key | Action |
 |-----|--------|
 | **Up / Down** | Navigate recruit candidates |
 | **Enter** | Recruit selected mercenary (costs Warband Marks) |
-
-**Events View:**
-
-| Key | Action |
-|-----|--------|
-| **Up / Down** | Navigate event choices |
-| **Enter** | Select choice for check-in event |
-
-**Layers View (Infrastructure):**
-
-| Key | Action |
-|-----|--------|
-| **Up / Down** | Navigate layers / infrastructure options |
-| **Enter** | Build selected infrastructure (costs Warband Marks) |
 
 ---
 
@@ -240,6 +234,43 @@ Opened with **U** from the main game screen (requires reaching Deep Layer 3+ and
 | **Esc** | Cancel |
 
 The dialog shows your current Ascension level, the cost and Deep gate for the next level, and the resulting combat multiplier. See [[Ascension]] for full details.
+
+---
+
+## Loom of Worlds
+
+Opened with **L** from the main game screen (requires Gateway opened at Deep Layer 30).
+
+The Loom has three views, cycled with **Tab**:
+
+**Flow View:**
+
+| Key | Action |
+|-----|--------|
+| **Arrow Keys** | Move cursor across Extractors and Refineries |
+| **B** | Build a new Refinery (opens recipe selection) |
+| **D** | Demolish selected Refinery |
+| **P** | Build or manage Pipes |
+| **Enter** | Select / interact with node |
+| **Tab** | Switch to next view |
+| **Esc** | Close Loom overlay |
+
+**List Detail View:**
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Navigate node list |
+| **Enter** | Select node for details |
+| **Tab** | Switch to next view |
+| **Esc** | Close Loom overlay |
+
+**Codex View:**
+
+| Key | Action |
+|-----|--------|
+| **Up / Down** | Scroll through recipes and Woven Patterns |
+| **Tab** | Switch to next view |
+| **Esc** | Close Loom overlay |
 
 ---
 
@@ -417,6 +448,7 @@ Various events show modal dialogs that block other input:
 | Soulforge discovery | **Enter** or **Esc** |
 | Stormglass discovery | **Enter** or **Esc** |
 | Deep discovery | **Enter** or **Esc** |
+| Loom discovery | **Enter** or **Esc** |
 | Fracture region unlocked | **Enter** or **Esc** |
 | Ascension complete | **Enter** or **Esc** |
 | Achievement unlocked | **Enter**, **Esc**, or **Space** |
@@ -549,5 +581,6 @@ Debug options include triggering dungeons, fishing sessions, all challenge types
 - [[Soulforge]] -- Equipment enhancement system
 - [[Stormglass]] -- Stormglass Exchange and Storm Sigils
 - [[The Deep]] -- The Deep mercenary expedition system
+- [[Loom of Worlds]] -- Resource production chain system
 - [[Ascension]] -- Combat power multiplier system
 - [[Achievements]] -- Achievement tracking

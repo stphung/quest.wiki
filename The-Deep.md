@@ -21,16 +21,17 @@ The core gameplay loop is straightforward:
 5. **Collect results** -- earn Warband Marks, gain merc XP, push deeper
 6. **Invest** in infrastructure, recruit more mercs, and repeat
 
-Press **D** from the main game screen to open The Deep overlay. The overlay is organized into 6 tabs that you navigate with **Left/Right** arrow keys:
+Press **D** from the main game screen to open The Deep overlay. The overlay is organized into 5 top-level tabs that you navigate with **Tab/Shift+Tab** or **Left/Right** arrow keys:
 
 | Tab | What It Shows |
 |-----|---------------|
-| **Hub** | Active missions, progress bars, pending results |
-| **Events** | Check-in events that need your response |
-| **Missions** | Available missions to start |
-| **Roster** | Your mercenary company with stats and status |
-| **Recruit** | Daily recruit pool -- hire new mercs |
-| **Layers** | Layer map with infrastructure and familiarity |
+| **Layers** | Layer map with infrastructure, familiarity, and fracture unlock progress |
+| **Active** | Active missions with progress bars, pending results, and check-in events |
+| **Deploy** | Available missions to start and squad assignment |
+| **Roster** | Your mercenary company with stats, status, and level progress |
+| **Recruit** | Daily recruit pool -- hire new mercs with Warband Marks |
+
+Each tab shows a dynamic count badge (e.g., active mission count, pending events, available recruits) so you can see at a glance what needs attention.
 
 ## Mercenaries
 
@@ -262,9 +263,15 @@ Deep layer breakthroughs also unlock **[[Power Cores]]** -- passive prestige ran
 
 With all 6 cores active, you earn **48 PR/day** passively -- a significant boost to your prestige rank accumulation.
 
+## Chrono Surge Acceleration
+
+When you activate a **[[Stormglass|Chrono Surge]]** from the Stormglass Exchange, it doesn't just fast-forward combat -- it also **accelerates Deep mission timers** by the equivalent wall-clock time. A 1-hour Chrono Surge advances all active Deep missions by 1 hour of progress.
+
+This means Chrono Surge is doubly valuable once you have The Deep: you get combat progression *and* mission completion in a single purchase. If a mission was 30 minutes from completing, a 1-hour surge will finish it. The Chrono Surge summary shows how many Deep missions were completed during the surge.
+
 ## The Gateway
 
-At Layer 30, a special one-time mission becomes available: the **Gateway Expedition**. This is a 48-hour high-risk mission that opens the Gateway beneath the world -- the deepest point in The Deep. Opening the Gateway is one of the game's ultimate endgame achievements.
+At Layer 30, a special one-time mission becomes available: the **Gateway Expedition**. This is a 48-hour high-risk mission that opens the Gateway beneath the world -- the deepest point in The Deep. Opening the Gateway is one of the game's ultimate endgame achievements and also unlocks the [[Loom of Worlds]] -- a resource production chain system that represents the final progression frontier.
 
 ## Tips and Strategy
 
@@ -305,5 +312,6 @@ At Layer 30, a special one-time mission becomes available: the **Gateway Expedit
 - [[Ascension]] -- Combat power multiplier unlocked by Deep layer milestones
 - [[Power Cores]] -- Passive PR generation unlocked by Deep layer milestones
 - [[Zones and Progression]] -- Fracture zones unlocked by Deep breakthroughs
+- [[Loom of Worlds]] -- Resource production system unlocked by opening the Gateway
 - [[Achievements]] -- The Deep achievement category
 - [[Controls and UI]] -- The Deep overlay keyboard shortcuts

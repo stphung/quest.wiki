@@ -23,6 +23,7 @@ When you prestige:
 - Challenge minigame stats
 - [[Stormglass]] balance and sigil slots
 - [[The Deep]] state (guild rank, infrastructure, cleared layers, mercenaries, missions, Warband Marks)
+- [[Loom of Worlds]] state (Extractors, Refineries, Pipes, Woven Pattern progress)
 
 ## Prestige Tiers
 
@@ -140,6 +141,7 @@ Certain game systems are only available after reaching specific prestige ranks:
 | [[Stormglass]] | P15+ | Currency for invoking challenges, time surges, and Storm Sigils |
 | [[The Deep]] | P15+ and first Endless kill | Endgame mercenary expedition system (opened with **D**) |
 | [[Ascension]] | Deep Layer 3+ | Per-character combat power multiplier (costs PR) |
+| [[Loom of Worlds]] | Gateway opened (Deep Layer 30) | Resource production chain system |
 
 ### Ascension and PR Investment
 
@@ -171,4 +173,5 @@ This is especially valuable for preserving high-rarity items from late-game zone
 - [[Stormglass]] -- Currency and Storm Sigils (unlocks at P15+)
 - [[Ascension]] -- Combat power multiplier purchased with PR
 - [[The Deep]] -- Deep layer milestones gate fracture zones and Ascension
+- [[Loom of Worlds]] -- Resource production system (unlocked via Deep Gateway)
 - [[Strategy Guide]] -- Prestige timing and efficiency tips

@@ -25,12 +25,13 @@ Quest is designed to run in the background. Leave it going while you work, check
 | [[The Deep]] | Mercenary expedition system -- recruit squads, explore underground layers | First Endless kill at P15+ |
 | [[Ascension]] | Per-character combat power multiplier (2x to 64x) for fracture zones | Deep Layer 3+ |
 | [[Power Cores]] | Passive prestige rank generation (up to 48 PR/day) | Deep Layer 3+ |
+| [[Loom of Worlds]] | Resource production chains and pattern crafting system | Gateway opened (Deep Layer 30) |
 | [[Achievements]] | 213 milestones across combat, exploration, progression, and more | Start |
 | [[Time Vault]] | Save history browser with branching and cloud sync via GitHub | Start |
 
 ## Endgame Path
 
-The ultimate goal is to forge the **Stormbreaker**, a legendary weapon needed to conquer Storm Citadel and unlock the infinite post-game zone, The Expanse. Beyond The Expanse, [[The Deep]] mercenary expeditions unlock six fracture chapters (Zones 12-30), each requiring the [[Ascension]] combat multiplier system to survive. The journey from the Meadow to sealing The Origin Wound at Zone 30 spans hundreds of prestige cycles and the full depth of every system Quest offers. See the [[Strategy Guide]] for the full path.
+The ultimate goal is to forge the **Stormbreaker**, a legendary weapon needed to conquer Storm Citadel and unlock the infinite post-game zone, The Expanse. Beyond The Expanse, [[The Deep]] mercenary expeditions unlock six fracture chapters (Zones 12-30), each requiring the [[Ascension]] combat multiplier system to survive. At the very end, opening the Gateway at Deep Layer 30 unlocks the [[Loom of Worlds]] -- a Factorio-style resource production chain system. The journey from the Meadow to mending the Loom spans hundreds of prestige cycles and the full depth of every system Quest offers. See the [[Strategy Guide]] for the full path.
 
 ## Quick Links
 
@@ -43,6 +44,7 @@ The ultimate goal is to forge the **Stormbreaker**, a legendary weapon needed to
 - [[The Deep]] -- Mercenary expedition system
 - [[Ascension]] -- Combat power multiplier for endgame zones
 - [[Power Cores]] -- Passive prestige rank generation
+- [[Loom of Worlds]] -- Resource production chain system
 - [[Controls and UI]] -- Keyboard shortcuts and UI guide
 
 ## Installation

@@ -70,7 +70,9 @@ Fast-forwards the game by simulating ticks. Your hero fights, earns XP, collects
 | 4 hours | 8,000 |
 | 8 hours | 16,000 |
 
-After the surge completes, you see a summary of kills, levels gained, and items equipped.
+Chrono Surge also **accelerates [[The Deep]] mission timers** by the equivalent wall-clock time. A 1-hour surge advances all active Deep missions by 1 hour. This makes Chrono Surge doubly valuable once you have The Deep active.
+
+After the surge completes, you see a summary of kills, levels gained, items equipped, and Deep missions completed.
 
 ### Storm Lure (50,000 Stormglass)
 
@@ -175,7 +177,8 @@ With more slots unlocked and steady Stormglass income:
 - **Sigils survive prestige.** Your etched sigils carry over when you prestige -- they're permanent power.
 - **Check the daily rotation.** If today's pool doesn't have the effect you want, wait for tomorrow.
 - **Invoke Trial stacks with natural discovery.** You can have both invoked and naturally discovered challenges pending.
-- **Chrono Surge simulates real gameplay.** Your hero fights real enemies, drops real items, and gains real XP during a surge.
+- **Chrono Surge simulates real gameplay.** Your hero fights real enemies, drops real items, and gains real XP during a surge. It also accelerates [[The Deep]] mission timers.
+- **Chrono Surge + The Deep is powerful.** Once you have active Deep missions, every surge does double duty -- combat progression and mission advancement in one purchase.
 
 ## Related Pages
 

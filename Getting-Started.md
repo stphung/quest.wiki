@@ -113,6 +113,7 @@ As you play, new systems unlock through **discoveries** -- random events that tr
 - **Soulforge**: At Prestige 15+, you'll discover the Soulforge, where you can enhance equipment slots for permanent stat boosts.
 - **Stormglass**: Also at Prestige 15+, you'll discover [[Stormglass]], a currency earned through gameplay that lets you invoke challenges, fast-forward time, and activate powerful Storm Sigils.
 - **The Deep**: At Prestige 15+, defeating The Endless (Zone 11's cycle boss) for the first time automatically unlocks The Deep -- this is a guaranteed trigger, not a random discovery. Access it with **D**.
+- **Loom of Worlds**: Opening the Gateway at Deep Layer 30 unlocks the Loom -- a resource production chain system. Access it with **L**.
 
 ## Offline Progress
 

@@ -203,7 +203,7 @@ Also at P15+, you'll discover **[[Stormglass]]** -- a currency earned from item 
 The Exchange has four spending options:
 
 - **Invoke Trial** (3,000 SG): Instantly generate a challenge to play, bypassing the ~2 hour discovery wait
-- **Chrono Surge** (500-16,000 SG): Fast-forward game time for accelerated progression
+- **Chrono Surge** (500-16,000 SG): Fast-forward game time for accelerated progression (also accelerates [[The Deep]] mission timers)
 - **Storm Sigils**: Unlock up to 5 persistent sigil slots with percentage-based bonuses (damage, XP, crit, etc.)
 - **Storm Lure** (50,000 SG): Guarantees Storm Leviathan encounters while fishing at rank 40 (see [[Fishing]])
 
@@ -286,6 +286,7 @@ The Deep is discovered when you defeat **The Endless** (the Zone 11 cycle boss) 
 The Deep runs in wall-clock time and is best treated as a parallel progression track:
 - Keep at least one mission active whenever possible
 - Spend early Warband Marks on roster depth and mission throughput
+- **Use Chrono Surge to accelerate Deep missions.** Every surge advances active mission timers by the equivalent wall-clock time -- a 4-hour surge finishes a 4-hour mission instantly
 - Supply Run costs scale with depth (5 + layer Warband Marks per launch), so farm shallower layers early
 - Build Bridges broadly across cleared layers -- each bridged layer gives -2% mission duration, and you can build up to 15 for a total -30% reduction
 - Check in when events are pending, then return to your normal prestige loop
@@ -369,7 +370,8 @@ Each chapter's cap zone (the last zone in the chapter) cycles infinitely until t
 - [ ] Ascension I through VI purchased (1,245 total PR)
 - [ ] Fracture zone achievements earned (19 achievements for zones 12-30)
 - [ ] Zone 30 cleared -- "Scar Mender" achievement and title
-- [ ] The Gateway opened -- ultimate Deep achievement
+- [ ] The Gateway opened -- ultimate Deep achievement, unlocks [[Loom of Worlds]]
+- [ ] [[Loom of Worlds]] patterns progressing -- 18 Woven Patterns across three arcs
 
 ---
 
@@ -430,5 +432,6 @@ Each chapter's cap zone (the last zone in the chapter) cycles infinitely until t
 - [[Fishing]] -- Fishing system guide
 - [[Dungeons]] -- Dungeon exploration guide
 - [[Challenges]] -- All 10 challenge minigames
+- [[Loom of Worlds]] -- Resource production chain system (endgame)
 - [[Achievements]] -- Achievement tracking
 - [[Controls and UI]] -- Keyboard controls reference
