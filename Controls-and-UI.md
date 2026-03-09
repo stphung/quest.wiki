@@ -52,7 +52,7 @@ The main game screen shows your hero auto-battling. These controls are available
 | **A** | Open Achievement browser |
 | **Tab** | Open Challenge menu (when challenges are available) |
 | **T** | Open Time Vault (save history browser) |
-| **?** | Open help overlay (keyboard shortcuts reference) |
+| **W** | Open Quest wiki in your browser |
 | **!** | File a bug report (opens a pre-filled GitHub issue in your browser) |
 
 > **Pro Tip:** Combat is fully automatic. You don't need to press any keys to fight, loot, or equip items. The game handles everything for you.

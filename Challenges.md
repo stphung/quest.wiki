@@ -81,7 +81,22 @@ Rewards vary by challenge type and difficulty:
 | Rune | 300 | 800 | 1,500 | 4,000 |
 | Snake | 300 | 800 | 1,500 | 4,000 |
 
-Longer strategy games (Chess, Go) give the most Stormglass. Some challenges also award prestige ranks or fishing ranks at higher difficulties. Check the challenge menu for exact rewards before accepting.
+Longer strategy games (Chess, Go) give the most Stormglass. Many challenges also award **prestige ranks** and/or **fishing ranks** at higher difficulties:
+
+| Challenge | Bonus Rewards |
+|-----------|---------------|
+| Chess | +1-5 PR at all difficulties |
+| Go | +1-5 PR at all difficulties |
+| Gomoku | +1 PR at Journeyman, +2 PR at Master |
+| Flappy Bird | +1 PR at Journeyman, +2 PR + 1 Fish Rank at Master |
+| JezzBall | +1 PR at Journeyman, +2 PR at Master |
+| Sigil Surge | +1 PR at Journeyman, +2 PR + 1 Fish Rank at Master |
+| Minesweeper | +1 PR at Master |
+| Snake | +1 PR at Master |
+| Rune | +1 Fish Rank at Journeyman, +1 PR + 2 Fish Ranks at Master |
+| Morris | +1 Fish Rank at Master |
+
+Check the challenge menu for exact rewards before accepting.
 
 ## Discovery Weights
 

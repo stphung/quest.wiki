@@ -27,7 +27,7 @@ Quest is designed to run in the background. Leave it going while you work, check
 | [[Power Cores]] | Passive prestige rank generation (up to 48 PR/day) | Deep Layer 3+ |
 | [[Loom of Worlds]] | Resource production chains and pattern crafting system | Gateway opened (Deep Layer 30) |
 | [[Achievements]] | 224 milestones across combat, exploration, progression, and more | Start |
-| [[Time Vault]] | Save history browser with branching and cloud sync via GitHub | Start |
+| [[Controls and UI]] (Time Vault) | Save history browser with branching and cloud sync via GitHub | Start |
 
 ## Endgame Path
 
