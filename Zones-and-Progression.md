@@ -240,11 +240,11 @@ Fracture zone enemies scale at **1.6x stats per zone** from Zone 11's base. This
 |------|------------------------------|
 | Zone 12 | 1.6x |
 | Zone 14 | 4.1x |
-| Zone 17 | 10.5x |
-| Zone 20 | 26.8x |
-| Zone 23 | 68.7x |
-| Zone 26 | 176x |
-| Zone 30 | 723x |
+| Zone 17 | 16.8x |
+| Zone 20 | 68.7x |
+| Zone 23 | 281x |
+| Zone 26 | 1,153x |
+| Zone 30 | 7,556x |
 
 This exponential scaling is why the [[Ascension]] system exists -- without its multiplicative combat bonuses, fracture zones are impassable.
 
@@ -334,16 +334,16 @@ Like fracture zones, the **last zone** in each Loom chapter (the cap zone) cycle
 
 ### Enemy Scaling
 
-Loom zone enemies scale at **1.25x stats per zone** from Zone 30's base. This is a gentler curve than the fracture zones' 1.6x, but the starting baseline is already 723x Zone 11 power:
+Loom zone enemies scale at **1.25x stats per zone** from Zone 30's base. This is a gentler curve than the fracture zones' 1.6x, but the starting baseline is already 7,556x Zone 11 power:
 
 | Zone | Approximate Power vs Zone 30 |
 |------|------------------------------|
 | Zone 31 | 1.25x |
-| Zone 34 | 1.95x |
-| Zone 38 | 3.81x |
-| Zone 42 | 7.45x |
-| Zone 46 | 14.6x |
-| Zone 50 | 28.4x |
+| Zone 34 | 2.44x |
+| Zone 38 | 5.96x |
+| Zone 42 | 14.6x |
+| Zone 46 | 35.5x |
+| Zone 50 | 86.7x |
 
 The combination of high [[Ascension]] levels and accumulated prestige power is essential for Loom zone progression.
 
