@@ -15,7 +15,7 @@ Each Power Core fills at a fixed rate and grants **1 prestige rank** when full. 
 | III | Black Mouth | 12 | 5 | 4.8 hours |
 | IV | Hollow Throne | 18 | 8 | 3.0 hours |
 | V | Wailing Reach | 25 | 12 | 2.0 hours |
-| VI | Origin Wound | 30 | 18 | 1.3 hours |
+| VI | Origin Wound | 30 | 18 | 1h 20m |
 
 **Maximum passive PR: 48 PR/day** with all 6 cores active.
 
