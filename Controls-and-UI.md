@@ -180,8 +180,9 @@ Tabs cycle through: Layers, Active, Deploy, Roster, Recruit.
 | Key | Action |
 |-----|--------|
 | **Up / Down** | Navigate available missions |
-| **Enter** | Select mission / toggle merc for squad assignment |
-| **L** | Launch mission with selected squad |
+| **Enter** | Select mission (opens squad assignment) |
+| **Space** | Toggle merc for squad assignment |
+| **Enter** | Launch mission with selected squad |
 | **Esc** | Back to mission list |
 
 **Roster Tab:**
