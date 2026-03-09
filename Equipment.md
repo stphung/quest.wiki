@@ -210,7 +210,7 @@ Each individual slot also displays `[+N]` after its power value when that slot h
 
 ## Storm Sigils
 
-When you have sigils etched via the [[Stormglass and Storm Sigils|Stormglass Exchange]], they appear as a subsection inside the equipment panel, below your 7 equipment slots. A separator line divides gear from sigils:
+When you have sigils etched via the [[Stormglass|Stormglass Exchange]], they appear as a subsection inside the equipment panel, below your 7 equipment slots. A separator line divides gear from sigils:
 
 ```
 ├─ ⛆ Storm Sigils (3/5) ─────────┤
@@ -227,7 +227,7 @@ When you have sigils etched via the [[Stormglass and Storm Sigils|Stormglass Exc
 - You can have up to **5 sigil slots** total
 - The sigil subsection only appears when at least one sigil is etched; otherwise the equipment panel shows just the 7 gear slots
 
-See [[Stormglass and Storm Sigils]] for details on earning, etching, and upgrading sigils.
+See [[Stormglass]] for details on earning, etching, and upgrading sigils.
 
 ## Soulforge Enhancement
 
@@ -240,6 +240,6 @@ See [[Soulforge]] for details on enhancement levels, success rates, and costs.
 - [[Combat]] -- How equipment stats affect combat
 - [[Zones and Progression]] -- Item level by zone
 - [[Soulforge]] -- Enhancing equipment slots
-- [[Stormglass and Storm Sigils]] -- Sigil etching and Stormglass currency
+- [[Stormglass]] -- Sigil etching and Stormglass currency
 - [[Haven]] -- Trophy Hall (drop rate) and Workshop (rarity) bonuses
 - [[Fishing]] -- Fishing item drops

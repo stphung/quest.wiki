@@ -89,15 +89,15 @@ Not all challenges appear with equal frequency. Quick games show up more often, 
 
 | Challenge | Relative Frequency |
 |-----------|-------------------|
-| Rune Deciphering | Most common (~19%) |
-| Trap Detection | Very common (~18%) |
-| Serpent's Path | Common (~14%) |
-| Skyward Gauntlet | Common (~13%) |
-| Containment Breach | Moderate (~11%) |
-| Sigil Surge | Moderate (~10%) |
-| Gomoku | Occasional (~9%) |
-| Nine Men's Morris | Uncommon (~8%) |
-| Chess | Rare (~5%) |
+| Rune Deciphering | Most common (~17%) |
+| Trap Detection | Very common (~16%) |
+| Serpent's Path | Common (~12%) |
+| Skyward Gauntlet | Common (~11%) |
+| Sigil Surge | Common (~11%) |
+| Containment Breach | Moderate (~10%) |
+| Gomoku | Occasional (~8%) |
+| Nine Men's Morris | Uncommon (~7%) |
+| Chess | Rare (~4%) |
 | Go | Rarest (~4%) |
 
 ## Challenge Details
