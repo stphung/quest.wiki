@@ -66,16 +66,22 @@ Winning a challenge earns **[[Stormglass]]** currency (at Prestige 15+), plus pr
 
 ### Stormglass Rewards by Challenge
 
-Rewards vary by challenge type and difficulty. Examples:
+Rewards vary by challenge type and difficulty:
 
-| Difficulty | Typical Stormglass Range |
-|-----------|------------------------|
-| Novice | 800 -- 1,000 |
-| Apprentice | 2,000 -- 2,500 |
-| Journeyman | 4,000 -- 5,000 |
-| Master | 10,000 -- 12,500 |
+| Challenge | Novice | Apprentice | Journeyman | Master |
+|-----------|--------|------------|------------|--------|
+| Chess | 1,000 | 2,500 | 5,000 | 12,500 |
+| Go | 1,000 | 2,500 | 5,000 | 12,500 |
+| Morris | 800 | 2,000 | 4,000 | 10,000 |
+| Gomoku | 800 | 2,000 | 4,000 | 10,000 |
+| Minesweeper | 500 | 1,200 | 2,500 | 6,000 |
+| Flappy Bird | 500 | 1,200 | 2,500 | 4,000 |
+| JezzBall | 500 | 1,200 | 2,500 | 4,000 |
+| Sigil Surge | 500 | 1,200 | 2,500 | 4,000 |
+| Rune | 300 | 800 | 1,500 | 4,000 |
+| Snake | 300 | 800 | 1,500 | 4,000 |
 
-Some challenges also award prestige ranks or fishing ranks at higher difficulties. Check the challenge menu for exact rewards before accepting.
+Longer strategy games (Chess, Go) give the most Stormglass. Some challenges also award prestige ranks or fishing ranks at higher difficulties. Check the challenge menu for exact rewards before accepting.
 
 ## Discovery Weights
 

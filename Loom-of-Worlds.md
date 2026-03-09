@@ -177,7 +177,7 @@ Each pattern requires you to sustain specific resource production rates for a se
 
 ## Loom Zones (31-50)
 
-Completing Woven Patterns unlocks **Loom Zones** -- five new chapters of zone content beyond the Fracture regions. Each chapter is triple-gated by patterns, [[Ascension]] tier, and [[Prestige]] rank:
+Completing Woven Patterns unlocks **Loom Zones** -- five new chapters of zone content beyond the Fracture regions. Loom zone enemies scale at **1.25x stats per zone** from Zone 30's base (compared to 1.6x for Fracture zones). Each chapter is triple-gated by patterns, [[Ascension]] tier, and [[Prestige]] rank:
 
 | Chapter | Zones | Patterns | Ascension | Prestige |
 |---------|-------|----------|-----------|----------|

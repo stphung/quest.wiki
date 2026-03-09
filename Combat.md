@@ -34,9 +34,10 @@ When your hero attacks an enemy, damage is calculated in this order:
 2. **Giant's Might** (Megingjord god item) multiplies damage by +150% if equipped
 3. **Haven Armory bonus** (if you have one) adds a percentage multiplier
 4. **Prestige flat damage** is added (a flat bonus based on your prestige rank)
-5. **Enemy defense** is subtracted (minimum 1 damage)
-6. **Critical hit check** -- if the hit crits, damage is doubled (2x base multiplier, increased by equipment affixes)
-7. **Double Strike** (from Haven War Room or Storm Sigils) -- chance to immediately attack again
+5. **Ascension multiplier** scales damage by your [[Ascension]] level (2x at I, up to 324x at X)
+6. **Enemy defense** is subtracted (minimum 1 damage)
+7. **Critical hit check** -- if the hit crits, damage is doubled (2x base multiplier, increased by equipment affixes)
+8. **Double Strike** (from Haven War Room or Storm Sigils) -- chance to immediately attack again
 
 **Windborne** (Sleipnir god item) doubles your attack speed, letting you attack twice as fast. It also reduces HP regen delay, dungeon travel time, and fishing timers by 50%.
 

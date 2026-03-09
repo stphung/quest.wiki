@@ -125,6 +125,6 @@ The Equipment panel title also shows your enhancement power contribution: `Equip
 
 - [[Prestige]] -- Enhancement costs prestige ranks
 - [[Haven]] -- Separate account-level progression system
-- [[Items]] -- Equipment that benefits from enhancement multipliers
+- [[Equipment]] -- Equipment that benefits from enhancement multipliers
 - [[Stormglass]] -- Failed enhancements award consolation Stormglass
 - [[Achievements]] -- Soulforge-related achievement milestones

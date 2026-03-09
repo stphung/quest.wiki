@@ -239,8 +239,7 @@ Your selected title is account-wide and appears in:
 | Fracture | Scar Mender (Zone 30) | Scar Mender |
 | The Deep | Vanguard Overlord (Rank 5) | Overlord |
 | The Deep | Gateway Opened | Unbinder |
-| Ascension | Ascension VII | Loombound |
-| Ascension | Ascension X | The Absolute |
+| Ascension | Ascension X | Ascended X |
 
 ## Achievement Score
 
@@ -283,7 +282,7 @@ Note that kill counts, boss kills, dungeon completions, and fish catches are tra
 - **Check the browser regularly.** It's a great way to see what milestones are coming up next and plan your goals.
 - **Challenge achievements reward breadth.** Winning each challenge at each difficulty gives you a large collection of achievements.
 - **Fracture zone achievements are major milestones.** Each of the 19 fracture zone completions earns an achievement, with the final Zone 30 "Scar Mender" being worth 500 points. Beyond fracture zones, Loom zones (Z31-50) offer additional progression tied to Ascension VII-X.
-- **Ascension achievements track your power growth.** Ten achievements mark Ascension I through X, with several granting titles -- including Loombound (VII), Threadwarden (VIII), Worldweaver (IX), and The Absolute (X).
+- **Ascension achievements track your power growth.** Ten achievements mark Ascension I through X, with several granting titles -- including Ascended I, Ascended III, Ascended VI, and Ascended X.
 - **Some achievements are endgame.** Storm Leviathan, Soulforge Ascendant (+10), Beyond Infinity, and Scar Mender are designed to be long-term goals that take many prestige cycles to reach.
 - **Titles are cosmetic rewards.** Some achievements grant display titles that appear after your character's name. Browse and select titles with [T] in the Achievement Browser.
 
