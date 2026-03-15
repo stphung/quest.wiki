@@ -150,7 +150,7 @@ Certain game systems are only available after reaching specific prestige ranks:
 
 ### Ascension and PR Investment
 
-The [[Ascension]] system uses prestige ranks as its currency. Each Ascension level costs a significant amount of PR (35 to 500 per level for I-VI, with VII+ costing 500 + 75 per level above VI). The total for levels I-X is 29,745 PR. Ascension levels survive prestige, so the PR investment is permanent -- but the ranks themselves are consumed and gone. Note that Ascension VII-X are gated by [[Loom of Worlds]] Woven Patterns in addition to their PR cost. See [[Ascension]] for the full cost table and strategy advice.
+The [[Ascension]] system uses prestige ranks as its currency. Each Ascension level costs a significant amount of PR (35 to 500 per level for I-VI; VII-X cost 1,500 / 4,000 / 8,000 / 15,000 PR respectively). The total for levels I-X is 29,745 PR (1,245 for I-VI, 28,500 for VII-X). Ascension levels survive prestige, so the PR investment is permanent -- but the ranks themselves are consumed and gone. Note that Ascension VII-X are gated by [[Loom of Worlds]] Woven Patterns in addition to their PR cost. See [[Ascension]] for the full cost table and strategy advice.
 
 ## Vault: Keeping Items Through Prestige
 

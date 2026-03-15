@@ -110,10 +110,10 @@ Ascension milestones unlock achievements in the Prestige category:
 | Ascension IV | Reach Ascension IV | 100 | -- |
 | Ascension V | Reach Ascension V | 100 | -- |
 | Ascension VI | Reach Ascension VI | 250 | Ascended VI |
-| Ascension VII | Reach Ascension VII | 100 | Loombound |
-| Ascension VIII | Reach Ascension VIII | 100 | Threadwarden |
-| Ascension IX | Reach Ascension IX | 250 | Worldweaver |
-| Ascension X | Reach Ascension X | 500 | The Absolute |
+| Ascension VII | Reach Ascension VII | 250 | -- |
+| Ascension VIII | Reach Ascension VIII | 500 | -- |
+| Ascension IX | Reach Ascension IX | 500 | -- |
+| Ascension X | Reach Ascension X | 500 | Ascended X |
 
 ## Strategy Tips
 

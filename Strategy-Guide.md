@@ -422,7 +422,7 @@ Loom zones scale even more aggressively than fracture zones. Each Ascension leve
 
 ### Item Strategy
 - **Mob drops** cap at Epic rarity. Only bosses can drop Legendary items (2% chance for normal bosses, 5% for Zone 10's final boss).
-- **Item level = zone number x 10.** Zone 10 gear (ilvl 100) is the best in the game.
+- **Item level = zone number x 10.** Zone 10 gear (ilvl 100) is the best in the standard game. Fracture zones (ilvl 120-300) and Loom zones (ilvl 310-500) drop even stronger gear.
 - **Vault your best weapon and armor** when prestiging. Legendary weapons from Zone 10 are irreplaceable at the start of a new cycle.
 - **God items** (Asprika, Sleipnir, Megingjord) are the strongest items in the game, with unique passives that dramatically boost combat. Sleipnir in particular speeds up everything -- combat, regen, dungeons, and fishing. See [[Equipment]] for full details.
 

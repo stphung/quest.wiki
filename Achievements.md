@@ -78,7 +78,7 @@ Track zone completions and key milestones.
 ### Challenges
 Track wins across all 12 challenge types and 4 difficulty levels.
 
-Each challenge type has 4 achievements (one per difficulty: Novice, Apprentice, Journeyman, Master) for winning at that difficulty level. This covers Chess, Go, Nine Men's Morris, Gomoku, Minesweeper, Rune Deciphering, Snake, Skyward Gauntlet, Containment Breach, Sigil Surge, Sigil Matrix (Sudoku), and Shard Fusion. Note: Shard Fusion currently has Novice and Master achievements.
+Each challenge type has 4 achievements (one per difficulty: Novice, Apprentice, Journeyman, Master) for winning at that difficulty level. This covers all 12 challenge types: Chess, Go, Nine Men's Morris, Gomoku, Minesweeper, Rune Deciphering, Snake, Skyward Gauntlet, Containment Breach, Sigil Surge, Sigil Matrix (Sudoku), and Shard Fusion.
 
 | Achievement | Requirement |
 |------------|-------------|
@@ -207,7 +207,7 @@ Unviewed achievements show a badge indicator. Opening the Achievement Browser cl
 
 ## Titles
 
-Some achievements grant **titles** -- display names that appear after your character's name (e.g., "Hero, Godslayer"). There are **63 titles** across combat, level, prestige, ascension, challenges, exploration, enhancement, fracture, Deep, and Loom categories.
+Some achievements grant **titles** -- display names that appear after your character's name (e.g., "Hero, Godslayer"). There are **64 titles** across combat, level, prestige, ascension, challenges, exploration, enhancement, fracture, Deep, and Loom categories.
 
 ### How to Use Titles
 

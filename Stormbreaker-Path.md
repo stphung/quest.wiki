@@ -251,5 +251,5 @@ Use this to track your progress:
 - [[Haven]] -- Haven room tree and bonuses
 - [[Soulforge]] -- Equipment enhancement system
 - [[Combat]] -- Combat mechanics
-- [[Zones-and-Progression]] -- Zone difficulty and progression
+- [[Zones and Progression]] -- Zone difficulty and progression
 - [[Achievements]] -- Achievement tracking including TheStormbreaker
