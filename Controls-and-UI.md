@@ -398,6 +398,22 @@ Real-time game at ~60 FPS. Build walls to contain bouncing balls. Capture enough
 | **R** | Manual rise (force grid to advance) |
 | **Esc** | Forfeit |
 
+### Sigil Matrix (Sudoku)
+
+| Key | Action |
+|-----|--------|
+| **Arrow Keys** | Move cursor |
+| **1-9** | Place digit |
+| **0** or **Backspace** | Clear cell |
+| **Esc** | Forfeit |
+
+### Shard Fusion (2048)
+
+| Key | Action |
+|-----|--------|
+| **Arrow Keys** | Slide all tiles in that direction |
+| **Esc** | Forfeit |
+
 ---
 
 ## Time Vault

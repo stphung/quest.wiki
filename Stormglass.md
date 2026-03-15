@@ -57,7 +57,7 @@ Press **G** from the main game screen to open the Stormglass Exchange overlay. I
 
 ### Invoke Trial (3,000 Stormglass)
 
-Instantly generates a challenge without waiting for random discovery. You're presented with 3 random challenge types to choose from (excluding any already pending). This bypasses the normal ~2 hour average discovery wait.
+Instantly generates a challenge without waiting for random discovery. You're presented with 3 random challenge types to choose from (excluding any already pending, requires at least 3 available types). This bypasses the normal ~2 hour average discovery wait.
 
 ### Chrono Surge (500 -- 16,000 Stormglass)
 

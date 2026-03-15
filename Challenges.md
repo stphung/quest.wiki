@@ -21,7 +21,7 @@ Every challenge comes in four difficulty tiers. Higher difficulty means tougher 
 
 ## Challenge Types
 
-Quest features 10 different challenge minigames, split between strategy games, puzzles, and action games.
+Quest features 12 different challenge minigames, split between strategy games, puzzles, and action games.
 
 ### Strategy Games
 
@@ -38,6 +38,8 @@ Quest features 10 different challenge minigames, split between strategy games, p
 |-----------|------|-------------|
 | **Trap Detection** (Minesweeper) | 9x9 to 20x16 | Classic mine-clearing logic puzzle with 4 grid sizes |
 | **Rune Deciphering** | 4-6 slots | Mastermind-style deduction -- guess the hidden rune sequence |
+| **Sigil Matrix** (Sudoku) | 9x9 | Classic Sudoku -- fill the grid so each row, column, and 3x3 box contains 1-9 |
+| **Shard Fusion** (2048) | 4x4 | Merge tiles by sliding them, reaching the target value to win |
 
 ### Action Games
 
@@ -58,7 +60,7 @@ All challenges use similar controls:
 - **Esc** (press twice) -- Confirms forfeit (counts as a loss)
 - Any other key during forfeit prompt cancels it
 
-Action games (Snake, Skyward Gauntlet, Containment Breach, Sigil Surge) run at ~60 FPS with real-time input.
+Action games (Snake, Skyward Gauntlet, Containment Breach, Sigil Surge) run at ~60 FPS with real-time input. Sigil Matrix and Shard Fusion are turn-based puzzles with no time pressure.
 
 ## Rewards
 
@@ -74,10 +76,12 @@ Rewards vary by challenge type and difficulty:
 | Go | 1,000 | 2,500 | 5,000 | 12,500 |
 | Morris | 800 | 2,000 | 4,000 | 10,000 |
 | Gomoku | 800 | 2,000 | 4,000 | 10,000 |
+| Shard Fusion | 800 | 2,000 | 4,000 | 10,000 |
 | Minesweeper | 500 | 1,200 | 2,500 | 6,000 |
 | Flappy Bird | 500 | 1,200 | 2,500 | 4,000 |
 | JezzBall | 500 | 1,200 | 2,500 | 4,000 |
 | Sigil Surge | 500 | 1,200 | 2,500 | 4,000 |
+| Sigil Matrix | 400 | 1,200 | 3,000 | 6,000 |
 | Rune | 300 | 800 | 1,500 | 4,000 |
 | Snake | 300 | 800 | 1,500 | 4,000 |
 
@@ -88,6 +92,8 @@ Longer strategy games (Chess, Go) give the most Stormglass. Many challenges also
 | Chess | +1-5 PR at all difficulties |
 | Go | +1-5 PR at all difficulties |
 | Gomoku | +1 PR at Journeyman, +2 PR at Master |
+| Shard Fusion | +1 PR at Journeyman, +2 PR at Master |
+| Sigil Matrix | +1 PR at Journeyman, +2 PR at Master |
 | Flappy Bird | +1 PR at Journeyman, +2 PR + 1 Fish Rank at Master |
 | JezzBall | +1 PR at Journeyman, +2 PR at Master |
 | Sigil Surge | +1 PR at Journeyman, +2 PR + 1 Fish Rank at Master |
@@ -104,16 +110,18 @@ Not all challenges appear with equal frequency. Quick games show up more often, 
 
 | Challenge | Relative Frequency |
 |-----------|-------------------|
-| Rune Deciphering | Most common (~17%) |
-| Trap Detection | Very common (~16%) |
-| Serpent's Path | Common (~12%) |
-| Skyward Gauntlet | Common (~11%) |
-| Sigil Surge | Common (~11%) |
-| Containment Breach | Moderate (~10%) |
-| Gomoku | Occasional (~8%) |
-| Nine Men's Morris | Uncommon (~7%) |
+| Rune Deciphering | Most common (~14%) |
+| Trap Detection | Very common (~13%) |
+| Serpent's Path | Common (~10%) |
+| Skyward Gauntlet | Common (~9%) |
+| Sigil Surge | Common (~9%) |
+| Shard Fusion | Common (~9%) |
+| Containment Breach | Moderate (~8%) |
+| Sigil Matrix | Moderate (~8%) |
+| Gomoku | Occasional (~7%) |
+| Nine Men's Morris | Uncommon (~6%) |
 | Chess | Rare (~4%) |
-| Go | Rarest (~4%) |
+| Go | Rarest (~3%) |
 
 ## Challenge Details
 
@@ -146,6 +154,12 @@ Bouncing balls ricochet around a 34x22 grid. Build horizontal or vertical walls 
 
 ### Sigil Surge (Runic Shift)
 A panel-matching action puzzle on a 6x12 grid. Swap adjacent rune panels to create matches of 3+ same-colored runes. Blocks rise from below on a timer (7000ms at Novice, 3000ms at Master). Create chain combos for bonus points. You lose a life when blocks reach the top. 3 lives, 5 rune colors.
+
+### Sigil Matrix (Sudoku)
+Classic Sudoku on a 9x9 grid. Fill the board so every row, column, and 3x3 box contains digits 1-9 exactly once. Pre-filled cells are immutable; conflicting placements are highlighted in red. Difficulty controls the number of given cells (38-42 at Novice, 22-24 at Master). Win by completing the board correctly.
+
+### Shard Fusion (2048)
+A 2048-style tile merging puzzle on a 4x4 grid. Slide all tiles in one direction each turn; matching tiles merge into a higher value. New tiles spawn after each move. Reach the target value to win (512 at Novice, 4096 at Master). You lose when no more moves are possible.
 
 ## Tips
 

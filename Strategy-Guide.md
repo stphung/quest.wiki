@@ -74,7 +74,7 @@ Attribute modifiers are calculated as `(value - 10) / 2`. Points are distributed
 
 At P1+, you'll start discovering **challenge minigames** every ~2 hours on average. When the challenge banner appears at the top of your screen, press **Tab** to open the challenge menu.
 
-Challenges are optional but rewarding -- winning gives prestige bonuses and, at P15+, **[[Stormglass]]** currency that you can spend on Storm Sigils for permanent passive bonuses. There are 10 different minigames ranging from chess and Go to snake and minesweeper. See [[Challenges]] for details on each one.
+Challenges are optional but rewarding -- winning gives prestige bonuses and, at P15+, **[[Stormglass]]** currency that you can spend on Storm Sigils for permanent passive bonuses. There are 12 different minigames ranging from chess and Go to snake, minesweeper, Sudoku, and 2048. See [[Challenges]] for details on each one.
 
 > **Pro Tip:** You can decline challenges you don't enjoy by pressing **D** in the challenge menu. New ones will appear over time.
 
@@ -408,7 +408,7 @@ Loom zones scale even more aggressively than fracture zones. Each Ascension leve
 - [ ] Ascension X purchased (29,745 total PR across I-X)
 - [ ] All Loom zones (Z31-50) cleared
 - [ ] Final Weave (Z47-50) conquered with 324x power
-- [ ] All 224 [[Achievements]] unlocked
+- [ ] All 232 [[Achievements]] unlocked
 - [ ] "The Absolute" title equipped
 
 ---
@@ -433,7 +433,7 @@ Loom zones scale even more aggressively than fracture zones. Each Ascension leve
 ### Achievement Hunting
 - Press **A** to open the achievement browser anytime.
 - Achievements span 9 categories: Combat, Level, Prestige, Progression, Challenges, Exploration, Deep, Loom, and Stats.
-- There are 224 achievements total, including 19 fracture zone completions, 10 Ascension milestones, 7 Loom milestones, and 6 Power Core milestones.
+- There are 232 achievements total, including 19 fracture zone completions, 10 Ascension milestones, 7 Loom milestones, and 6 Power Core milestones.
 - Some achievements are progression gates (like TheStormbreaker for Zone 10).
 
 ---
@@ -469,7 +469,7 @@ Loom zones scale even more aggressively than fracture zones. Each Ascension leve
 - [[Ascension]] -- Combat power multiplier for fracture and Loom zone progression
 - [[Fishing]] -- Fishing system guide
 - [[Dungeons]] -- Dungeon exploration guide
-- [[Challenges]] -- All 10 challenge minigames
+- [[Challenges]] -- All 12 challenge minigames
 - [[Loom of Worlds]] -- Resource production chain system (endgame)
 - [[Achievements]] -- Achievement tracking
 - [[Controls and UI]] -- Keyboard controls reference

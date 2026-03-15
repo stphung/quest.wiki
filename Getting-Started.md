@@ -108,7 +108,7 @@ As you play, new systems unlock through **discoveries** -- random events that tr
 
 - **Dungeons**: After defeating enemies, there's a 1% chance per kill to discover a dungeon. These are grid-based adventures with treasure rooms, elite enemies, and a boss at the end.
 - **Fishing Spots**: After defeating an enemy, there's a 5% chance per kill to discover a fishing spot. Fishing earns XP, ranks up a separate fishing progression track, and can drop rare items.
-- **Challenges**: At Prestige 1+, you'll gradually discover playable minigames (Chess, Go, Minesweeper, Snake, and more).
+- **Challenges**: At Prestige 1+, you'll gradually discover playable minigames (Chess, Go, Minesweeper, Snake, Sudoku, 2048, and more -- 12 total).
 - **Haven**: At Prestige 10+, you'll discover Haven, an account-level base where you build rooms that provide permanent bonuses.
 - **Soulforge**: At Prestige 15+, you'll discover the Soulforge, where you can enhance equipment slots for permanent stat boosts.
 - **Stormglass**: Also at Prestige 15+, you'll discover [[Stormglass]], a currency earned through gameplay that lets you invoke challenges, fast-forward time, and activate powerful Storm Sigils.

@@ -18,7 +18,7 @@ Quest is designed to run in the background. Leave it going while you work, check
 | [[Prestige]] | Reset for permanent XP multipliers, combat bonuses, and higher attribute caps | Level 10 |
 | [[Dungeons]] | Procedural grid dungeons with treasure, elites, and boss fights | After kills (random) |
 | [[Fishing]] | Fishing sessions that earn XP, ranks, and rare item drops | After kills (random) |
-| [[Challenges]] | 10 playable minigames (Chess, Go, Snake, Minesweeper, and more) | Prestige 1+ |
+| [[Challenges]] | 12 playable minigames (Chess, Go, Snake, Minesweeper, Sudoku, 2048, and more) | Prestige 1+ |
 | [[Haven]] | Account-level base building with combat and QoL bonuses | Prestige 10+ |
 | [[Soulforge]] | Equipment enhancement system (+0 to +10 per slot) | Prestige 15+ |
 | [[Stormglass]] | Currency for invoking challenges, time surges, and Storm Sigils | Prestige 15+ |
@@ -26,7 +26,7 @@ Quest is designed to run in the background. Leave it going while you work, check
 | [[Ascension]] | Per-character combat power multiplier (2x to 324x) for fracture and Loom zones | Deep Layer 3+ |
 | [[Power Cores]] | Passive prestige rank generation (up to 48 PR/day) | Deep Layer 3+ |
 | [[Loom of Worlds]] | Resource production chains and pattern crafting system | Gateway opened (Deep Layer 30) |
-| [[Achievements]] | 224 milestones across combat, exploration, progression, and more | Start |
+| [[Achievements]] | 232 milestones across combat, exploration, progression, and more | Start |
 | [[Controls and UI]] (Time Vault) | Save history browser with branching and cloud sync via GitHub | Start |
 
 ## Endgame Path
