@@ -20,18 +20,6 @@ The Loom is a production chain puzzle. You have 6 fixed **Extractor** nodes that
 4. **Sustain Woven Patterns** by delivering the required resources at the right rates
 5. **Complete patterns** to unlock more Shuttle capacity and higher tiers
 
-## Archetype Selection
-
-When you first open the Loom, you choose one of three archetypes that determines which two Extractors start active:
-
-| Archetype | Starting Extractors | Nature |
-|-----------|-------------------|--------|
-| Burn Bright | Ember Spindle + Void Condenser | Heat + Void |
-| Reach Wide | Reflection Lens + Memory Archive | Form + Pattern |
-| Run Deep | Silence Well + Resonance Forge | Stillness + Vibration |
-
-All 6 Extractors eventually become available regardless of your choice. The archetype affects your early production priorities and which patterns you can complete first.
-
 ## Extractors
 
 The 6 fixed Extractor nodes each produce a unique base resource:
@@ -45,7 +33,13 @@ The 6 fixed Extractor nodes each produce a unique base resource:
 | Silence Well | Silence | Stillness |
 | Resonance Forge | Resonance | Vibration |
 
-Extractors produce resources automatically at a rate determined by their level. Higher-level Extractors produce faster.
+Extractors produce resources automatically at **25 units/hour** at level 1. Higher levels increase the rate via a multiplier: `1.0 + (level - 1) x 0.5` (level 2 = 1.5x, level 3 = 2.0x, ... level 20 = 10.5x).
+
+Only one Extractor (Ember Spindle) starts unlocked. The other 5 unlock as neighbors -- when an active Extractor's buffer reaches 50% capacity, its two cycle-neighbors begin accumulating unlock progress. After 2 hours of accumulated overflow, the neighbor unlocks and starts producing.
+
+### Extractor Upgrades
+
+Upgrading an Extractor increases its production rate but triggers a **lockout period**: the Extractor produces nothing for `level x 2 hours` (upgrading to level 2 = 2h lockout, level 3 = 4h, etc.). Additionally, 50% of the Extractor's buffer is consumed when the upgrade begins. Maximum level is 20.
 
 ## Resources
 
@@ -74,9 +68,18 @@ Shuttles are gated by completed Woven Patterns and cost resources to build:
 | T2 | 8 patterns complete | 150 of input resource |
 | T3 | 15 patterns complete | 100 of input resource |
 
-The maximum number of Shuttles you can have equals the number of completed Woven Patterns (up to 28).
+Shuttle capacity unlocks in steps as you complete Woven Patterns:
 
-New Shuttles have a short construction period before they become operational.
+| Patterns Completed | Shuttle Slots |
+|--------------------|---------------|
+| 0 | 0 |
+| 1-3 | 1 |
+| 4-7 | 2 |
+| 8-11 | 3 |
+| 12-14 | 4 |
+| 15+ | 5 (max) |
+
+New Shuttles have a construction period before they become operational: T1 = 2 hours, T2 = 4 hours, T3 = 6 hours.
 
 ### Direct-Pull System
 
@@ -162,7 +165,7 @@ Completing patterns unlocks more Shuttle capacity and higher Shuttle tiers, crea
 
 ### How Patterns Work
 
-Each pattern requires you to sustain specific resource production rates for a set duration. Requirements complete independently -- you do not need to sustain all resources simultaneously. Progress never decays; it simply pauses when a rate drops below the required threshold.
+Each pattern requires you to sustain specific resource production rates for a set duration (measured in hours). All requirements must be met **simultaneously** -- if even one resource drops below its threshold, no timers advance for any requirement. Individual requirements lock when their timer completes, so you can knock them off one by one as long as all remaining thresholds are met at the same time. Progress never decays; it simply pauses.
 
 ## Ascension Gates
 
@@ -199,14 +202,9 @@ When all 28 Woven Patterns are complete, the Loom begins converting your **Weave
 
 This gives the Loom a powerful endgame purpose: a fully optimized production network generates passive PR income indefinitely.
 
-## Views
+## Graph View
 
-The Loom overlay has two views, cycled with **Tab**:
-
-| View | What It Shows |
-|------|---------------|
-| **Flow View** | 2D grid showing all Extractors (top) and Shuttles (below) with source connections and buffer levels |
-| **Codex** | Recipe book showing discovered recipes and Woven Pattern progress |
+The Loom overlay displays a **DAG graph** showing your entire production network. Extractors appear on the left, Shuttles in the middle layers (T1/T2/T3), and Pattern sinks on the right. Animated particles flow along edges to visualize live production rates. The bottom panel shows details for the selected node -- buffer levels, recipe info, or pattern progress.
 
 ## Persistence
 
@@ -219,7 +217,7 @@ Loom state is saved to `~/.quest/loom.json` and persists across prestige. All Ex
 - **Mind contention.** When multiple Shuttles share a source, the buffer splits equally. Spread demand across Extractors or add intermediate Shuttles to avoid bottlenecks.
 - **Plan your tiers.** T1 Shuttles only pull from Extractors, T2 can pull from T1, and T3 from T1/T2. Design your chain with this hierarchy in mind.
 - **Upgrade strategically.** Shuttle upgrades increase intake capacity but are gated by Ascension tier. Push Ascension to unlock higher upgrade levels.
-- **Complete patterns to expand.** Each completed pattern lets you build one more Shuttle. The early patterns are quick wins that unlock more production capacity.
+- **Complete patterns to expand.** Completing patterns unlocks more Shuttle slots (up to 5 at 15+ patterns). The early patterns are quick wins that unlock more production capacity.
 - **Chase all 28 patterns.** Completing every pattern unlocks WR-to-PR conversion, Ascension X eligibility, and access to all Loom Zones through Z50.
 - **The final pattern is the ultimate challenge.** Mended Loom requires massive quantities of every resource type, demanding a well-optimized production network.
 
