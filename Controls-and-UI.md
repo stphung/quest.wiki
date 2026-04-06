@@ -241,26 +241,15 @@ The dialog shows your current Ascension level, the cost and Deep gate for the ne
 
 Opened with **L** from the main game screen (requires Gateway opened at Deep Layer 30).
 
-The Loom has two views, cycled with **Tab**:
-
-**Flow View:**
+The Loom displays a graph view of your production network.
 
 | Key | Action |
 |-----|--------|
-| **Arrow Keys** | Move cursor across Extractors and Shuttles |
+| **Arrow Keys** | Navigate graph nodes (follows edge topology) |
 | **B** | Build a new Shuttle (opens recipe selection) |
 | **D** | Demolish selected Shuttle |
 | **U** | Upgrade selected Shuttle level |
 | **Enter** | Select / interact with node |
-| **Tab** | Switch to Codex view |
-| **Esc** | Close Loom overlay |
-
-**Codex View:**
-
-| Key | Action |
-|-----|--------|
-| **Up / Down** | Scroll through recipes and Woven Patterns |
-| **Tab** | Switch to Flow view |
 | **Esc** | Close Loom overlay |
 
 ---
