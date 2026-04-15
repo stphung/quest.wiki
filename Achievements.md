@@ -1,6 +1,6 @@
 # Achievements
 
-Achievements are account-level milestones that track your progress across every aspect of Quest. There are **232 achievements** that persist across all characters and prestige resets, serving as a permanent record of everything you've accomplished.
+Achievements are account-level milestones that track your progress across every aspect of Quest. There are **240 achievements** that persist across all characters and prestige resets, serving as a permanent record of everything you've accomplished.
 
 ## Categories
 

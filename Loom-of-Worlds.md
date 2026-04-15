@@ -74,7 +74,15 @@ Shuttles are gated by completed Woven Patterns and cost resources to build:
 | T2 | 8 patterns complete | 150 of input resource |
 | T3 | 15 patterns complete | 100 of input resource |
 
-The maximum number of Shuttles you can have equals the number of completed Woven Patterns (up to 28).
+The maximum number of Shuttles you can have is **5**, unlocked progressively as you complete Woven Patterns:
+
+| Patterns Completed | Shuttle Slots |
+|-------------------|---------------|
+| 1-3 | 1 |
+| 4-7 | 2 |
+| 8-11 | 3 |
+| 12-14 | 4 |
+| 15+ | 5 (maximum) |
 
 New Shuttles have a short construction period before they become operational.
 
@@ -162,7 +170,7 @@ Completing patterns unlocks more Shuttle capacity and higher Shuttle tiers, crea
 
 ### How Patterns Work
 
-Each pattern requires you to sustain specific resource production rates for a set duration. Requirements complete independently -- you do not need to sustain all resources simultaneously. Progress never decays; it simply pauses when a rate drops below the required threshold.
+Each pattern requires you to sustain specific resource production rates for a set duration. All requirements must be met **simultaneously** -- if even one resource rate drops below its threshold, no requirement timers advance and the entire pattern is paused until all rates recover. Progress never decays; it simply pauses when any rate drops below its required threshold.
 
 ## Ascension Gates
 
@@ -189,13 +197,20 @@ Completing Woven Patterns unlocks **Loom Zones** -- five new chapters of zone co
 
 ## WR-to-PR Generation
 
-When all 28 Woven Patterns are complete, the Loom begins converting your **Weave Rate (WR)** into [[Prestige]] Ranks per day. The conversion uses tiered brackets:
+When all 28 Woven Patterns are complete, the Loom begins converting your **Weave Rate (WR)** into [[Prestige]] Ranks per hour using a self-multiplying formula:
 
-| WR/hr Bracket | PR per WR/hr per Day |
-|---------------|----------------------|
-| 0-10 | 5 |
-| 10-25 | 10 |
-| 25+ | 15 |
+**`PR/hr = WR × (1 + WR/100)`**
+
+This formula starts at roughly 1:1 at low rates and scales superlinearly as your WR increases:
+
+| WR/hr | PR/hr | Multiplier |
+|-------|-------|-----------|
+| 1 | ~1 | 1.01× |
+| 10 | ~11 | 1.10× |
+| 50 | ~75 | 1.50× |
+| 131 | ~303 | 2.31× |
+
+The more efficiently you produce, the faster your multiplier grows — so a well-optimized Loom snowballs into massive passive PR income over time.
 
 This gives the Loom a powerful endgame purpose: a fully optimized production network generates passive PR income indefinitely.
 
