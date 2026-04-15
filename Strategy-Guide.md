@@ -408,7 +408,7 @@ Loom zones scale even more aggressively than fracture zones. Each Ascension leve
 - [ ] Ascension X purchased (29,745 total PR across I-X)
 - [ ] All Loom zones (Z31-50) cleared
 - [ ] Final Weave (Z47-50) conquered with 324x power
-- [ ] All 232 [[Achievements]] unlocked
+- [ ] All 240 [[Achievements]] unlocked
 - [ ] "The Absolute" title equipped
 
 ---
@@ -433,7 +433,7 @@ Loom zones scale even more aggressively than fracture zones. Each Ascension leve
 ### Achievement Hunting
 - Press **A** to open the achievement browser anytime.
 - Achievements span 9 categories: Combat, Level, Prestige, Progression, Challenges, Exploration, Deep, Loom, and Stats.
-- There are 232 achievements total, including 19 fracture zone completions, 10 Ascension milestones, 7 Loom milestones, and 6 Power Core milestones.
+- There are 240 achievements total, including 19 fracture zone completions, 10 Ascension milestones, 7 Loom milestones, and 6 Power Core milestones.
 - Some achievements are progression gates (like TheStormbreaker for Zone 10).
 
 ---
