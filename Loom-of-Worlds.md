@@ -192,15 +192,20 @@ Completing Woven Patterns unlocks **Loom Zones** -- five new chapters of zone co
 
 ## WR-to-PR Generation
 
-When all 28 Woven Patterns are complete, the Loom begins converting your **Weave Rate (WR)** into [[Prestige]] Ranks per day. The conversion uses tiered brackets:
+When all 28 Woven Patterns are complete, the Loom begins converting your **Weave Rate (WR)** into [[Prestige]] Ranks per hour. The conversion uses a self-multiplying formula:
 
-| WR/hr Bracket | PR per WR/hr per Day |
-|---------------|----------------------|
-| 0-10 | 5 |
-| 10-25 | 10 |
-| 25+ | 15 |
+> **PR/hr = WR/hr × (1 + WR/hr ÷ 100)**
 
-This gives the Loom a powerful endgame purpose: a fully optimized production network generates passive PR income indefinitely.
+Higher weave rates yield disproportionately more PR -- the multiplier grows with your WR. Some reference values:
+
+| WR/hr | Multiplier | PR/hr |
+|-------|-----------|-------|
+| 10 | 1.10x | 11 |
+| 50 | 1.50x | 75 |
+| 100 | 2.00x | 200 |
+| 131 | 2.31x | 303 |
+
+This gives the Loom a powerful endgame purpose: a fully optimized production network generates passive PR income that scales with your investment.
 
 ## Graph View
 

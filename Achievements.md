@@ -1,6 +1,6 @@
 # Achievements
 
-Achievements are account-level milestones that track your progress across every aspect of Quest. There are **232 achievements** that persist across all characters and prestige resets, serving as a permanent record of everything you've accomplished.
+Achievements are account-level milestones that track your progress across every aspect of Quest. There are **240 achievements** that persist across all characters and prestige resets, serving as a permanent record of everything you've accomplished.
 
 ## Categories
 
@@ -76,9 +76,9 @@ Track zone completions and key milestones.
 | Scar Mender | Zone 30: The Origin Wound | Ch.6: The Origin Wound |
 
 ### Challenges
-Track wins across all 12 challenge types and 4 difficulty levels.
+Track wins across all 14 challenge types and 4 difficulty levels.
 
-Each challenge type has 4 achievements (one per difficulty: Novice, Apprentice, Journeyman, Master) for winning at that difficulty level. This covers all 12 challenge types: Chess, Go, Nine Men's Morris, Gomoku, Minesweeper, Rune Deciphering, Snake, Skyward Gauntlet, Containment Breach, Sigil Surge, Sigil Matrix (Sudoku), and Shard Fusion.
+Each challenge type has 4 achievements (one per difficulty: Novice, Apprentice, Journeyman, Master) for winning at that difficulty level. This covers Chess, Go, Nine Men's Morris, Gomoku, Minesweeper, Rune Deciphering, Snake, Skyward Gauntlet, Containment Breach, Sigil Surge, Sigil Matrix, Shard Fusion, Runic Lights, and Vault Warden.
 
 | Achievement | Requirement |
 |------------|-------------|

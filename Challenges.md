@@ -21,7 +21,7 @@ Every challenge comes in four difficulty tiers. Higher difficulty means tougher 
 
 ## Challenge Types
 
-Quest features 12 different challenge minigames, split between strategy games, puzzles, and action games.
+Quest features 14 different challenge minigames, split between strategy games, puzzles, and action games.
 
 ### Strategy Games
 
@@ -38,8 +38,10 @@ Quest features 12 different challenge minigames, split between strategy games, p
 |-----------|------|-------------|
 | **Trap Detection** (Minesweeper) | 9x9 to 20x16 | Classic mine-clearing logic puzzle with 4 grid sizes |
 | **Rune Deciphering** | 4-6 slots | Mastermind-style deduction -- guess the hidden rune sequence |
-| **Sigil Matrix** (Sudoku) | 9x9 | Classic Sudoku -- fill the grid so each row, column, and 3x3 box contains 1-9 |
-| **Shard Fusion** (2048) | 4x4 | Merge tiles by sliding them, reaching the target value to win |
+| **Sigil Matrix** (Sudoku) | 9x9 | Classic Sudoku -- fill every row, column, and 3x3 box with all 9 rune symbols |
+| **Shard Fusion** | 4x4 | 2048-style tile merging -- slide and combine shards to reach the target value |
+| **Runic Lights** | 3x3 to 6x6 | Lights Out puzzle -- toggle runes to extinguish all lights (toggling flips neighbors too) |
+| **Vault Warden** | Variable | Sokoban-style puzzle -- push crates onto goal positions. Plan carefully; crates can't be pulled |
 
 ### Action Games
 
@@ -60,7 +62,7 @@ All challenges use similar controls:
 - **Esc** (press twice) -- Confirms forfeit (counts as a loss)
 - Any other key during forfeit prompt cancels it
 
-Action games (Snake, Skyward Gauntlet, Containment Breach, Sigil Surge) run at ~60 FPS with real-time input. Sigil Matrix and Shard Fusion are turn-based puzzles with no time pressure.
+Action games (Snake, Skyward Gauntlet, Containment Breach, Sigil Surge) run at ~60 FPS with real-time input. Puzzle games (Minesweeper, Rune Deciphering, Sigil Matrix, Shard Fusion, Runic Lights, Vault Warden) are turn-based.
 
 ## Rewards
 
@@ -82,6 +84,8 @@ Rewards vary by challenge type and difficulty:
 | JezzBall | 500 | 1,200 | 2,500 | 4,000 |
 | Sigil Surge | 500 | 1,200 | 2,500 | 4,000 |
 | Sigil Matrix | 400 | 1,200 | 3,000 | 6,000 |
+| Runic Lights | 400 | 1,200 | 3,000 | 6,000 |
+| Vault Warden | 400 | 1,200 | 3,000 | 6,000 |
 | Rune | 300 | 800 | 1,500 | 4,000 |
 | Snake | 300 | 800 | 1,500 | 4,000 |
 
@@ -93,10 +97,12 @@ Longer strategy games (Chess, Go) give the most Stormglass. Many challenges also
 | Go | +1-5 PR at all difficulties |
 | Gomoku | +1 PR at Journeyman, +2 PR at Master |
 | Shard Fusion | +1 PR at Journeyman, +2 PR at Master |
-| Sigil Matrix | +1 PR at Journeyman, +2 PR at Master |
 | Flappy Bird | +1 PR at Journeyman, +2 PR + 1 Fish Rank at Master |
 | JezzBall | +1 PR at Journeyman, +2 PR at Master |
 | Sigil Surge | +1 PR at Journeyman, +2 PR + 1 Fish Rank at Master |
+| Sigil Matrix | +1 PR at Journeyman, +2 PR at Master |
+| Runic Lights | +1 PR at Journeyman, +2 PR at Master |
+| Vault Warden | +1 PR at Journeyman, +2 PR at Master |
 | Minesweeper | +1 PR at Master |
 | Snake | +1 PR at Master |
 | Rune | +1 Fish Rank at Journeyman, +1 PR + 2 Fish Ranks at Master |
@@ -110,17 +116,19 @@ Not all challenges appear with equal frequency. Quick games show up more often, 
 
 | Challenge | Relative Frequency |
 |-----------|-------------------|
-| Rune Deciphering | Most common (~14%) |
-| Trap Detection | Very common (~13%) |
-| Serpent's Path | Common (~10%) |
-| Skyward Gauntlet | Common (~9%) |
-| Sigil Surge | Common (~9%) |
-| Shard Fusion | Common (~9%) |
-| Containment Breach | Moderate (~8%) |
-| Sigil Matrix | Moderate (~8%) |
-| Gomoku | Occasional (~7%) |
-| Nine Men's Morris | Uncommon (~6%) |
-| Chess | Rare (~4%) |
+| Rune Deciphering | Most common (~12%) |
+| Trap Detection | Very common (~11%) |
+| Serpent's Path | Common (~9%) |
+| Skyward Gauntlet | Common (~8%) |
+| Sigil Surge | Common (~8%) |
+| Shard Fusion | Common (~8%) |
+| Runic Lights | Common (~8%) |
+| Containment Breach | Moderate (~7%) |
+| Sigil Matrix | Moderate (~7%) |
+| Vault Warden | Moderate (~7%) |
+| Gomoku | Occasional (~6%) |
+| Nine Men's Morris | Uncommon (~5%) |
+| Chess | Rare (~3%) |
 | Go | Rarest (~3%) |
 
 ## Challenge Details
@@ -156,10 +164,16 @@ Bouncing balls ricochet around a 34x22 grid. Build horizontal or vertical walls 
 A panel-matching action puzzle on a 6x12 grid. Swap adjacent rune panels to create matches of 3+ same-colored runes. Blocks rise from below on a timer (7000ms at Novice, 3000ms at Master). Create chain combos for bonus points. You lose a life when blocks reach the top. 3 lives, 5 rune colors.
 
 ### Sigil Matrix (Sudoku)
-Classic Sudoku on a 9x9 grid. Fill the board so every row, column, and 3x3 box contains digits 1-9 exactly once. Pre-filled cells are immutable; conflicting placements are highlighted in red. Difficulty controls the number of given cells (38-42 at Novice, 22-24 at Master). Win by completing the board correctly.
+Classic Sudoku on a 9x9 grid. Fill the board so every row, column, and 3x3 box contains each of the 9 rune symbols exactly once. Pre-filled cells are immutable; conflicting placements are highlighted. Supports pencil marks to track possibilities. Difficulty controls the number of given cells (38-42 at Novice, 22-24 at Master).
 
-### Shard Fusion (2048)
-A 2048-style tile merging puzzle on a 4x4 grid. Slide all tiles in one direction each turn; matching tiles merge into a higher value. New tiles spawn after each move. Reach the target value to win (512 at Novice, 4096 at Master). You lose when no more moves are possible.
+### Shard Fusion
+A 2048-style tile-merging puzzle on a 4x4 grid. Slide all tiles in one direction; tiles with matching values merge into one. New tiles spawn after each move. Reach the target value to win: 512 (Novice), 1024 (Apprentice), 2048 (Journeyman), 4096 (Master). You lose when no more moves are possible -- think ahead.
+
+### Runic Lights
+A Lights Out puzzle. The grid starts with some runes lit. Toggle a rune to flip it and all its orthogonal neighbors. Your goal is to extinguish every light. Grid size increases with difficulty (3x3 to 6x6), and you have a move limit (3x the par solution depth). Finding the shortest path requires working backwards from the solution.
+
+### Vault Warden
+A Sokoban-style puzzle. Navigate a dungeon vault and push crates onto their goal positions. Only pushes are allowed -- you can't pull. Think several moves ahead before committing; a misplaced crate can deadlock the puzzle. You have 5 restart attempts per session (pressing R resets the level). Harder difficulties use larger, more complex vaults.
 
 ## Tips
 
