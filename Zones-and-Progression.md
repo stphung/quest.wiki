@@ -36,26 +36,26 @@ Quest features 50 zones, each with multiple subzones, unique bosses, and increas
 | 28 | Echoing Abyss | 5 | P300 | Deep Layer 30 | 405-420 | The Eternal Reverberation |
 | 29 | Threshold of Silence | 5 | P300 | Deep Layer 30 | 420-435 | The Silent Warden |
 | 30 | The Origin Wound | 5 | P300 | Deep Layer 30 | 435+ | The First and Final |
-| 31 | Threadbare Wastes | 5 | P2,000 | Loom (Ch.7) | -- | The Threadbare |
-| 32 | Spindle Hollow | 5 | P2,000 | Loom (Ch.7) | -- | The Eternal Spindle |
-| 33 | The Weft Expanse | 5 | P2,000 | Loom (Ch.7) | -- | The Weft King |
-| 34 | Heart of the Thread Wilds | 5 | P2,000 | Loom (Ch.7) | -- | The Wild Heart |
-| 35 | Loom's Edge | 5 | P5,000 | Loom (Ch.8) | -- | Guardian of the Edge |
-| 36 | Shuttle Run | 5 | P5,000 | Loom (Ch.8) | -- | The Endless Shuttle |
-| 37 | The Pattern Gate | 5 | P5,000 | Loom (Ch.8) | -- | The Pattern Lord |
-| 38 | Heart of the Woven Frontier | 5 | P5,000 | Loom (Ch.8) | -- | Heart of the Frontier |
-| 39 | Frayed Reaches | 5 | P15,000 | Loom (Ch.9) | -- | The Frayed One |
-| 40 | The Loose Ends | 5 | P15,000 | Loom (Ch.9) | -- | The Loose End |
-| 41 | Tangle of Fates | 5 | P15,000 | Loom (Ch.9) | -- | The Fate Tangler |
-| 42 | Heart of the Unraveling | 5 | P15,000 | Loom (Ch.9) | -- | Heart of Unraveling |
-| 43 | The Blueprint Halls | 5 | P30,000 | Loom (Ch.10) | -- | The Grand Architect |
-| 44 | Architect's Loom | 5 | P30,000 | Loom (Ch.10) | -- | The Architect's Shadow |
-| 45 | Tapestry of Stars | 5 | P30,000 | Loom (Ch.10) | -- | The Pole Star |
-| 46 | Heart of the Grand Design | 5 | P30,000 | Loom (Ch.10) | -- | The Grand Designer |
-| 47 | The Last Shuttle | 5 | P50,000 | Loom (Ch.11) | -- | The Last Shuttle |
-| 48 | Reality's Seam | 5 | P50,000 | Loom (Ch.11) | -- | The Seam Keeper |
-| 49 | The World Loom | 5 | P50,000 | Loom (Ch.11) | -- | The World Weaver |
-| 50 | The Origin Thread | 5 | P50,000 | Loom (Ch.11) | -- | The Origin |
+| 31 | Threadbare Wastes | 5 | P2,000 | Loom (Ch.7) | 450-465 | The Threadbare |
+| 32 | Spindle Hollow | 5 | P2,000 | Loom (Ch.7) | 465-480 | The Eternal Spindle |
+| 33 | The Weft Expanse | 5 | P2,000 | Loom (Ch.7) | 480-495 | The Weft King |
+| 34 | Heart of the Thread Wilds | 5 | P2,000 | Loom (Ch.7) | 495-510 | The Wild Heart |
+| 35 | Loom's Edge | 5 | P5,000 | Loom (Ch.8) | 510-525 | Guardian of the Edge |
+| 36 | Shuttle Run | 5 | P5,000 | Loom (Ch.8) | 525-540 | The Endless Shuttle |
+| 37 | The Pattern Gate | 5 | P5,000 | Loom (Ch.8) | 540-555 | The Pattern Lord |
+| 38 | Heart of the Woven Frontier | 5 | P5,000 | Loom (Ch.8) | 555-570 | Heart of the Frontier |
+| 39 | Frayed Reaches | 5 | P15,000 | Loom (Ch.9) | 570-585 | The Frayed One |
+| 40 | The Loose Ends | 5 | P15,000 | Loom (Ch.9) | 585-600 | The Loose End |
+| 41 | Tangle of Fates | 5 | P15,000 | Loom (Ch.9) | 600-615 | The Fate Tangler |
+| 42 | Heart of the Unraveling | 5 | P15,000 | Loom (Ch.9) | 615-630 | Heart of Unraveling |
+| 43 | The Blueprint Halls | 5 | P30,000 | Loom (Ch.10) | 630-645 | The Grand Architect |
+| 44 | Architect's Loom | 5 | P30,000 | Loom (Ch.10) | 645-660 | The Architect's Shadow |
+| 45 | Tapestry of Stars | 5 | P30,000 | Loom (Ch.10) | 660-675 | The Pole Star |
+| 46 | Heart of the Grand Design | 5 | P30,000 | Loom (Ch.10) | 675-690 | The Grand Designer |
+| 47 | The Last Shuttle | 5 | P50,000 | Loom (Ch.11) | 690-705 | The Last Shuttle |
+| 48 | Reality's Seam | 5 | P50,000 | Loom (Ch.11) | 705-720 | The Seam Keeper |
+| 49 | The World Loom | 5 | P50,000 | Loom (Ch.11) | 720-735 | The World Weaver |
+| 50 | The Origin Thread | 5 | P50,000 | Loom (Ch.11) | 735+ | The Origin |
 
 ## Zone Tiers
 
@@ -326,7 +326,7 @@ Loom zones use **triple-gating** -- you need sufficient [[Loom of Worlds]] patte
 
 **The World Loom (Zone 49)** -- 5 subzones. The loom upon which reality itself was woven, still turning.
 
-**The Origin Thread (Zone 50)** -- 5 subzones. The very first thread. The one that started everything. This is the final cap zone -- it cycles infinitely. Completing Zone 50 earns the **Master Weaver** achievement and the "Master Weaver" title.
+**The Origin Thread (Zone 50)** -- 5 subzones. The very first thread. The one that started everything. This is the final cap zone -- it cycles infinitely. There's no achievement tied to defeating Zone 50 itself; the Loom's capstone achievement, **Loom Perfected**, is earned by completing all 28 Woven Patterns instead.
 
 ### Loom Zone Cycling
 

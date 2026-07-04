@@ -51,6 +51,19 @@ Track zone completions and key milestones.
 | Storm's End | Defeat Zone 10's final boss |
 | Beyond Infinity | Complete a cycle of The Expanse (Zone 11) |
 
+**Soulforge Enhancement:**
+
+| Achievement | Requirement |
+|------------|-------------|
+| Soulforge Discovered | Find the Soulforge |
+| Apprentice Smith | Enhance any slot to +1 |
+| Fully Tempered | Enhance all slots to +4 |
+| Journeyman Smith | Enhance any slot to +5 |
+| Soulforge Adept / Savant / Master / Grandmaster | Enhance to +6, +7, +8, +9 |
+| Soulforge Ascendant | Enhance any slot to +10 |
+| Soul Convergence | Enhance all slots to +7 |
+| Persistent Hammering | Perform 100 total enhancement attempts |
+
 **Fracture Zone Completions (Zones 12-30):**
 
 | Achievement | Zone | Chapter |
@@ -111,19 +124,6 @@ Track discoveries and progression in side systems.
 | Haven Discovered | Find your Haven |
 | Haven Builder I-II | Build Haven room milestones |
 | Haven Architect | Build all Haven rooms |
-
-### Exploration (Soulforge)
-
-| Achievement | Requirement |
-|------------|-------------|
-| Soulforge Discovered | Find the Soulforge |
-| Apprentice Smith | Enhance any slot to +1 |
-| Fully Tempered | Enhance all slots to +4 |
-| Journeyman Smith | Enhance any slot to +5 |
-| Soulforge Adept / Savant / Master / Grandmaster | Enhance to +6, +7, +8, +9 |
-| Soulforge Ascendant | Enhance any slot to +10 |
-| Soul Convergence | Enhance all slots to +7 |
-| Persistent Hammering | Perform 100 total enhancement attempts |
 
 ### The Deep
 
@@ -262,11 +262,11 @@ Every achievement has a point value based on its difficulty tier. Your total ach
 |------|--------|---------|
 | Trivial | 5 | First kills, basic discoveries |
 | Easy | 10 | Early milestones (Level 10, Slayer I) |
-| Medium | 25 | Mid-game milestones (Zone completions, Journeyman wins, Ascension I) |
-| Hard | 50 | Challenging milestones (Master difficulty wins, P25, Ascension II-III) |
-| Very Hard | 100 | Endgame goals (P50, Soulforge Ascendant, Ascension IV-V, fracture zone completions) |
-| Elite | 250 | Prestigious feats (Storm Leviathan, P100, 1B kills, Ascension VI, Maw Closer) |
-| Pinnacle | 500 | Ultimate achievements (Gateway opened, 10M bosses, Scar Mender) |
+| Medium | 25 | Mid-game milestones (Zone completions, Apprentice wins, Ascension I) |
+| Hard | 50 | Challenging milestones (Journeyman wins, P25, Ascension II-III) |
+| Very Hard | 100 | Endgame goals (P50, Soulforge Ascendant, Ascension IV-V, fracture zone completions, most Master difficulty wins) |
+| Elite | 250 | Prestigious feats (Storm Leviathan, Ascension VI, Maw Closer, Chess/Go Master wins) |
+| Pinnacle | 500 | Ultimate achievements (Gateway opened, 10M bosses, Scar Mender, P100, 1B kills) |
 
 Your score is displayed in the browser title bar, the unlock modal, the achievement detail panel, and the Stats view.
 

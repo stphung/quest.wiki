@@ -135,10 +135,6 @@ Your effective XP gain is modified by several sources:
 
 These all stack, so at high prestige with good WIS/CHA and Haven bonuses, you can earn XP many times faster than a fresh character.
 
-## Boss Enrage Timer
-
-Bosses have a **60-second enrage timer**. If you haven't defeated a boss within 60 seconds, the boss enrages and **instantly kills your hero**. This prevents infinite stalemate situations where your hero and the boss trade blows indefinitely. If you're hitting the enrage timer regularly, you likely need more prestige ranks or better gear before attempting that boss.
-
 ## Death
 
 When your hero dies:

@@ -85,7 +85,7 @@ Your first two zones (Meadow and Dark Forest) are available from the start. Late
 | Volcanic Wastes, Frozen Tundra | Prestige 10 |
 | Crystal Caverns, Sunken Kingdom | Prestige 15 |
 | Floating Isles, Storm Citadel | Prestige 20 |
-| The Expanse (infinite endgame) | Complete Zone 10 |
+| The Expanse (infinite endgame) | Complete Zone 10 and Prestige 25 |
 
 See [[Zones and Progression]] for the full zone list with subzones and bosses.
 

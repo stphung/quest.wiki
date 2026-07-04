@@ -190,6 +190,8 @@ Tabs cycle through: Layers, Active, Deploy, Roster, Recruit.
 | Key | Action |
 |-----|--------|
 | **Up / Down** | Navigate mercenary list |
+| **P** | Promote the selected mercenary (requires enough completed missions, guild rank, and Warband Marks) |
+| **G** | Upgrade your guild rank (spends Warband Marks) |
 
 **Recruit Tab:**
 
@@ -555,6 +557,7 @@ Items and fish are color-coded by rarity throughout the UI:
 | Rare | Yellow |
 | Epic | Magenta |
 | Legendary | Light Red |
+| God | Gold |
 
 ---
 
