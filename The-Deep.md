@@ -118,10 +118,9 @@ Several factors reduce mission duration:
 | Familiarity: Mapped | -15% |
 | Familiarity: Familiar | -30% |
 | Familiarity: Mastered | -45% |
-| Saboteur in squad | -10% (or -15% at level 10+) |
-| Overpowered squad (>150% required power) | -10% |
+| Bridge (per bridged layer below) | -2% each, capped at -30% |
 
-These stack multiplicatively. An Outpost + Mastered familiarity + Saboteur can cut mission time nearly in half. Minimum mission duration is 30 minutes.
+These stack multiplicatively. An Outpost + Mastered familiarity + deep bridging can cut mission time by more than half. The Gateway Expedition is the lone exception -- it's always exactly 3 days and ignores every reduction.
 
 ## Layer Tiers
 
@@ -300,8 +299,8 @@ At Layer 30, a special one-time mission becomes available: the **Gateway Expedit
 - **Deeper layers yield more marks.** Push as deep as you can to maximize income.
 
 ### Advanced Tips
-- **Saboteurs are secret MVPs.** The -10% to -15% duration reduction applies to every mission they join.
-- **Stack duration modifiers.** Outpost + high familiarity + Saboteur + overpower bonus can cut missions below 30 minutes (the floor).
+- **Build Bridges on cleared shallow layers.** Each bridged layer below your target shaves another -2% off mission duration (up to -30%), and the benefit is permanent across prestiges.
+- **Stack duration modifiers.** Outpost + high familiarity + bridged layers compound multiplicatively, dramatically shortening deep missions.
 - **Check-in events are optional but rewarding.** The risky choices can save hours on long missions if you have the right archetype.
 - **The Void scales infinitely.** There's always another layer. Don't feel obligated to push past your comfort zone.
 
