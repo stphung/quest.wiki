@@ -69,9 +69,11 @@ Max merc level is 20. A level 10 Vanguard will have roughly triple the stats of 
 
 Risky missions (Recon, Expedition, Breakthrough) can injure your mercs. Injured mercs can't go on missions until they recover:
 
-- **Light injury** -- Recovers after a few missions
-- **Moderate injury** -- Longer recovery
-- **Severe injury** -- Extended recovery period
+- **Light injury** -- 4-8 hours to recover
+- **Moderate injury** -- 8-12 hours to recover
+- **Severe injury** -- 12-16 hours to recover
+
+Recovery is wall-clock time, not mission count -- an injured mercenary heals whether or not you send others on missions, and even while you're offline.
 
 In the worst case, a merc can be **permanently lost**. Medics in the squad reduce injury severity and help prevent losses.
 

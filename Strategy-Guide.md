@@ -254,7 +254,7 @@ The optimal Soulforge strategy at this stage:
 3. **Push armor to +5 or +6 via Soul Tithe** -- survivability
 4. **Other slots to +5 as budget allows**
 
-Past +7, success rates are brutal (30%/20%/10%) with no Soul Tithe option. Only push to +10 if you have dozens of spare prestige ranks and patience.
+Past +7, success rates are brutal (30%/20%/10%), but Soul Tithe still covers them at a much steeper price: 25 PR for +8, 85 PR for +9, and 750 PR for +10. Only push to +10 via Soul Tithe if you have hundreds of spare prestige ranks to burn, or gamble on the raw odds if you don't.
 
 > **Pro Tip:** The +10 enhancement gives a 2.50x stat multiplier -- more than double +4's 1.20x. It's incredibly powerful but the road there is paved with failed attempts.
 

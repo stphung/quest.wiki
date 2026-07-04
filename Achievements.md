@@ -261,12 +261,12 @@ Every achievement has a point value based on its difficulty tier. Your total ach
 | Tier | Points | Examples |
 |------|--------|---------|
 | Trivial | 5 | First kills, basic discoveries |
-| Easy | 10 | Early milestones (Level 10, Slayer I) |
+| Easy | 10 | Early milestones (Level 50, Slayer III) |
 | Medium | 25 | Mid-game milestones (Zone completions, Apprentice wins, Ascension I) |
 | Hard | 50 | Challenging milestones (Journeyman wins, P25, Ascension II-III) |
-| Very Hard | 100 | Endgame goals (P50, Soulforge Ascendant, Ascension IV-V, fracture zone completions, most Master difficulty wins) |
+| Very Hard | 100 | Endgame goals (P50, Soulforge Savant/Master, Ascension IV-V, fracture zone completions, most Master difficulty wins) |
 | Elite | 250 | Prestigious feats (Storm Leviathan, Ascension VI, Maw Closer, Chess/Go Master wins) |
-| Pinnacle | 500 | Ultimate achievements (Gateway opened, 10M bosses, Scar Mender, P100, 1B kills) |
+| Pinnacle | 500 | Ultimate achievements (Gateway opened, 10M bosses, Scar Mender, P100, 1B kills, Soulforge Ascendant) |
 
 Your score is displayed in the browser title bar, the unlock modal, the achievement detail panel, and the Stats view.
 

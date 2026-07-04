@@ -95,7 +95,7 @@ Opened with **S** from the main game screen.
 
 | Key | Action |
 |-----|--------|
-| **Left / Right** | Toggle Soul Tithe (for +5/+6/+7 only) |
+| **Left / Right** | Toggle Soul Tithe (for +5 through +10) |
 | **Enter** | Confirm enhancement attempt |
 | **Esc** | Cancel |
 
