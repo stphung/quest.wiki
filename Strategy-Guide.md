@@ -185,7 +185,7 @@ Beyond +4, the **Soul Tithe** option lets you pay more prestige ranks for guaran
 
 When you defeat **The Endless** (the Zone 11 cycle boss) for the first time at P15+, you unlock **[[The Deep]]** -- a mercenary expedition system where you recruit squads of mercenaries and send them on multi-hour missions into a vast underground labyrinth. This is a guaranteed trigger, not a random discovery. Press **D** to open The Deep overlay once discovered.
 
-The Deep runs on **real-time wall-clock time** -- missions take 2 to 24 hours and progress even while the game is closed. This gives you something meaningful to manage between prestige cycles.
+The Deep runs on **real-time wall-clock time** -- missions take 1 to 40 hours depending on layer and mission type (the one-time Gateway Expedition at Layer 30 is a fixed 72 hours), and progress even while the game is closed. This gives you something meaningful to manage between prestige cycles.
 
 **Getting started with The Deep:**
 - You start as **Freelancers** (Guild Rank 1) with 3 starter mercenaries and 1 concurrent mission slot
