@@ -403,6 +403,26 @@ Real-time game at ~60 FPS. Build walls to contain bouncing balls. Capture enough
 | **Arrow Keys** | Slide all tiles in that direction |
 | **Esc** | Forfeit |
 
+### Runic Lights (Lights Out)
+
+| Key | Action |
+|-----|--------|
+| **Arrow Keys** | Move cursor on the grid |
+| **Space** | Toggle the selected cell (flips it and its orthogonal neighbors) |
+| **Esc** | Forfeit |
+
+Turn **all** the lights off to win. The grid grows with difficulty (3x3 Novice up to 6x6 Master), and you must solve it within a move limit (3x the puzzle's par).
+
+### Vault Warden (Crate Pushing)
+
+| Key | Action |
+|-----|--------|
+| **Arrow Keys** | Move the warden (walk, or push a crate ahead of you) |
+| **R** | Restart the level from scratch (uses one attempt) |
+| **Esc** | Forfeit |
+
+Push every crate onto a goal square to crack the vault. Crates can only be pushed (never pulled), so mind the corners -- a crate shoved into a dead end is stuck. You get **5 restart attempts** to untangle a bad position; run out and the run is lost.
+
 ---
 
 ## Time Vault

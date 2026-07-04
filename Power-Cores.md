@@ -42,16 +42,16 @@ Power Core state persists across prestige:
 
 ## Achievements
 
-Each Power Core unlock has a corresponding achievement in the Progression category:
+Each Power Core unlock has a corresponding achievement, categorized under **[[The Deep]]**:
 
 | Achievement | Requirement | Points |
 |------------|-------------|--------|
-| Power Core I | Unlock Core I (Deep Layer 3) | 25 |
-| Power Core II | Unlock Core II (Deep Layer 7) | 50 |
+| Power Core I | Unlock Core I (Deep Layer 3) | 10 |
+| Power Core II | Unlock Core II (Deep Layer 7) | 25 |
 | Power Core III | Unlock Core III (Deep Layer 12) | 50 |
 | Power Core IV | Unlock Core IV (Deep Layer 18) | 100 |
-| Power Core V | Unlock Core V (Deep Layer 25) | 100 |
-| Power Core VI | Unlock Core VI (Deep Layer 30) | 250 |
+| Power Core V | Unlock Core V (Deep Layer 25) | 250 |
+| Power Core VI | Unlock Core VI (Deep Layer 30) | 500 |
 
 ## Strategy
 

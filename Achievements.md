@@ -168,6 +168,19 @@ Track your progress through [[The Deep]] mercenary expedition system.
 | The Cost of War | Lose a mercenary in The Deep |
 | The Gate Opens | Open the Gateway beneath the world |
 
+**Power Cores:**
+
+Unlock passive PR generators at Deep layer milestones. See [[Power-Cores]] for details.
+
+| Achievement | Points | Requirement |
+|------------|--------|-------------|
+| Power Core I | 10 | Unlock the 1st Power Core (Deep Layer 3) |
+| Power Core II | 25 | Unlock the 2nd Power Core (Deep Layer 7) |
+| Power Core III | 50 | Unlock the 3rd Power Core (Deep Layer 12) |
+| Power Core IV | 100 | Unlock the 4th Power Core (Deep Layer 18) |
+| Power Core V | 250 | Unlock the 5th Power Core (Deep Layer 25) |
+| Power Core VI | 500 | Unlock the 6th Power Core (Deep Layer 30) |
+
 ### Loom
 
 Track your progress through the [[Loom of Worlds]] resource production chain system.

@@ -4,7 +4,7 @@ The Loom of Worlds is an endgame resource production and crafting system where y
 
 ## Discovery
 
-The Loom of Worlds is discovered when you **open the Gateway** at Layer 30 of [[The Deep]]. The Gateway Expedition is a 48-hour high-risk mission that represents the deepest point in The Deep. Once the Gateway is opened, the Loom becomes available.
+The Loom of Worlds is discovered when you **open the Gateway** at Layer 30 of [[The Deep]]. The Gateway Expedition is a 72-hour high-risk mission that represents the deepest point in The Deep. Once the Gateway is opened, the Loom becomes available.
 
 Press **L** from the main game screen to open the Loom overlay.
 
@@ -39,7 +39,7 @@ Only one Extractor (Ember Spindle) starts unlocked. The other 5 unlock as neighb
 
 ### Extractor Upgrades
 
-Upgrading an Extractor increases its production rate but triggers a **lockout period**: the Extractor produces nothing for `level x 2 hours` (upgrading to level 2 = 2h lockout, level 3 = 4h, etc.). Additionally, 50% of the Extractor's buffer is consumed when the upgrade begins. Maximum level is 20.
+Upgrading an Extractor increases its production rate but triggers a **lockout period**: the Extractor produces nothing for `level x 2 hours` (upgrading to level 2 = 2h lockout, level 3 = 4h, etc.). Additionally, 50% of the Extractor's buffer capacity is consumed when the upgrade begins. Maximum level is 20.
 
 ## Resources
 
@@ -116,9 +116,9 @@ If a Shuttle's output buffer is full or its inputs cannot be sourced, the Shuttl
 
 ## Woven Patterns
 
-Woven Patterns are the Loom's progression milestones. There are **28 patterns** organized into three arcs:
+Woven Patterns are the Loom's progression milestones. There are **28 patterns** organized into three arcs. Beyond those, a 29th pattern -- **The Eternal Weave** -- awaits: an endgame resource sink that never completes, so it isn't counted among the 28 completable patterns and simply keeps hungry weavers busy forever.
 
-### Teaching Arc (Patterns 1-8)
+### Chapter I: The Awakening (Patterns 1-8)
 
 Early patterns that teach the basics of production chains:
 
@@ -131,7 +131,7 @@ Early patterns that teach the basics of production chains:
 7. **The Catalyst** -- First reaction product required
 8. **Echo of Flame** -- Complex base resource combinations
 
-### Mastery Arc (Patterns 9-16)
+### Chapter II: The Deepening (Patterns 9-16)
 
 Intermediate patterns that require refined resources and efficient networks:
 
@@ -144,7 +144,7 @@ Intermediate patterns that require refined resources and efficient networks:
 15. **Pressure Test** -- High-volume confluence production
 16. **Three Confluences** -- All three confluence resources
 
-### Endgame Arc (Patterns 17-28)
+### Chapter III: The Unraveling (Patterns 17-28)
 
 Advanced patterns that demand mastery of the full production chain:
 

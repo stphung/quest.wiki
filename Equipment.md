@@ -18,18 +18,18 @@ All slots can roll any combination of attributes and affixes. The descriptions a
 
 ## Item Rarity
 
-Items come in 6 rarity tiers, each with more attribute bonuses and affixes than the last:
+Items come in 6 rarity tiers, each with stronger attribute values and more affixes than the last:
 
-| Rarity | Attribute Rolls | Affixes | Notes |
-|--------|----------------|---------|-------|
-| Common | 1 attribute | 0 | Basic stat stick |
-| Magic | 1-2 attributes | 1 | One special property |
-| Rare | 2-3 attributes | 2-3 | Solid all-around |
-| Epic | 3-4 attributes | 3-4 | Multiple strong bonuses |
-| Legendary | 4-6 attributes | 4-5 | Best possible gear |
+| Rarity | Base Attr Value (ilvl 10) | Affixes | Notes |
+|--------|---------------------------|---------|-------|
+| Common | 1 | 0 | Basic stat stick |
+| Magic | 1-2 | 1 | One special property |
+| Rare | 2-3 | 2-3 | Solid all-around |
+| Epic | 3-4 | 3-4 | Multiple strong bonuses |
+| Legendary | 4-6 | 4-5 | Best possible gear |
 | God | Fixed | Fixed | Unique endgame items with passives |
 
-Higher rarity items have more bonus points distributed across their attributes and stronger affix values.
+**Note:** Every item rolls **1-3 attributes regardless of rarity** -- rarity does not change *how many* attributes you get. What scales with rarity is the **base value** of each attribute (shown above, measured at ilvl 10 and then multiplied by the item's ilvl and quality tier) plus the number of affixes. So a Legendary isn't stronger because it has more stats -- it's stronger because each of its stats (and affixes) hits much harder.
 
 ## Item Tier (Quality)
 

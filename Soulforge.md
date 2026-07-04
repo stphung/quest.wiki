@@ -23,9 +23,9 @@ The Soulforge enhances your equipment **slots**, not individual items. Each of t
 | +5 | 70% | 2 | 4 PR (100%) | -1 level | 1.30x |
 | +6 | 55% | 3 | 6 PR (100%) | -1 level | 1.40x |
 | +7 | 40% | 3 | 8 PR (100%) | -1 level | 1.55x |
-| +8 | 30% | 4 | -- | -1 level | 1.75x |
-| +9 | 20% | 4 | -- | -1 level | 2.00x |
-| +10 | 10% | 5 | -- | -2 levels | 2.50x |
+| +8 | 30% | 4 | 25 PR (100%) | -1 level | 1.75x |
+| +9 | 20% | 4 | 85 PR (100%) | -1 level | 2.00x |
+| +10 | 10% | 5 | 750 PR (100%) | -2 levels | 2.50x |
 
 **Key points:**
 - Levels +1 through +4 are **guaranteed successes** with no risk
@@ -37,15 +37,18 @@ The Soulforge enhances your equipment **slots**, not individual items. Each of t
 
 ### Soul Tithe
 
-For enhancement levels **+5, +6, and +7**, you can choose the **Soul Tithe** option on the confirmation screen. Soul Tithe guarantees 100% success by paying a higher prestige rank cost:
+For enhancement levels **+5 and above**, you can choose the **Soul Tithe** option on the confirmation screen. Soul Tithe guarantees 100% success by paying a higher prestige rank cost:
 
 | Level | Standard | Soul Tithe |
 |-------|----------|-----------|
 | +5 | 2 PR (70% chance) | 4 PR (100% guaranteed) |
 | +6 | 3 PR (55% chance) | 6 PR (100% guaranteed) |
 | +7 | 3 PR (40% chance) | 8 PR (100% guaranteed) |
+| +8 | 4 PR (30% chance) | 25 PR (100% guaranteed) |
+| +9 | 4 PR (20% chance) | 85 PR (100% guaranteed) |
+| +10 | 5 PR (10% chance) | 750 PR (100% guaranteed) |
 
-Soul Tithe is not available for +1 through +4 (already 100%) or +8 through +10 (no guaranteed path).
+Soul Tithe is not available for +1 through +4 (already 100% success). For +5 through +10 you can pay Soul Tithe for a guaranteed success -- but the cost climbs steeply (750 PR at +10).
 
 Toggle between standard and Soul Tithe with the **Left/Right arrow keys** on the confirmation screen.
 
@@ -54,8 +57,8 @@ Toggle between standard and Soul Tithe with the **Left/Right arrow keys** on the
 The safe zone (+1 to +4) gives you a solid 1.20x multiplier with zero risk. Beyond that, you can choose your approach:
 
 - **+5 to +7** (70-40% success, or Soul Tithe for guaranteed): Moderate risk with a safety net. Soul Tithe is recommended for +7 where the 40% success rate makes standard attempts expensive on average.
-- **+8 to +9** (30-20% success): High risk, no safety net. Expect multiple failures and significant prestige rank investment.
-- **+10** (10% success, -2 on failure): The ultimate gamble. Achieving +10 on even one slot is a major accomplishment.
+- **+8 to +9** (30-20% success): High risk. A guaranteed Soul Tithe path exists (25 PR at +8, 85 PR at +9), but gambling the standard attempt is far cheaper if luck holds. Expect multiple failures if you roll the dice.
+- **+10** (10% success, -2 on failure): The ultimate push. You can guarantee it with Soul Tithe for a hefty 750 PR, or gamble the 10% standard attempt. Either way, achieving +10 on even one slot is a major accomplishment.
 
 ## Color Tiers
 
@@ -92,7 +95,7 @@ Push to +5, +6, or +7 using **Soul Tithe** for guaranteed success. This eliminat
 The Soul Tithe path to +7 costs 18 PR per slot (4+6+8 for +5/+6/+7) plus 4 PR for +1 through +4, totaling 22 PR with zero risk of failure.
 
 ### High-Risk Enhancement
-Going for +8, +9, or +10 requires patience and a large prestige rank stockpile. Each failure costs prestige ranks AND drops your level, so you may need many attempts. The payoff at +10 (2.50x multiplier) is enormous, but the path there is long and expensive.
+Going for +8, +9, or +10 requires patience and a large prestige rank stockpile. If you gamble on the standard attempts, each failure costs prestige ranks AND drops your level, so you may need many attempts. If you want certainty, Soul Tithe guarantees success at every level -- but the price climbs steeply (25 PR at +8, 85 PR at +9, and 750 PR at +10). The payoff at +10 (2.50x multiplier) is enormous; the choice is really PR-vs-risk -- pay a lot for a sure thing, or roll the dice and hope to get lucky for less.
 
 ### Expected Costs
 

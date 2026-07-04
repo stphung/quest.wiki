@@ -100,7 +100,7 @@ There are 6 mission types, each with different durations, risks, and rewards:
 | **Expedition** | 3-30h | Medium | Frontier | Primary progression missions |
 | **Breakthrough** | 4-40h | High | Frontier | Unlock the next layer (once per layer) |
 | **Construction** | 2-20h | None | Cleared | Build infrastructure on a layer |
-| **Gateway Expedition** | 48h | High | Layer 30 | One-time mission to open the Gateway |
+| **Gateway Expedition** | 72h | High | Layer 30 | One-time mission to open the Gateway |
 
 **Supply Runs** are your bread and butter -- safe missions on already-cleared layers that earn Warband Marks. Their launch cost scales with depth (5 + layer Warband Marks, so Layer 1 costs 6 Marks, Layer 10 costs 15, Layer 25 costs 30). You get **one free Supply Run per day** per character. **Recon** and **Expedition** missions push into frontier territory and carry risks but yield better rewards. **Breakthrough** missions are the big ones -- completing one clears a layer and unlocks the next.
 
@@ -115,9 +115,9 @@ Several factors reduce mission duration:
 | Modifier | Reduction |
 |----------|-----------|
 | Outpost on the layer | -25% |
-| Familiarity: Mapped | -10% |
-| Familiarity: Familiar | -20% |
-| Familiarity: Mastered | -30% |
+| Familiarity: Mapped | -15% |
+| Familiarity: Familiar | -30% |
+| Familiarity: Mastered | -45% |
 | Saboteur in squad | -10% (or -15% at level 10+) |
 | Overpowered squad (>150% required power) | -10% |
 
@@ -145,9 +145,9 @@ As you run missions on a layer, your **familiarity** with it increases (0-100%):
 | Familiarity Level | Range | Benefit |
 |-------------------|-------|---------|
 | Unknown | 0-24% | No bonus |
-| Mapped | 25-49% | -10% mission duration |
-| Familiar | 50-74% | -20% mission duration |
-| Mastered | 75-100% | -30% mission duration |
+| Mapped | 25-49% | -15% mission duration |
+| Familiar | 50-74% | -30% mission duration |
+| Mastered | 75-100% | -45% mission duration |
 
 Different mission types contribute different amounts of familiarity:
 
@@ -273,7 +273,7 @@ This means Chrono Surge is doubly valuable once you have The Deep: you get comba
 
 ## The Gateway
 
-At Layer 30, a special one-time mission becomes available: the **Gateway Expedition**. This is a 48-hour high-risk mission that opens the Gateway beneath the world -- the deepest point in The Deep. Opening the Gateway is one of the game's ultimate endgame achievements and also unlocks the [[Loom of Worlds]] -- a resource production chain system that represents the final progression frontier.
+At Layer 30, a special one-time mission becomes available: the **Gateway Expedition**. This is a 72-hour high-risk mission that opens the Gateway beneath the world -- the deepest point in The Deep. Opening the Gateway is one of the game's ultimate endgame achievements and also unlocks the [[Loom of Worlds]] -- a resource production chain system that represents the final progression frontier.
 
 ## Tips and Strategy
 

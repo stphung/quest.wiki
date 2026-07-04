@@ -37,7 +37,7 @@ Quest features 14 different challenge minigames, split between strategy games, p
 | Challenge | Grid | Description |
 |-----------|------|-------------|
 | **Trap Detection** (Minesweeper) | 9x9 to 20x16 | Classic mine-clearing logic puzzle with 4 grid sizes |
-| **Rune Deciphering** | 4-6 slots | Mastermind-style deduction -- guess the hidden rune sequence |
+| **Rune Deciphering** | 3-5 slots | Mastermind-style deduction -- guess the hidden rune sequence |
 | **Sigil Matrix** (Sudoku) | 9x9 | Classic Sudoku -- fill every row, column, and 3x3 box with all 9 rune symbols |
 | **Shard Fusion** | 4x4 | 2048-style tile merging -- slide and combine shards to reach the target value |
 | **Runic Lights** | 3x3 to 6x6 | Lights Out puzzle -- toggle runes to extinguish all lights (toggling flips neighbors too) |
@@ -149,7 +149,7 @@ Place stones on a 15x15 grid, aiming to get five in a row horizontally, vertical
 Clear a grid without hitting mines. Numbers indicate adjacent mine counts. Use flags to mark suspected mines. Grid sizes and mine counts increase with difficulty.
 
 ### Rune Deciphering
-Guess a hidden sequence of colored runes. After each guess, you receive feedback showing which runes are correct (right color, right position) and which are present but misplaced. The number of rune slots increases with difficulty (4-6).
+Guess a hidden sequence of colored runes. After each guess, you receive feedback showing which runes are correct (right color, right position) and which are present but misplaced. The number of rune slots increases with difficulty (3-5).
 
 ### Serpent's Path (Snake)
 Guide your serpent around a 26x26 grid collecting food to grow. Avoid hitting walls or your own tail. At Novice, collect 10 food at 200ms tick speed. At Master, collect 25 food at 90ms -- a serious test of reflexes.
@@ -167,7 +167,7 @@ A panel-matching action puzzle on a 6x12 grid. Swap adjacent rune panels to crea
 Classic Sudoku on a 9x9 grid. Fill the board so every row, column, and 3x3 box contains each of the 9 rune symbols exactly once. Pre-filled cells are immutable; conflicting placements are highlighted. Supports pencil marks to track possibilities. Difficulty controls the number of given cells (38-42 at Novice, 22-24 at Master).
 
 ### Shard Fusion
-A 2048-style tile-merging puzzle on a 4x4 grid. Slide all tiles in one direction; tiles with matching values merge into one. New tiles spawn after each move. Reach the target value to win: 512 (Novice), 1024 (Apprentice), 2048 (Journeyman), 4096 (Master). You lose when no more moves are possible -- think ahead.
+A 2048-style tile-merging puzzle on a 4x4 grid. Slide all tiles in one direction; tiles with matching values merge into one. New tiles spawn after each move. Reach the target value to win: 256 (Novice), 512 (Apprentice), 1024 (Journeyman), 2048 (Master). You lose when no more moves are possible -- think ahead.
 
 ### Runic Lights
 A Lights Out puzzle. The grid starts with some runes lit. Toggle a rune to flip it and all its orthogonal neighbors. Your goal is to extinguish every light. Grid size increases with difficulty (3x3 to 6x6), and you have a move limit (3x the par solution depth). Finding the shortest path requires working backwards from the solution.

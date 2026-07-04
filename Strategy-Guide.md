@@ -74,7 +74,7 @@ Attribute modifiers are calculated as `(value - 10) / 2`. Points are distributed
 
 At P1+, you'll start discovering **challenge minigames** every ~2 hours on average. When the challenge banner appears at the top of your screen, press **Tab** to open the challenge menu.
 
-Challenges are optional but rewarding -- winning gives prestige bonuses and, at P15+, **[[Stormglass]]** currency that you can spend on Storm Sigils for permanent passive bonuses. There are 12 different minigames ranging from chess and Go to snake, minesweeper, Sudoku, and 2048. See [[Challenges]] for details on each one.
+Challenges are optional but rewarding -- winning gives prestige bonuses and, at P15+, **[[Stormglass]]** currency that you can spend on Storm Sigils for permanent passive bonuses. There are 14 different minigames ranging from chess and Go to snake, minesweeper, Sudoku, and 2048. See [[Challenges]] for details on each one.
 
 > **Pro Tip:** You can decline challenges you don't enjoy by pressing **D** in the challenge menu. New ones will appear over time.
 
@@ -362,7 +362,7 @@ The [[Ascension]] system is essential for fracture and Loom zones. Each level do
 
 ### Fracture Zone Difficulty
 
-Enemy stats in fracture zones scale at **1.6x per zone** from Zone 11's base. This is exponential -- Zone 30 enemies are roughly **700x stronger** than Zone 11 enemies. Without the Ascension multiplier, these zones are impassable.
+Enemy stats in fracture zones scale at **1.6x per zone** from Zone 11's base. This is exponential -- Zone 30 enemies are roughly **7,500x stronger** than Zone 11 enemies. Without the Ascension multiplier, these zones are impassable.
 
 Each chapter's cap zone (the last zone in the chapter) cycles infinitely until the next chapter unlocks. Non-cap zones advance forward normally.
 
@@ -469,7 +469,7 @@ Loom zones scale even more aggressively than fracture zones. Each Ascension leve
 - [[Ascension]] -- Combat power multiplier for fracture and Loom zone progression
 - [[Fishing]] -- Fishing system guide
 - [[Dungeons]] -- Dungeon exploration guide
-- [[Challenges]] -- All 12 challenge minigames
+- [[Challenges]] -- All 14 challenge minigames
 - [[Loom of Worlds]] -- Resource production chain system (endgame)
 - [[Achievements]] -- Achievement tracking
 - [[Controls and UI]] -- Keyboard controls reference

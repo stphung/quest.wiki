@@ -31,11 +31,11 @@ There's some variance in what you get -- about 60% of the time you'll get the ex
 
 Each dungeon is filled with a mix of room types. Here's what you'll find:
 
-| Room | Map Icon | What Happens | Spawn Rate |
+| Room | Map Icon | What Happens | How Many |
 |------|----------|-------------|-----------|
 | **Entrance** | E | Your starting point. Safe and sound. | 1 per dungeon |
-| **Combat** | C | A monster lurks here. Defeat it to clear the room. | 60% |
-| **Treasure** | T | Free loot! An item drops automatically, no fighting required. | 20% |
+| **Combat** | C | A monster lurks here. Defeat it to clear the room. | All remaining rooms |
+| **Treasure** | T | Free loot! An item drops automatically, no fighting required. | 1-8 by dungeon size (Small 1 -> Legendary 8) |
 | **Elite** | K | A powerful guardian carries the Boss Key. Defeat it to claim the key. | 1 per dungeon |
 | **Boss** | B | The final encounter. Requires the Boss Key to enter. | 1 per dungeon |
 
