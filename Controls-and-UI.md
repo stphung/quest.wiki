@@ -435,23 +435,35 @@ Opened with **T** from the main game screen. The Time Vault is a save history br
 
 | Key | Action |
 |-----|--------|
-| **Up / Down** | Navigate commit history |
-| **Left / Right** | Switch between branches |
-| **R** | Restore to selected commit |
-| **B** | Create a new branch from selected commit |
-| **X** | Delete selected branch (not the active branch) |
-| **L** | Link to GitHub (cloud sync setup) |
+| **Tab** | Switch focus between the branch panel and commit panel |
+| **Up / Down** | Navigate within whichever panel has focus |
+| **Enter** | Switch to the selected branch, or restore to the selected commit (asks for confirmation) |
+| **B** | Create a new branch from the selected commit |
+| **D** | Delete the selected branch (not main, not the active branch) |
+| **C** | Link to GitHub (cloud sync setup) -- only shown while offline |
+| **G** | Open the GitHub menu -- only shown once linked |
 | **Esc** or **T** | Close Time Vault |
 
-**When cloud-linked:**
+**GitHub menu (press G once cloud-linked):**
+
+Navigate with **Up / Down**, select with **Enter**:
+
+| Item | Action |
+|------|--------|
+| Push | Push local saves to the cloud repo |
+| Pull | Pull saves from the cloud repo |
+| Change Repo | Switch to a different cloud repository |
+| Update Token | Enter a new authentication token |
+| Unlink | Disconnect from cloud sync |
+
+**Divergence resolution** (shown if local and cloud saves have diverged):
 
 | Key | Action |
 |-----|--------|
-| **P** | Push saves to cloud |
-| **F** | Pull saves from cloud |
-| **C** | Change repository |
-| **K** | Update authentication token |
-| **U** | Unlink from cloud |
+| **K** | Keep local history |
+| **C** | Use cloud history |
+| **B** | Keep both (creates a branch) |
+| **Esc** | Cancel |
 
 ---
 
@@ -582,7 +594,7 @@ If you launch Quest with the `--debug` flag, a debug menu is available:
 | Key | Action |
 |-----|--------|
 | **Backtick (`)** | Toggle debug menu |
-| **Left / Right** | Switch category tab (Challenges, World, Resources, Items, Borders) |
+| **Left / Right** | Switch category tab (Challenges, World, Resources, Items, Deep, Zones, Character, Soulforge, Loom, Borders) |
 | **Up / Down** | Navigate options within tab |
 | **Enter** | Trigger selected option |
 | **Esc** | Close debug menu |

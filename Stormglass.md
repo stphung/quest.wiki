@@ -78,7 +78,7 @@ Chrono Surge also **accelerates [[The Deep]] mission timers** by the equivalent 
 
 ### Storm Lure (50,000 Stormglass)
 
-A one-use consumable that guarantees Storm Leviathan encounters whenever you catch a Legendary fish at fishing rank 40. Requires rank 40 and no lure currently active.
+A one-use consumable that guarantees Storm Leviathan encounters whenever you catch a Legendary fish at fishing rank 40. Requires rank 40, no lure currently active, and that you haven't already caught the Storm Leviathan.
 
 While the lure is active, every Legendary fish automatically triggers a Leviathan encounter (or catch attempt if you've completed all 10 encounters). The lure is consumed after a successful encounter. If the Leviathan doesn't appear despite the lure (e.g., the fish wasn't Legendary), the lure builds a small tracking bonus that makes future attempts slightly more likely.
 
