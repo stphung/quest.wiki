@@ -40,7 +40,7 @@ Levels I-VI are gated by [[The Deep]] layer milestones. Each Deep layer breakthr
 
 Levels VII-X are gated by completed **Woven Patterns** from the [[Loom of Worlds]]. Instead of Deep layer breakthroughs, you must complete a certain number of patterns to unlock each level. The multiplier continues to grow at 1.5x per level, reaching the maximum of 324x at Ascension X.
 
-These levels also unlock new Loom zone chapters and increase your maximum shuttle upgrade level (see below).
+These levels also unlock new Loom zone chapters (see below).
 
 ## What Ascension Multiplies
 
@@ -54,11 +54,11 @@ This means Ascension makes you both hit harder and survive longer. At Ascension 
 
 ## How to Ascend
 
-1. Open the stats panel and look for the Ascension option (shown when eligible)
+1. Press **U** to open the Ascension dialog (available once you've reached Deep Layer 3; after your first Ascension it always opens)
 2. You need both enough prestige ranks **and** the required gate cleared (Deep layer for I-VI, Woven Patterns for VII-X)
-3. Confirm the Ascension to spend the PR and gain the multiplier
+3. Press **Y** to confirm -- the PR is spent and the multiplier applies immediately
 
-If you don't meet the requirements, the game tells you exactly what's needed (e.g., "Requires Deep Layer 7", "Requires 8 Woven Patterns", or "Requires 1,500 PR").
+The dialog lists the PR cost and the gate for your next level alongside what you have, in green when met and red when not (e.g., "Requires: Deep Layer 7", "Requires: 8 Woven Patterns", "Cost: 1500 PR"). If anything is still red, pressing **Y** does nothing. Press **N** or **Esc** to close the dialog.
 
 ## Ascension and Zone Progression
 
@@ -84,19 +84,9 @@ Without Ascension, fracture zone enemies are effectively impossible -- their sta
 
 Ascension VII-X are deeply connected to the [[Loom of Worlds]] system:
 
-### Shuttle Level Caps
-
-Your Ascension level determines the maximum upgrade level for shuttles in the Loom:
-
-| Ascension | Max Shuttle Level |
-|-----------|-------------------|
-| 0-VI | 1 |
-| VII | 3 |
-| VIII | 5 |
-| IX | 7 |
-| X | 10 |
-
-Higher shuttle levels increase resource throughput in the Loom's production chains, so pushing Ascension directly boosts your Loom productivity.
+- **Patterns gate Ascension.** Each level from VII to X requires progressively more completed Woven Patterns (8/16/22/28) -- your Loom output is literally your Ascension progress.
+- **Ascension gates the Loom zones.** The upper Loom zone chapters (Z35-50) unlock only at Ascension VII/VIII/IX/X (see the table above).
+- **The loop closes.** Loom patterns feed Ascension; Ascension multiplies the combat power you bring to the Loom zones, whose deeper chapters demand the next Ascension tier.
 
 ## Achievements
 
@@ -122,7 +112,7 @@ Ascension milestones unlock achievements in the Prestige category:
 - **Budget your PR carefully.** Ascension I-X costs a total of 29,745 PR. The later levels (VII-X alone cost 28,500 PR) are major investments. Balance your spending across Haven, Soulforge, and Ascension.
 - **Ascension VI is the first big milestone.** At 64x multiplier, it's a massive power spike that opens the door to Loom content.
 - **Build your Loom for VII-X.** Levels VII-X require Woven Patterns from the [[Loom of Worlds]]. Focus on building efficient production chains and completing patterns to unlock each gate.
-- **Shuttle upgrades reward Ascension.** Each Ascension level from VII onward raises your shuttle cap, boosting Loom throughput -- which in turn helps you complete more patterns faster.
+- **Extractor upgrades speed the climb.** Upgrading your Loom Extractors (max level 20) raises production rates, helping you hit the pattern counts for VII-X sooner.
 - **Ascension X is the endgame ceiling.** At 324x multiplier with the "The Absolute" title, it represents the maximum combat power achievable through Ascension.
 - **Ascension survives prestige.** Once you've purchased an Ascension level, it's permanent on that character. The PR is spent, but the multiplier stays forever.
 

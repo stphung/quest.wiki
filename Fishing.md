@@ -1,6 +1,6 @@
 # Fishing
 
-Fishing is a separate progression track where your hero discovers fishing spots, catches fish for XP, finds item drops, and ranks up through 40 tiers of angling mastery. At the highest ranks, you'll embark on a legendary hunt for the Storm Leviathan.
+Fishing is a separate progression track where your hero discovers fishing spots, catches fish for XP, finds item drops, and climbs through 40 ranks of angling mastery. At the highest ranks, you'll embark on a legendary hunt for the Storm Leviathan.
 
 ## Getting Started
 
@@ -79,20 +79,22 @@ The Storm Leviathan hunt is a progressive 10-encounter saga:
 
 ### Storm Lure (Stormglass Consumable)
 
-Tired of waiting for the Leviathan to show up? The **Storm Lure** is a one-use consumable available from the [[Stormglass]] Exchange for **50,000 Stormglass**. It guarantees that every Legendary fish you catch triggers a Storm Leviathan encounter (or catch attempt, once you're past 10 encounters).
+Tired of waiting for the Leviathan to show up? The **Storm Lure** is a one-use consumable available from the [[Stormglass]] Exchange for **50,000 Stormglass**. It boosts the chance that a Legendary fish triggers a Storm Leviathan encounter (or catch attempt, once you're past 10 encounters). During the first 10 encounters it stays active, building power with every near-miss, until an encounter fires.
 
 **Requirements:**
 - Fishing Rank **40** (The Unchained)
 - 50,000 Stormglass
 - No lure currently active
+- Storm Leviathan not already caught
 
 **How it works:**
 - Purchase the Storm Lure from the Stormglass Exchange (4th option)
-- While the lure is active, every Legendary fish automatically triggers a Leviathan encounter
-- The lure is consumed after a successful encounter (escape or catch)
-- If the encounter is missed, the lure builds up a small tracking bonus that persists across lure uses, making future encounters slightly more likely
+- While the lure is active, its bonus is added to the natural encounter chance (or the 25% catch chance, after 10 encounters) for every Legendary fish you catch. Your first lure starts at +0%, so one bought after all 10 encounters has no effect
+- During the first 10 encounters, each Legendary caught *without* triggering an encounter adds **+0.5%** to the lure's chance (up to **+10%**) -- the lure isn't consumed by these misses, so it keeps building until the encounter fires
+- The lure is consumed when an encounter triggers. After 10 encounters, it is consumed by the next Legendary's catch attempt, whether or not you land the Leviathan
+- Each of the first 10 encounters triggered with a lure active grants a permanent **+1.5% tracking bonus** that carries over to all future lures. The +0.5% miss bonus does not carry over: it resets on each encounter and each lure purchase
 
-The Storm Lure is especially useful during the later encounters (8th-10th) when natural trigger chances drop to 1% or below. It turns a potentially weeks-long hunt into something much more predictable.
+The Storm Lure is especially useful during the later encounters (8th-10th) when natural trigger chances drop to 1% or below -- the longer the hunt drags on, the more the lure stacks the odds in your favor.
 
 ### Why It Matters
 

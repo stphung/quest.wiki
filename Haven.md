@@ -10,7 +10,7 @@ Once discovered, Haven is permanently unlocked for your account.
 
 ## The Room Skill Tree
 
-Haven's 14 rooms are organized into two main branches (Combat and Quality of Life) with three capstone rooms and one ultimate room at the end:
+Haven's 14 rooms are organized into two main branches (Combat and Quality of Life) with two branch capstones -- the War Room and the Vault -- converging on one ultimate room, the Storm Forge, at the end:
 
 ```
                   Hearthstone

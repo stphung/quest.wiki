@@ -221,7 +221,7 @@ When you have sigils etched via the [[Stormglass|Stormglass Exchange]], they app
 │ 🔒 locked                       │
 ```
 
-- **Etched sigils** show their icon, name, value, and grade letter (S/A/B/C/D)
+- **Etched sigils** show their icon, name, value, and grade letter (S through F)
 - **Empty slots** show `· empty` -- available for a new sigil
 - **Locked slots** show `🔒 locked` -- unlock more slots through Stormglass progression
 - You can have up to **5 sigil slots** total

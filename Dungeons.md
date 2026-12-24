@@ -41,14 +41,13 @@ Each dungeon is filled with a mix of room types. Here's what you'll find:
 
 ## Fog of War
 
-You start each dungeon only able to see the Entrance and its immediate neighbors. As you move into new rooms, adjacent rooms are revealed on the minimap. Rooms you haven't yet seen stay hidden -- you'll need to explore carefully to find the Elite and Boss rooms.
+You start each dungeon only able to see the Entrance and its immediate neighbors. As your hero moves into new rooms, adjacent rooms are revealed on the minimap. Rooms you haven't yet seen stay hidden -- the Elite and Boss rooms could be anywhere.
 
 ## Navigation
 
-- Move between rooms using **arrow keys** or **WASD**
-- You can only move to rooms that are **Revealed** (visible but unvisited) or **Cleared** (already completed)
-- Moving through cleared rooms is automatic -- your hero travels quickly through safe territory
-- The Boss room can only be entered if you have the **Boss Key** from the Elite room
+- Exploration is **fully automatic** -- no movement keys needed. Your hero pathfinds to the nearest unexplored room on their own
+- Entering a new room takes about **2.5 seconds**; traveling back through already-cleared rooms is much faster (**0.8 seconds** per room)
+- The Boss room can only be entered with the **Boss Key** from the Elite room -- and once your hero picks it up, they head straight for the Boss
 
 ## Combat in Dungeons
 
@@ -87,8 +86,8 @@ While exploring, you'll see two views:
 
 ## Tips
 
-- **Explore systematically.** Move through rooms in a pattern so you don't miss the Elite or Treasure rooms.
-- **Don't rush to the Boss.** Clear as many rooms as you can first -- every Combat room grants XP and has a chance to drop items.
+- **Exploration runs itself.** Your hero sweeps the dungeon room by room -- every Combat room they clear grants XP and has a chance to drop items.
+- **The Boss Key changes the route.** Once your hero grabs the key from the Elite room, they march straight for the Boss -- beating the Boss ends the dungeon, so unexplored rooms off that path get skipped.
 - **Dying is free.** If you're struggling against the Boss, it costs you nothing to try. Come back stronger next time.
 - **Higher prestige = better dungeons.** Bigger dungeons mean more treasure rooms and higher Boss XP. Keep prestiging for better dungeon runs.
 - **Zone matters.** Dungeons discovered in higher zones have tougher enemies but scale with your combat power from that zone.

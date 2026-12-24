@@ -98,17 +98,7 @@ If multiple Shuttles share the same source, the source's available buffer is spl
 
 ### Shuttle Upgrades
 
-Shuttles can be upgraded to increase their intake capacity. Each level adds 0.5x to the base multiplier (level 1 = 1.0x, level 2 = 1.5x, level 3 = 2.0x, and so on).
-
-Maximum Shuttle level is gated by your [[Ascension]] tier:
-
-| Ascension Level | Max Shuttle Level |
-|-----------------|-------------------|
-| 0-VI | 1 |
-| VII | 3 |
-| VIII | 5 |
-| IX | 7 |
-| X | 10 |
+Shuttles cannot be upgraded -- every Shuttle operates at a fixed level. To increase throughput, upgrade your Extractors (see Extractor Upgrades above), build additional Shuttles, or restructure your network to reduce contention on busy sources.
 
 ### Stall Detection
 
@@ -221,7 +211,7 @@ Loom state is saved to `~/.quest/loom.json` and persists across prestige. All Ex
 - **Watch for stalls.** A stalled Shuttle means resources are backing up or inputs are starved. Check your source assignments and downstream consumers.
 - **Mind contention.** When multiple Shuttles share a source, the buffer splits equally. Spread demand across Extractors or add intermediate Shuttles to avoid bottlenecks.
 - **Plan your tiers.** T1 Shuttles only pull from Extractors, T2 can pull from T1, and T3 from T1/T2. Design your chain with this hierarchy in mind.
-- **Upgrade strategically.** Shuttle upgrades increase intake capacity but are gated by Ascension tier. Push Ascension to unlock higher upgrade levels.
+- **Upgrade strategically.** Extractor upgrades boost production but trigger a lockout (level x 2 hours) and cost 50% of the Extractor's buffer capacity. Production stops during the lockout, so avoid upgrading an Extractor that your active pattern depends on.
 - **Complete patterns to expand.** Completing patterns unlocks more Shuttle slots (up to 5 at 15+ patterns). The early patterns are quick wins that unlock more production capacity.
 - **Chase all 28 patterns.** Completing every pattern unlocks WR-to-PR conversion, Ascension X eligibility, and access to all Loom Zones through Z50.
 - **The final pattern is the ultimate challenge.** Mended Loom requires massive quantities of every resource type, demanding a well-optimized production network.
@@ -229,7 +219,7 @@ Loom state is saved to `~/.quest/loom.json` and persists across prestige. All Ex
 ## Related Pages
 
 - [[The Deep]] -- Gateway at Layer 30 unlocks the Loom
-- [[Ascension]] -- Tiers VII-X require pattern completion; gates Shuttle upgrade levels
+- [[Ascension]] -- Tiers VII-X require pattern completion; gates Loom Zones 35-50
 - [[Prestige]] -- Loom Zones require high Prestige ranks; WR-to-PR generates passive PR
 - [[Controls and UI]] -- Loom overlay keyboard shortcuts
 - [[Strategy Guide]] -- Endgame progression including the Loom

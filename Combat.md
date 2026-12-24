@@ -24,7 +24,7 @@ Bosses and elites hit harder and faster than regular enemies.
 
 ### Boss Enrage Timer
 
-All bosses have a **60-second enrage timer**. If you can't defeat a boss within 60 seconds, it enrages and instantly kills your hero. This prevents infinite stalemate fights where neither side can kill the other. The remaining time is displayed during boss fights.
+Subzone and zone bosses have a **60-second enrage timer**. If you can't defeat a boss within 60 seconds, it enrages and strikes your hero down, resetting the encounter -- you're sent back to Subzone 1 of the *current* zone with full HP, with no death penalty and no prestige loss. This prevents infinite stalemate fights where neither side can kill the other. The remaining time is displayed during boss fights.
 
 ## The Damage Pipeline
 

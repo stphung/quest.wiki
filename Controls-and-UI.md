@@ -48,7 +48,7 @@ The main game screen shows your hero auto-battling. These controls are available
 | **G** | Open Stormglass Exchange (when discovered, P15+) |
 | **D** | Open The Deep overlay (when discovered, after first Endless kill at P15+) |
 | **L** | Open Loom of Worlds overlay (when discovered, after Gateway opened at Deep Layer 30) |
-| **U** | Open Ascension dialog (requires Deep Layer 3+ breakthrough and sufficient PR) |
+| **U** | Open Ascension dialog (requires Deep Layer 3+ for your first Ascension; always available after that) |
 | **A** | Open Achievement browser |
 | **Tab** | Open Challenge menu (when challenges are available) |
 | **T** | Open Time Vault (save history browser) |
@@ -228,14 +228,14 @@ The number of items you can preserve depends on your Vault tier (T1: 1 item, T2:
 
 ## Ascension Dialog
 
-Opened with **U** from the main game screen (requires reaching Deep Layer 3+ and meeting the PR cost for the next Ascension level).
+Opened with **U** from the main game screen (requires reaching Deep Layer 3 for your first Ascension; after that it always opens). The PR cost and the next level's gate are checked when you confirm.
 
 | Key | Action |
 |-----|--------|
-| **Enter** | Confirm Ascension (spends PR, gains combat multiplier) |
-| **Esc** | Cancel |
+| **Y** | Confirm Ascension (spends PR, gains combat multiplier); does nothing if you don't meet the requirements |
+| **N** or **Esc** | Cancel |
 
-The dialog shows your current Ascension level, the cost and Deep gate for the next level, and the resulting combat multiplier. See [[Ascension]] for full details.
+The dialog shows your current Ascension level, the cost and gate (Deep layer or Woven Patterns) for the next level, and the resulting combat multiplier. See [[Ascension]] for full details.
 
 ---
 
@@ -249,9 +249,8 @@ The Loom displays a graph view of your production network.
 |-----|--------|
 | **Arrow Keys** | Navigate graph nodes (follows edge topology) |
 | **B** | Build a new Shuttle (opens recipe selection) |
-| **D** | Demolish selected Shuttle |
-| **U** | Upgrade selected Shuttle level |
-| **Enter** | Select / interact with node |
+| **D** | Demolish selected Shuttle (press twice to confirm) |
+| **U** | Upgrade selected Extractor node |
 | **Esc** | Close Loom overlay |
 
 ---
@@ -395,7 +394,7 @@ Real-time game at ~60 FPS. Build walls to contain bouncing balls. Capture enough
 |-----|--------|
 | **Arrow Keys** | Move cursor |
 | **1-9** | Place digit |
-| **0** or **Backspace** | Clear cell |
+| **Backspace** or **Delete** | Clear cell |
 | **Esc** | Forfeit |
 
 ### Shard Fusion (2048)
@@ -480,7 +479,7 @@ Various events show modal dialogs that block other input:
 | Deep discovery | **Enter** or **Esc** |
 | Loom discovery | **Enter** or **Esc** |
 | Fracture region unlocked | **Enter** or **Esc** |
-| Ascension complete | **Enter** or **Esc** |
+| Pattern milestone unlocked | **Enter** or **Esc** |
 | Achievement unlocked | **Enter**, **Esc**, or **Space** |
 | Storm Leviathan encounter | **Enter** |
 
