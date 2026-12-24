@@ -79,7 +79,9 @@ The Storm Leviathan hunt is a progressive 10-encounter saga:
 
 ### Storm Lure (Stormglass Consumable)
 
-Tired of waiting for the Leviathan to show up? The **Storm Lure** is a one-use consumable available from the [[Stormglass]] Exchange for **50,000 Stormglass**. It boosts the chance that a Legendary fish triggers a Storm Leviathan encounter (or catch attempt, once you're past 10 encounters). During the first 10 encounters it stays active, building power with every near-miss, until an encounter fires.
+Tired of waiting for the Leviathan to show up? The **Storm Lure** is a one-use consumable available from the [[Stormglass]] Exchange for **50,000 Stormglass**. It boosts the chance that a Legendary fish triggers a Storm Leviathan encounter. It stays active, building power with every near-miss, until an encounter fires.
+
+**When to buy:** while you still have encounters left. After all 10 you don't need one: every Legendary fish already has a 25% chance to be the Leviathan.
 
 **Requirements:**
 - Fishing Rank **40** (The Unchained)
@@ -89,9 +91,9 @@ Tired of waiting for the Leviathan to show up? The **Storm Lure** is a one-use c
 
 **How it works:**
 - Purchase the Storm Lure from the Stormglass Exchange (4th option)
-- While the lure is active, its bonus is added to the natural encounter chance (or the 25% catch chance, after 10 encounters) for every Legendary fish you catch. Your first lure starts at +0%, so one bought after all 10 encounters has no effect
+- While the lure is active, its bonus is added to the natural encounter chance for every Legendary fish you catch. Your first lure starts at +0%
 - During the first 10 encounters, each Legendary caught *without* triggering an encounter adds **+0.5%** to the lure's chance (up to **+10%**) -- the lure isn't consumed by these misses, so it keeps building until the encounter fires
-- The lure is consumed when an encounter triggers. After 10 encounters, it is consumed by the next Legendary's catch attempt, whether or not you land the Leviathan
+- The lure is consumed when an encounter triggers. If you still have one active after 10 encounters, any bonus goes to your next catch attempt instead
 - Each of the first 10 encounters triggered with a lure active grants a permanent **+1.5% tracking bonus** that carries over to all future lures. The +0.5% miss bonus does not carry over: it resets on each encounter and each lure purchase
 
 The Storm Lure is especially useful during the later encounters (8th-10th) when natural trigger chances drop to 1% or below -- the longer the hunt drags on, the more the lure stacks the odds in your favor.

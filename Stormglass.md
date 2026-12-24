@@ -78,11 +78,13 @@ Chrono Surge also **accelerates [[The Deep]] mission timers** by the equivalent 
 
 ### Storm Lure (50,000 Stormglass)
 
-A one-use consumable that guarantees Storm Leviathan encounters whenever you catch a Legendary fish at fishing rank 40. Requires rank 40, no lure currently active, and that you haven't already caught the Storm Leviathan.
+A one-use consumable that raises the chance of a Storm Leviathan encounter each time you catch a Legendary fish. It doesn't guarantee one. Requires fishing rank 40, no lure currently active, and that you haven't already caught the Storm Leviathan.
 
-While the lure is active, every Legendary fish automatically triggers a Leviathan encounter (or catch attempt if you've completed all 10 encounters). The lure is consumed after a successful encounter. If the Leviathan doesn't appear despite the lure (e.g., the fish wasn't Legendary), the lure builds a small tracking bonus that makes future attempts slightly more likely.
+Your first lure starts at +0%. Each Legendary fish that doesn't trigger an encounter adds +0.5%, up to +10%, and the lure stays active until one does. Each encounter with a lure active also adds a permanent +1.5% tracking bonus to all your future lures.
 
-This is the most expensive single purchase in the Exchange, but it turns the Storm Leviathan's punishing RNG into something manageable. See [[Fishing]] for the full Leviathan hunt details.
+Buy it while you still have encounters left. After all 10 you don't need one: every Legendary fish already has a 25% chance to be the Leviathan.
+
+This is the most expensive single purchase in the Exchange, and it pays off slowly. It helps most in the later encounters, when the normal chance drops to 1% or below. See [[Fishing]] for the full Leviathan hunt details.
 
 ### Storm Sigils
 

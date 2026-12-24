@@ -205,7 +205,7 @@ The Exchange has four spending options:
 - **Invoke Trial** (3,000 SG): Instantly generate a challenge to play, bypassing the ~2 hour discovery wait
 - **Chrono Surge** (500-16,000 SG): Fast-forward game time for accelerated progression (also accelerates [[The Deep]] mission timers)
 - **Storm Sigils**: Unlock up to 5 persistent sigil slots with percentage-based bonuses (damage, XP, crit, etc.)
-- **Storm Lure** (50,000 SG): Guarantees Storm Leviathan encounters while fishing at rank 40 (see [[Fishing]])
+- **Storm Lure** (50,000 SG): Raises the chance of Storm Leviathan encounters while fishing at rank 40, but doesn't guarantee them (see [[Fishing]])
 
 See [[Stormglass]] for the full system breakdown.
 
@@ -326,7 +326,7 @@ The prestige multiplier has diminishing returns (`1 + 0.5 * rank^0.7`), so each 
 
 ## Phase 6: Fracture Zones and Ascension (P50+)
 
-**Where you are:** You've been farming The Expanse, pushing through The Deep, and accumulating prestige ranks. Deep layer breakthroughs start opening fracture zones -- 19 new zones across six chapters that extend the game far beyond Zone 11. Later, Ascension VII-X unlocks Loom zones (Z31-50), pushing your power multiplier from 96x all the way to 324x.
+**Where you are:** You've been farming The Expanse, pushing through The Deep, and accumulating prestige ranks. Deep layer breakthroughs start opening fracture zones -- 19 new zones across six chapters that extend the game far beyond Zone 11. Later, Woven Patterns open the Loom zones (Z31-50) in stages, starting with Z31-34 at 4 patterns and P2,000. The later stages also need Ascension VII-X, which pushes your power multiplier from 96x all the way to 324x.
 
 ### The Fracture Zone Loop
 
@@ -383,7 +383,7 @@ Each chapter's cap zone (the last zone in the chapter) cycles infinitely until t
 
 ## Phase 7: Loom Mastery and Beyond (All 28 Patterns)
 
-**Where you are:** You've opened the Gateway, cleared fracture zones through Zone 30, and begun weaving Loom Patterns. The [[Loom of Worlds]] is your final frontier -- completing all 28 Woven Patterns unlocks the full Ascension path to level X and opens Loom zones Z31-50.
+**Where you are:** You've opened the Gateway, cleared fracture zones through Zone 30, and begun weaving Loom Patterns. The [[Loom of Worlds]] is your final frontier -- completing Woven Patterns opens Loom zones Z31-50 in stages, at 4, 8, 16, 22 and 28 patterns. The last stage, Z47-50, needs all 28 and Ascension X.
 
 ### The Loom Progression Loop
 
@@ -396,7 +396,7 @@ Loom zones are gated by Woven Pattern completion rather than Deep layers:
 
 ### Loom Zone Strategy
 
-Loom zones scale even more aggressively than fracture zones. Each Ascension level beyond VI uses a 1.5x multiplier rather than 2x, so your power growth slows while enemy difficulty keeps climbing. Prioritize:
+Enemy stats grow by 1.25x per Loom zone, a gentler climb than the 1.6x of fracture zones. But each Ascension level beyond VI multiplies your power by 1.5x rather than 2x, so your power growth slows too. Prioritize:
 
 - **Complete Patterns efficiently.** Each pattern unlocked is progress toward the next Ascension gate. Focus on patterns that use resources you already produce.
 - **Stockpile PR before ascending.** Ascension VII costs 1,500 PR, VIII costs 4,000 PR, IX costs 8,000 PR, and X costs 15,000 PR. These are massive investments.

@@ -108,7 +108,7 @@ Remember: the trigger chance is per **legendary fish caught**, not per fish over
 
 > **Pro Tip:** Higher fishing rank improves your legendary catch rate slightly (-2% Common, +0.2% Legendary per 5 ranks). At rank 40, your Legendary chance is about 2.4% per fish.
 
-> **Shortcut: Storm Lure.** If you have 50,000 [[Stormglass]], you can purchase a **Storm Lure** from the Stormglass Exchange. While active, every Legendary fish automatically triggers a Leviathan encounter -- no more praying to the RNG gods. The lure is consumed on each encounter, so you'll need multiple purchases to complete all 10 encounters this way. See [[Fishing]] for full details.
+> **Boost: Storm Lure.** If you have 50,000 [[Stormglass]], you can buy a **Storm Lure** from the Stormglass Exchange. While active, it raises the chance that a Legendary fish triggers a Leviathan encounter, but it doesn't guarantee one. Your first lure starts at +0% and gains +0.5% for each Legendary fish that doesn't trigger an encounter. The lure is consumed when an encounter triggers. See [[Fishing]] for full details.
 
 ---
 
