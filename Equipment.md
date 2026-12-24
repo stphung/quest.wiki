@@ -62,7 +62,7 @@ Three legendary items from Norse mythology sit above Legendary as the ultimate e
 | **Sleipnir** | Boots | +40 DEX, +20 WIS | **Windborne**: 100% attack speed | Also reduces regen delay, dungeon travel, and fishing timers by 50% |
 | **Megingjord** | Ring | +40 STR, +20 CON | **Giant's Might**: 150% damage bonus | Raw damage powerhouse |
 
-God items are never auto-replaced by regular items of any rarity. The discovery and forging system for God items is coming in a future update.
+God items score higher than every possible drop and are never auto-replaced by regular items. The discovery and forging system for God items is coming in a future update.
 
 ## Attribute Bonuses
 
@@ -114,7 +114,7 @@ The ilvl multiplier scales all attribute bonuses and affix values on the item. T
 | Zone 7 (Crystal Caverns) | 70 | 3.0x | 3.00x | 1.20x |
 | Zone 10 (Storm Citadel) | 100 | 4.0x | 4.00x | 1.60x |
 
-Between ilvl and tier, item power varies enormously. A T9 Rare from Zone 5 can outperform a T0 Epic from Zone 7. Zone progression and lucky tier rolls both matter for gear quality.
+Between ilvl and tier, item power varies enormously. A T9 Rare always scores higher than a T0 Epic from the same zone. Zone progression and lucky tier rolls both matter for gear quality.
 
 ## How Items Drop
 
@@ -155,31 +155,31 @@ The item's rarity matches the fish's rarity. Item level is based on the zone you
 
 ## Auto-Equip
 
-When an item drops, the game automatically decides whether it's an upgrade using a weighted scoring system:
+When an item drops, the game automatically decides whether it's an upgrade by comparing power scores:
 
-1. Each item has an intrinsic **power score** based on its attribute bonuses and weighted affix values (see table below)
+1. Each item has an intrinsic **power score** based mainly on its rarity, item level, and tier, plus a bonus for good rolls (see below)
 2. The scoring is character-independent -- it doesn't consider your current build or attributes
 3. If the new item's power score is higher than your current item in that slot, it's equipped automatically
 
 You don't need to manage equipment manually. God (Mythic) items are never auto-replaced by lower rarity items.
 
-### Affix Score Weights
+### How Power Is Scored
 
-The auto-equip system values affixes at different weights:
+**Power = rarity base x ilvl multiplier x tier multiplier x roll bonus**
 
-| Affix | Weight | Priority |
-|-------|--------|----------|
-| Damage % | 2.0x | Highest |
-| Crit Chance | 1.5x | High |
-| Crit Multiplier | 1.5x | High |
-| Damage Reduction | 1.3x | Medium-High |
-| Attack Speed | 1.2x | Medium |
-| HP Regen | 1.0x | Medium |
-| XP Gain | 1.0x | Medium |
-| Damage Reflection | 0.8x | Low |
-| HP Bonus | 0.5x | Lowest |
+| Rarity | Base |
+|--------|------|
+| Common | 10 |
+| Magic | 20 |
+| Rare | 35 |
+| Epic | 55 |
+| Legendary | 80 |
+| God | 120 |
 
-Offensive affixes are valued more highly than defensive ones, reflecting the fact that killing enemies faster is generally more valuable than surviving longer.
+- **Roll bonus**: 1.0x to 1.25x, depending on how close the item's attributes and affixes are to the best it could have rolled. A missing affix counts as a zero roll.
+- **All affix types count equally**: a great HP Bonus roll is worth as much as a great Damage % roll. If you want a particular affix, check the item's stats as well as its power.
+- **Tier matters more than luck**: at the same rarity and item level, the worst T9 scores at least as high as the best T6.
+- **God items** are scored as if they dropped at ilvl 500 and T9, so they sit above every possible drop.
 
 ## Vault Item Preservation
 
